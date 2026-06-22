@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Motorsport Posts
 
 const motorsportPosts = [
@@ -51,11 +52,7 @@ const motorsportPosts = [
     <p>F1's "Drive for Diversity" initiative and FMSCI's junior development program aim to fast-track Indian drivers toward the pinnacle of motorsport.</p>
     
     <p><em>Executive Quote:</em> "The return of the Indian Grand Prix is a testament to India's growing importance in global motorsport. We're committed to delivering a world-class event that celebrates speed, innovation, and Indian hospitality." — Stefano Domenicali, CEO, Formula 1</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "motorsport",
     featuredImage: "https://tfipost.com/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-03-at-11.27.19-PM.jpeg",
@@ -117,11 +114,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Project Update:</em> "We're on track for FIM inspection by year-end. The MotoGP Bharat circuit will set new standards for safety, sustainability, and fan experience in Asian motorsport." — Rajiv Mehta, Director, MotoGP Bharat Project</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "motorsport",
     featuredImage: "https://ss-i.thgim.com/public/incoming/si9r30/article67299403.ece/alternates/FREE_1200/NDBL-7-8-5-17.jpg",
@@ -183,11 +176,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Driver Quote:</em> "Winning in Monaco is a dream come true. Every lap here is a challenge, and to execute the race perfectly gives me huge confidence. My focus now is the championship – every point matters." — Jehan Daruvala</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "motorsport",
     featuredImage: "https://files.prokerala.com/news/photos/imgs/1024/f2-championship-india-s-jehan-daruvala-finishes-on-podium-in-monaco-1383957.jpg",
@@ -254,11 +243,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Championship Director:</em> "The 2026 INRC season represents the pinnacle of Indian rallying. With improved safety, diverse terrain, and fierce competition, we're delivering world-class motorsport that showcases India's natural beauty and engineering talent." — Harinder Singh, INRC Championship Director</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "motorsport",
     featuredImage: "https://cdn.skoda-storyboard.com/2021/06/SP_11350-1920x1280.jpg",
@@ -329,11 +314,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Team Principal:</em> "This 1-2-3 finish is the culmination of years of development and dedication. The Vitara Brezza T1 proved its mettle against tough competition. Our focus now shifts to Dakar – the ultimate test of endurance and engineering." — Rajiv Singh, Team Principal, Maruti Suzuki Motorsport</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "motorsport",
     featuredImage: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNHWBoxb5vN2LgAKhjz2fKxhlqLNoRsSD1o4m4GRJv2OhpsRKCFyeRVckrCZD3jSHbJq5zR2t4coexgFtgesxFS8R7PmkxZcccwyxwSHZLiDBtsZxqUfmYy8kj1QUwOe4CSdseJEPt-Sg/s1600/22.png",
@@ -398,11 +379,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Circuit Director:</em> "Achieving FIA Grade 2 status is a dream realized for Indian motorsport. MMRT now offers world-class facilities that honor our racing heritage while embracing the future of sustainable, international competition." — S. Karthikeyan, Director, Madras Motor Sports Club</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "motorsport",
     featuredImage: "https://farm66.staticflickr.com/65535/54271305685_599b923175.jpg",
@@ -466,11 +443,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Rider Quote:</em> "Winning the Himalayan Rally on a homegrown prototype is incredibly special. The Sherpa 100X handled everything the mountains threw at us. This victory belongs to the entire TVS Racing team and their relentless pursuit of excellence." — Aravind KP, TVS Racing Factory Rider</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "motorsport",
     featuredImage: "https://tse1.mm.bing.net/th/id/OIP.PVHZzKj5PalQ10IXlgQTTgHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -541,11 +514,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>FMSCI President:</em> "Karting is where champions are born. The 2026 National Championship showcases incredible talent and determination. Our mission is to provide every young Indian with the opportunity to pursue racing – regardless of background – and to prepare them for success on the global stage." — Hemant M. Thakkar, President, FMSCI</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "motorsport",
     featuredImage: "https://hindustanschools.in/wp-content/gallery/national-karting-championship-2025/National-Karting-Championship-2.jpeg",
@@ -608,11 +577,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Driver Quote:</em> "Monza is a special place, and to stand on the podium here in F2 is a dream come true. Every step forward brings me closer to my ultimate goal of Formula 1. I'm grateful for the support from my team, family, and fans back home in India." — Kush Maini</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "motorsport",
     featuredImage: "https://www.financialexpress.com/wp-content/uploads/2025/05/Kush-Maini.jpg?w=1024",
@@ -676,11 +641,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Formula E Statement:</em> "India represents a pivotal market for the future of electric mobility and motorsport. We're excited to explore bringing Formula E to Mumbai – a dynamic city that embodies innovation and sustainability. Our feasibility study will ensure any event meets our high standards for competition, safety, and fan experience." — Alberto Longo, CEO, Formula E</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "motorsport",
     featuredImage: "https://www.motoarc.com/wp-content/uploads/2025/09/Mumbai-Street-Circuit-Layout-scaled.jpg",
@@ -749,11 +710,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Team Principal:</em> "The Junior Driver Academy represents our long-term commitment to Indian motorsport. By nurturing homegrown talent and competing at the highest level with the i20 N Rally2, we're building a sustainable ecosystem that benefits drivers, fans, and the brand alike." — Tarun Garg, Director, Hyundai Motorsport India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-18",
     category: "motorsport",
     featuredImage: "https://www.hyundaimotorgroup.com/image/upload/asset_library/MDA00000000000058267/2ab3d1cf85f54db2bac9c32cb37931d4.jpg",
@@ -823,11 +780,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Advocate Quote:</em> "The progress we're seeing is incredible, but there's still work to do. Every young girl who sees a woman competing in motorsport thinks, 'I can do that too.' That's the power of representation – and it's why we must keep pushing for equality on and off the track." — Meera Iyer, Founder, Women in Indian Motorsport Initiative</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-17",
     category: "motorsport",
     featuredImage: "https://img-cdn.publive.online/fit-in/1920x1080/filters:format(webp)/elle-india/media/media_files/2025/03/25/NVZzMUadJea6rI0Zm5M9.png",
@@ -903,11 +856,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Championship Director:</em> "Sim racing isn't just a game – it's a legitimate training tool and talent pipeline. The India Sim Racing Championship proves that skill, dedication, and strategic thinking transcend the virtual/physical divide. We're excited to see where our champions go next." — Vikram Joshi, Director, India Sim Racing Championship</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-16",
     category: "motorsport",
     featuredImage: "https://koala.sh/api/image/v2-zh1sw-dwggp.jpg?width=1216&height=832&dream",
@@ -981,11 +930,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>Circuit Director:</em> "Track days aren't just about speed – they're about education, community, and responsible passion. By making professional motorsport infrastructure accessible to enthusiasts, we're building a safer, more knowledgeable driving culture in India. Everyone deserves to experience the thrill of the track, safely." — Sameer Gaur, CEO, Jaypee Group (BIC Operator)</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-15",
     category: "motorsport",
     featuredImage: "https://bharatarticles.com/wp-content/uploads/2025/04/ChatGPT-Image-Apr-13-2025-10_53_11-PM.png",
@@ -1063,11 +1008,7 @@ const motorsportPosts = [
     </ul>
     
     <p><em>FMSCI Safety Director:</em> "Safety isn't negotiable in motorsport. These upgrades reflect our commitment to protecting everyone involved – from the youngest karting competitor to the most experienced rally driver. By aligning with global standards, we're ensuring Indian motorsport can host world-class events with confidence." — Dr. Arjun Kapoor, Safety Director, FMSCI</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-14",
     category: "motorsport",
     featuredImage: "https://cdn-1.motorsport.com/images/amp/YEQ35Q1Y/s6/marshals-assist-charles-lecler.jpg",

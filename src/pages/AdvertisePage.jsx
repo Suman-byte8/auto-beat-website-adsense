@@ -1,18 +1,20 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "../components/Helmet";
+import siteConfig from "../config/siteConfig";
 
 export default function AdvertisePage() {
   return (
     <>
       <Helmet
-        title="Advertise with Us"
-        description="Reach India's passionate automotive audience. Learn about advertising opportunities on AutoStream."
+        title="Advertise with Us - AutoBeat.in"
+        description={`Reach India's passionate automotive audience. Learn about advertising opportunities on ${siteConfig.name}.`}
+        keywords="advertise, advertising opportunities, automotive marketing"
       />
       <main className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
 
         {/* Hero */}
         <div className="rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-700 px-8 py-12 text-center text-white">
-          <h1 className="text-4xl font-bold">Advertise with AutoStream</h1>
+          <h1 className="text-4xl font-bold">Advertise with {siteConfig.name}</h1>
           <p className="mt-4 text-lg text-blue-100">
             Reach India's most engaged automotive audience — car enthusiasts, bike riders, and EV early adopters.
           </p>

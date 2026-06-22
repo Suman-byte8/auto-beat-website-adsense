@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Bikes Reviews Posts
 
 const bikesReviewsPosts = [
@@ -30,11 +31,7 @@ const bikesReviewsPosts = [
 
     <h2>Verdict</h2>
     <p>The Hunter 350 remains one of the <strong>best value-for-money bikes</strong> in India. It's not the fastest, not the most comfortable for long hauls — but for daily commuting with weekend highway ability, it's hard to beat at ₹1.50 lakh. Rating: <strong>8.2/10</strong>.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-05",
     category: "bikes-reviews",
     featuredImage: "https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=800&q=80",
@@ -82,11 +79,7 @@ const bikesReviewsPosts = [
 
     <h2>Verdict</h2>
     <p>The R15M V4 at ₹1.98 lakh is the most technically sophisticated 150cc bike in India. The QuickShift+ addition elevates the track experience significantly. If you're serious about sporty riding and occasional trackdays, this is the machine. Rating: <strong>9.0/10</strong>.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-04-12",
     category: "bikes-reviews",
     featuredImage: "https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=800&q=80",
@@ -132,11 +125,7 @@ const bikesReviewsPosts = [
 
     <h2>Verdict</h2>
     <p>The CB350 RS at ₹2.05 lakh is the <strong>best all-round motorcycle</strong> in the 350cc naked segment for riders who prioritize refinement and highway touring over peak performance. It's polished, reliable, and genuinely enjoyable. Rating: <strong>8.8/10</strong>.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-03-28",
     category: "bikes-reviews",
     featuredImage: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80",

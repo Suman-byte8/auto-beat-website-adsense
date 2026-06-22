@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Bike News Posts
 
 const bikeNewsPosts = [
@@ -39,11 +40,7 @@ const bikeNewsPosts = [
     <p>The Hunter 350 Retro LE targets urban riders seeking classic styling with modern reliability. At ₹1.79 lakh, it undercuts the Classic 350 (₹1.95 lakh) while offering similar character. With Royal Enfield's 850+ touchpoints across India, after-sales support remains a key advantage over niche retro competitors.</p>
     
     <p><em>Expert Take:</em> "This limited edition proves Royal Enfield understands the emotional connection riders have with heritage design. The Hunter platform's agility makes it ideal for city commutes, while the retro styling appeals to weekend cruisers." — Motorcycle Historian, Indian Auto Press</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/3a/99/10/3a99106a6671d42e85b86f4b64f42ef0.jpg",
@@ -98,11 +95,7 @@ const bikeNewsPosts = [
     <p>KTM's advantage lies in its superior power-to-weight ratio, advanced electronics, and extensive dealer network for adventure touring support.</p>
     
     <p><em>Rider Tip:</em> The Adventure X is ideal for riders planning Himalayan expeditions or desert rallies. KTM offers a complimentary 'Adventure Riding Workshop' at select dealerships for new owners.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/3e/15/35/3e1535875f566d735fe09c5e4869c27d.jpg",
@@ -160,11 +153,7 @@ const bikeNewsPosts = [
     <p>The Roadster Pro Max targets urban professionals seeking a premium electric motorcycle for daily commutes. With running costs of ~₹0.30/km vs. ₹2.50/km for petrol bikes, the TCO advantage becomes significant beyond 15,000 km/year usage.</p>
     
     <p><em>Early Owner Feedback:</em> "The instant torque and silent operation transform city riding. Range anxiety is minimal with the Hypercharger network expanding rapidly." — Rohan K., Mumbai (Pre-production tester)</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/ee/df/af/eedfaf6f80c291580360c421467c751b.jpg",
@@ -218,11 +207,7 @@ const bikeNewsPosts = [
     <p>Yamaha's strengths remain its refined engine, agile handling, and strong resale value.</p>
     
     <p><em>Rider Insight:</em> "The MT-15's lightweight chassis and VVA engine make it incredibly fun in city traffic and twisty roads. The new Y-Connect adds modern convenience without compromising the raw riding experience." — Motorcycle Test Rider, AutoX India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/1d/5f/9e/1d5f9e20307267fc26e3148112ccd960.jpg",
@@ -275,11 +260,7 @@ const bikeNewsPosts = [
     <p>TVS leverages its extensive service network (1,200+ touchpoints) and lower maintenance costs to strengthen its value appeal.</p>
     
     <p><em>Buyer Advice:</em> The price revision is valid for bookings made between May 20 - June 30, 2026. Existing bookings will be honored at the revised price if delivery occurs before July 31.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/93/9c/1e/939c1ecd9d81629a34a3a7f9a4915fd9.jpg",
@@ -328,11 +309,7 @@ const bikeNewsPosts = [
     <p>The EFI update addresses previous owner feedback about carburetor maintenance and cold-weather starting issues. With the N250 positioned between the 220cc and 300cc segments, this refinement upgrade strengthens its appeal against the Apache RTR 200 4V and Yamaha FZ25.</p>
     
     <p><em>Owner Testimonial:</em> "The EFI N250 starts instantly even in Shimla's winter mornings. Fueling feels smoother, and I'm getting 3-4 km/l better mileage on highway rides." — Amit Sharma, Pulsar N250 Owner, Chandigarh</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/af/c4/d3/afc4d3852e08b110242f3869dc928e50.jpg",
@@ -386,11 +363,7 @@ const bikeNewsPosts = [
     </ul>
     
     <p><em>Expert Review:</em> "The Gen4's faster charging and intuitive UI address key pain points of EV adoption. Combined with Ather's reliable software updates, it remains the benchmark for premium electric scooters in India." — EV Test Rider, MotorOctane</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/1200x/3b/ed/09/3bed09dd8eb9a1660e993fb332b18c0c.jpg",
@@ -443,11 +416,7 @@ const bikeNewsPosts = [
     <p>Honda's advantages include brand trust, service accessibility, and the convenience of battery swapping via the e:Swap network.</p>
     
     <p><em>Industry Insight:</em> "Honda's entry into the electric scooter market with the Activa-e could accelerate EV adoption among conservative buyers who trust the Activa nameplate. The swappable battery strategy addresses range anxiety effectively." — Two-Wheeler Analyst, ICRA</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/4c/a4/00/4ca4003d428a947653c378fab508cadf.jpg",
@@ -501,11 +470,7 @@ const bikeNewsPosts = [
     </ul>
     
     <p><em>Owner Feedback:</em> "The Mk2's improved range eliminates range anxiety for my 60 km daily commute. The artificial sound adds fun without disturbing neighbors in residential areas." — Neha Patel, RV400 Mk2 Owner, Pune</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/1200x/e2/bb/d4/e2bbd48de479b416bcee0b926705e0e1.jpg",
@@ -567,11 +532,7 @@ const bikeNewsPosts = [
     <p>Suzuki's value proposition includes lower pricing, proven reliability, and extensive dealer network (500+ touchpoints).</p>
     
     <p><em>Rider Insight:</em> "The SX250 strikes an excellent balance between on-road refinement and off-road capability. Its lightweight chassis makes it approachable for new adventure riders, while the torquey engine handles loaded touring duties confidently." — Adventure Motorcycle Tester, Overland India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/43/0e/bb/430ebb9ed926ff9312971db3b4b552e9.jpg",
@@ -637,11 +598,7 @@ const bikeNewsPosts = [
     <p>The XPulse 200 4V Rally Edition targets adventure enthusiasts and motorsport fans seeking affordable off-road capability. At ₹1.58 lakh, it undercuts rivals like the KTM 250 Adventure (₹2.45 lakh) while offering Hero's unmatched service accessibility. The limited production run creates exclusivity and potential collector value.</p>
     
     <p><em>Expert Opinion:</em> "Hero leverages its Dakar racing experience to create a compelling entry-level adventure motorcycle. The Rally Edition's styling and suspension upgrades make it ideal for weekend explorers without compromising daily usability." — Off-Road Motorcycle Journalist, Indian Auto Press</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-18",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/1200x/25/1a/a4/251aa46b50ad92131ccdb3967bba4c99.jpg",
@@ -698,11 +655,7 @@ const bikeNewsPosts = [
     <p>The F77 Mach2 Recon Edition targets performance enthusiasts seeking electric thrills without compromising track capability. At ₹2.89 lakh, it undercuts premium petrol sportbikes like the KTM RC 390 (₹3.35 lakh) while offering instant torque and lower running costs.</p>
     
     <p><em>Rider Feedback:</em> "The Recon Edition's power delivery and chassis balance make it incredibly confidence-inspiring on track. The instant torque eliminates gear-shifting delays, allowing focus on cornering lines." — Track Day Participant, Madras Motor Race Track</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-17",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/736x/0f/93/77/0f93774b7dcd547cf3d02de6f986a85f.jpg",
@@ -767,11 +720,7 @@ const bikeNewsPosts = [
     <p>Bajaj leverages its brand trust, service network, and classic design appeal to differentiate the Chetak in a crowded segment.</p>
     
     <p><em>Owner Testimonial:</em> "The Urban Range's 95 km range easily covers my daily 40 km commute with buffer. The classic styling turns heads, and the silent operation makes city riding relaxing." — Priya Sharma, Chetak Urban Range Owner, Bangalore</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-16",
     category: "bikes-news",
     featuredImage: "https://i.pinimg.com/1200x/e8/8a/38/e88a38d5c09da4104f5fddb5b3476fff.jpg",
@@ -828,11 +777,7 @@ const bikeNewsPosts = [
     <p>The FTR 1250 Sport Limited Edition targets performance enthusiasts seeking American muscle with track capability. At ₹18.99 lakh, it undercuts European rivals like the Ducati Monster (₹21.5 lakh) while offering unique V-twin character and exclusivity. The limited production run creates collector appeal and potential appreciation.</p>
     
     <p><em>Expert Take:</em> "Indian's entry with the FTR 1250 Sport validates India's growing premium motorcycle market. The V-twin's torque delivery and chassis balance make it a compelling alternative to inline-four sportbikes." — Performance Motorcycle Journalist, AutoX India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-15",
     category: "bikes-news",
     featuredImage: "https://cdn.bikedekho.com/processedimages/indian/ftr-1200/source/ftr-1200697342ec2cec2.jpg?imwidth=400&impolicy=resize",
@@ -895,11 +840,7 @@ const bikeNewsPosts = [
     <p>Yamaha's advantages include the refined VVA engine, premium build quality, and strong brand perception among urban professionals.</p>
     
     <p><em>Rider Insight:</em> "The NMAX 155 strikes an excellent balance between comfort and performance. The VVA engine delivers smooth power delivery, while the spacious ergonomics make long city commutes fatigue-free." — Urban Commuter Tester, MotorOctane</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-14",
     category: "bikes-news",
     featuredImage: "https://ultimatemotorcycling.com/wp-content/uploads/2025/10/2026-yamaha-nmax-155-tech-max-scooter-first-look-1.webp",

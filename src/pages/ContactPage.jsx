@@ -20,7 +20,11 @@ export default function ContactPage() {
 
   return (
     <>
-      <Helmet title="Contact Us" description={`Get in touch with ${siteConfig.name}.`} />
+      <Helmet
+        title="Contact Us - AutoBeat.in"
+        description={`Get in touch with ${siteConfig.name}. Send us your feedback, tips, advertising inquiries, or editorial submissions.`}
+        keywords="contact autobeat, automotive tips, feedback, advertising"
+      />
 
       {/* Ad: Top Banner */}
       <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">

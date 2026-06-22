@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Insurance Posts
 
 const insurancePosts = [
@@ -40,11 +41,7 @@ const insurancePosts = [
 
     <h2>Verdict for 2026</h2>
     <p>For any car less than 10 years old, <strong>Comprehensive Insurance is non-negotiable</strong>. The cost of repairing modern sensors, LED lights, and bumpers is huge. Saving ₹10,000 on premium can cost you ₹1 Lakh in repairs.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "insurance",
     featuredImage: "https://img.freepik.com/premium-photo/car-keys-insurance-documents-close-up_392895-405185.jpg",
@@ -92,11 +89,7 @@ const insurancePosts = [
     </ul>
     
     <p><strong>Tip:</strong> Never let your policy lapse. Even a one-day gap resets your NCB to zero and requires fresh inspection.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "insurance",
     featuredImage: "https://tse1.mm.bing.net/th/id/OIP.iBUxmd-wSfIF66TXUJSqjwHaFT?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -143,11 +136,7 @@ const insurancePosts = [
       <tr><td>RSA</td><td>Medium</td><td>Older cars/Highway users</td></tr>
       <tr><td>RTI</td><td>Low</td><td>New cars only</td></tr>
     </table>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "insurance",
     featuredImage: "https://acko-cms.ackoassets.com/Creative_2_1_c5ec31ad5b.png?fm=webp&w=3840&q=75",
@@ -212,11 +201,7 @@ const insurancePosts = [
     </ul>
     
     <p><strong>Pro Tip:</strong> Always keep digital copies of your policy and RC on your phone. Use the insurer’s app for instant claim intimation.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "insurance",
     featuredImage: "https://www.iii.org/sites/default/files/p_woman_phone_501786484.jpg",
@@ -273,11 +258,7 @@ const insurancePosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Don't compromise on battery coverage. It’s the heart of your EV. Read the fine print regarding 'self-ignition' clauses.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "insurance",
     featuredImage: "https://mashmagazine.com.au/wp-content/uploads/2025/09/Electric-Car-Insurance-Australia-%E2%80%93-EV-Charging-at-Home-with-Paperwork.webp",
@@ -330,11 +311,7 @@ const insurancePosts = [
     </ul>
     
     <p><strong>Calculation Example:</strong> If OD premium is ₹20,000 and you have 50% NCB, you pay only ₹10,000. That’s a ₹10,000 saving!</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "insurance",
     featuredImage: "https://tse2.mm.bing.net/th/id/OIP.BytH73EToaTIyZZqhArF6gHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -393,11 +370,7 @@ const insurancePosts = [
     <p>If you use a private car for ride-hailing with private insurance, claims will be REJECTED. Always convert to commercial policy if using for Uber/Ola/BluSmart.</p>
     
     <p><strong>Tip:</strong> Fleet operators can negotiate bulk discounts with insurers. Maintain good claim history to lower premiums.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "insurance",
     featuredImage: "https://5.imimg.com/data5/SELLER/Default/2025/2/489449882/JJ/CP/YR/190767080/67804-whatsapp-image-2024-05-17-at-51030-pm-1-1-1000x1000.jpg",
@@ -449,11 +422,7 @@ const insurancePosts = [
     <p>If eligible (low income), Ayushman Bharat provides ₹5 Lakh/year cover for secondary and tertiary care. Check eligibility at PMJAY website.</p>
     
     <p><strong>Final Advice:</strong> Start early. Buying at 60 is cheaper than 65. Review policy annually for changes in health status.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "insurance",
     featuredImage: "https://img.freepik.com/premium-photo/elderly-couple-attentively-reviewing-insurance-policy-documents-home-financial-planning-concept_1015382-4515.jpg",
@@ -514,11 +483,7 @@ const insurancePosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Buy young. Premiums increase with age. Medical tests are good – they ensure policy validity.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "insurance",
     featuredImage: "https://static.pbcdn.in/cdn/images/bu/term/what-is-term-insurance-full-width-desktop-infographics.png",
@@ -575,11 +540,7 @@ const insurancePosts = [
     </ul>
     
     <p><strong>Tip:</strong> Buy insurance immediately after booking tickets. This covers trip cancellation due to unforeseen events before travel.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "insurance",
     featuredImage: "https://media.istockphoto.com/id/490022376/photo/travel-insurance-policy.jpg?s=612x612&w=0&k=20&c=E89gwJwGp-WoB30ASiWQJTxgM6yZHV9OCkpUMSu1G1w=",

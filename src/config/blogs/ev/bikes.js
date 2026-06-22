@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // EV Bikes Posts
 
 const evBikesPosts = [
@@ -36,11 +37,7 @@ const evBikesPosts = [
 
     <h2>Competitive Landscape</h2>
     <p>At ₹1.39 lakh, the S1 Pro Gen 3 competes with the Ather 450X Gen 4 (₹1.52 lakh) and TVS iQube ST (₹1.29 lakh). The Ola's range advantage and software ecosystem remain key differentiators.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "ev-bikes",
     featuredImage: "https://cdn.bikedekho.com/processedimages/ola-electric/2025-s1-pro/source/2025-s1-pro679ce0d5bd70a.jpg",
@@ -82,11 +79,7 @@ const evBikesPosts = [
 
     <h2>Verdict</h2>
     <p>The 450 Apex is the <strong>most accomplished electric scooter in India</strong>. At ₹1.89 lakh, it's not cheap — but the Brembo brakes, premium build quality, and Ather's reliable software ecosystem create a genuine premium experience. Rating: <strong>9.1/10</strong>.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-04-30",
     category: "ev-bikes",
     featuredImage: "https://tse2.mm.bing.net/th/id/OIP.e2IDjB89qSNVV1YeZHCUQwHaDp?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -131,11 +124,7 @@ const evBikesPosts = [
 
     <h2>Verdict</h2>
     <p>The iQube ST delivers honest, usable real-world range. For daily commutes under 50 km, range anxiety is completely eliminated. Its build quality and TVS service network make it the <strong>most worry-free EV scooter</strong> for practical Indian buyers. Rating: <strong>8.5/10</strong>.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-03-22",
     category: "ev-bikes",
     featuredImage: "https://blog.gaadikey.com/wp-content/uploads/2020/01/TVS-iQube-Electric-White-Scooter.jpg",

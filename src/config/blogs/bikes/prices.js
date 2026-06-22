@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Bikes Prices Posts
 
 const bikesPricesPosts = [
@@ -27,11 +28,7 @@ const bikesPricesPosts = [
 
     <h2>Buying Tip</h2>
     <p>The Hunter 350 remains the most affordable entry point into the RE ecosystem, while the new Himalayan 450 commands a premium for its advanced tech and off-road capability. Accessories like crash guards and windshields are often bundled in dealer offers.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "bikes-prices",
     featuredImage: "https://carroemotos.com.br/wp-content/uploads/2025/04/h1.jpg",
@@ -75,11 +72,7 @@ const bikesPricesPosts = [
 
     <h2>Market Insight</h2>
     <p>The Pulsar N250 has gained popularity due to its refined fuel-injected engine. The Chetak Urban variant offers a more affordable entry into premium electric scootering with classic styling.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "bikes-prices",
     featuredImage: "https://democraticjagat.com/upload/news/1610019238.jpg",
@@ -120,11 +113,7 @@ const bikesPricesPosts = [
       <li><strong>Karizma XMR:</strong> Hero's return to the performance segment with a fully faired 250cc bike.</li>
       <li><strong>Xpulse 200 4V:</strong> The Rally Edition limited run creates exclusivity for off-road enthusiasts.</li>
     </ul>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "bikes-prices",
     featuredImage: "https://stat.overdrive.in/wp-content/uploads/2023/06/Hero-Xtreme-160R.jpg",
@@ -162,11 +151,7 @@ const bikesPricesPosts = [
 
     <h2>Why Choose Yamaha?</h2>
     <p>Yamaha bikes hold their resale value exceptionally well. The MT-15 and R15 M are top choices for young enthusiasts, while the Fascino and RayZR dominate the family scooter segment with hybrid efficiency.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "bikes-prices",
     featuredImage: "https://c.ndtvimg.com/2025-05/n1142o9_yamaha-r3_625x300_30_May_25.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=800",
@@ -203,11 +188,7 @@ const bikesPricesPosts = [
 
     <h2>Value Proposition</h2>
     <p>The Apache RTR 200 4V price cut makes it the most value-for-money premium 200cc bike. The Raider 125 continues to disrupt the commuter segment with its sporty design and TFT console.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "bikes-prices",
     featuredImage: "https://www.rushlane.com/wp-content/uploads/2021/04/tvs-apache-sales-march-2021.jpg",
@@ -245,11 +226,7 @@ const bikesPricesPosts = [
 
     <h2>Performance Note</h2>
     <p>KTM bikes offer the highest power-to-weight ratio in their segments. The new 390 Adventure X is priced aggressively to compete with the BMW G 310 GS, offering superior off-road hardware.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "bikes-prices",
     featuredImage: "https://www.timesbull.com/wp-content/uploads/2025/11/KTM-Duke-390-vs-Husqvarna-Svartpilen-401-1024x576.jpg",
@@ -288,11 +265,7 @@ const bikesPricesPosts = [
 
     <h2>Reliability King</h2>
     <p>Honda's CB350 twins continue to be popular for their refined thump and premium finish. Suzuki's V-Strom SX250 is a strong contender in the entry-level adventure segment with its lightweight chassis.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "bikes-prices",
     featuredImage: "https://i.ytimg.com/vi/LbdL_aZPXns/maxresdefault.jpg",
@@ -331,11 +304,7 @@ const bikesPricesPosts = [
 
     <h2>EV Buying Tip</h2>
     <p>Prices shown are after FAME-II subsidy where applicable. Always check state-specific incentives which can further reduce the on-road price by ₹10,000-30,000 in states like Delhi and Maharashtra.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "bikes-prices",
     featuredImage: "https://tse3.mm.bing.net/th/id/OIP.Hb_2GpNxdz1tAzkorxT1SAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -380,11 +349,7 @@ const bikesPricesPosts = [
 
     <h2>Import Duty Note</h2>
     <p>These prices include high import duties. Triumph's locally assembled Speed 400 and Scrambler 400 X are significantly more affordable than fully imported units from BMW and Ducati.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "bikes-prices",
     featuredImage: "https://www.gearpatrol.com/wp-content/uploads/sites/2/2015/09/Triumph-BMW-Gear-Patrol-Lead-1440-jpg.webp?w=1440",
@@ -423,11 +388,7 @@ const bikesPricesPosts = [
 
     <h2>Final Advice</h2>
     <p>If mileage is your only priority, go for the Bajaj Platina or Hero HF Deluxe. If you want a bit more style and comfort, the Honda Shine 125 or Suzuki Access 125 are worth the extra ₹10,000.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "bikes-prices",
     featuredImage: "https://www.webbikeworld.com/wp-content/uploads/2022/12/2023-Honda-Motorcycles-Lineup.jpg",

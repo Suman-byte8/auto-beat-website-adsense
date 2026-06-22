@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Bikes News Posts
 
 const bikesNewsPosts = [
@@ -34,11 +35,7 @@ const bikesNewsPosts = [
     <p>The Karizma XMR 250 goes head-to-head with the Bajaj Pulsar NS250, KTM Duke 250, and Yamaha R15 V4. Hero's advantage lies in its pan-India service network (6,000+ touchpoints) and aggressive pricing that undercuts the Duke 250 by ₹30,000.</p>
 
     <p><em>Available in:</em> Racing Red, Stealth Black, and Blazing Blue. Bookings open at all Hero dealerships and the Hero Connect app.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-15",
     category: "bikes-news",
     featuredImage: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
@@ -83,11 +80,7 @@ const bikesNewsPosts = [
 
     <h2>Pricing vs. Competition</h2>
     <p>The N160 Twin Disc at ₹1.40 lakh competes with the Honda SP160 (₹1.20 lakh), TVS Apache RTR 160 4V (₹1.23 lakh), and Yamaha FZ-S V4 (₹1.35 lakh). The dual-channel ABS differentiates it strongly from most rivals in this price band.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-04-20",
     category: "bikes-news",
     featuredImage: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800&q=80",
@@ -128,11 +121,7 @@ const bikesNewsPosts = [
 
     <h2>Availability</h2>
     <p>The Apache RTR 310 is available in three colors: Matte Black with Red, Pearl White, and Racing Yellow. It goes up against the KTM Duke 390 (₹3.11 lakh) and Bajaj Dominar 400 (₹2.39 lakh).</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-03-18",
     category: "bikes-news",
     featuredImage: "https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?w=800&q=80",

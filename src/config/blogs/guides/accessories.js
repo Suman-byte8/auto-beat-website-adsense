@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Accessories Posts
 
 const accessoriesPosts = [
@@ -47,11 +48,7 @@ const accessoriesPosts = [
     </ul>
     
     <p><strong>Pro Tip:</strong> Always buy from authorized sellers to avoid counterfeit electronics. For safety gear like dash cams, check recent reviews for reliability in Indian heat.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "accessories",
     featuredImage: "https://i5.walmartimages.com/seo/Just-Released-Mobile-Phone-Holder-Car-Rearview-Mirror-Recorder-1080p-Full-HD-Loop-Recording-G-Sensor-Night-Vision-Parking-Assist-Dashcam-Rear-Camera_e5e70c7b-71a7-4c02-9e52-789e472c213a.89c52a230f3fd8ab1d1d60a53cb0412c.jpeg",
@@ -120,11 +117,7 @@ const accessoriesPosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Gear is a one-time investment that can save your life. Don't buy used helmets (internal foam degrades). Try before you buy for fit. Ride safe!</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "accessories",
     featuredImage: "https://tse4.mm.bing.net/th/id/OIP.vOT9ATDkbZtXRzkbo-zS4gHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -194,11 +187,7 @@ const accessoriesPosts = [
     </ol>
     
     <p><strong>Pro Tip:</strong> Wash your car in the shade. Never wash under direct sunlight as soap dries too fast and leaves spots. Maintain your kit, and your car will thank you with resale value.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "accessories",
     featuredImage: "https://bulao.pk/wp-content/uploads/2025/09/AJfQ9KTOC1y-sDIoiPxkeE7vPlBCMmOs.jpg",
@@ -262,11 +251,7 @@ const accessoriesPosts = [
     </ul>
     
     <p><strong>Pro Tip:</strong> Test all accessories on a weekend ride before the big trip. Ensure luggage is balanced and doesn’t affect handling. Pack light – every kilogram counts on mountains.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "accessories",
     featuredImage: "https://tse2.mm.bing.net/th/id/OIP.e3lCGZ7H71eoWIWQXhi9EwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -326,11 +311,7 @@ const accessoriesPosts = [
     </ul>
     
     <p><strong>Final Thought:</strong> Start with connectivity (Wireless AA/CP) and safety (Dash Cam). Then add comfort and style. Don't overload your car with unnecessary gadgets that distract while driving.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "accessories",
     featuredImage: "https://www.preh.com/fileadmin/_processed_/f/2/csm_Titelbild_-_Copy_b66a7e61bc.jpg",
@@ -381,11 +362,7 @@ const accessoriesPosts = [
     </ul>
     
     <p><strong>Safety Tip:</strong> Avoid riding/driving through water deeper than half your wheel height. Engine hydrolock is expensive to repair. If stalled, do NOT restart.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "accessories",
     featuredImage: "https://tse3.mm.bing.net/th/id/OIP.IDyJlb9q-d3dzMgdwBN7HwHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",

@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Buying Guides Posts
 
 const buyingGuidesPosts = [
@@ -68,11 +69,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Don't rush. Compare at least three shortlisted cars. Read owner reviews for long-term reliability issues. And remember, the best car is the one that fits your specific lifestyle, not just the one with the most features.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "buying-guide",
     featuredImage: "https://img.freepik.com/premium-photo/beautiful-young-couple-signs-documents-car-dealership-showroom_93675-92952.jpg",
@@ -138,11 +135,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> If you have home charging and a fixed daily route under 80 km, an electric scooter is a no-brainer for savings and convenience. If you frequently tour or lack charging access, stick to petrol or hybrid options for now.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "buying-guide",
     featuredImage: "https://ampere.greaveselectricmobility.com/storage/posts/April2026/g6R94c8ucbysUjsSaS0I.webp",
@@ -209,11 +202,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Pro Tip:</strong> Always take a test drive with the whole family. Let everyone sit in the back. Check if child seats fit easily. The best spec sheet means nothing if your family isn't comfortable.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "buying-guide",
     featuredImage: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1FTcA3.img?w=768&h=431&m=6&x=235&y=159&s=30&d=30",
@@ -285,11 +274,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Don't buy based on peer pressure. Buy what suits <em>your</em> body type and riding needs. Take a test ride. Feel the weight. Check the reach. Your first bike should make you want to ride, not struggle.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "buying-guide",
     featuredImage: "https://cdn-fastly.motorcycle.com/media/2023/04/13/11486260/motorcycle-beginner-rider-training.jpg?size=720x845&nocrop=1",
@@ -362,11 +347,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Warning:</strong> Avoid cars with major accident history, flood damage, or unclear paperwork. If a deal looks too good to be true, it probably is. Walk away.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "buying-guide",
     featuredImage: "https://inspector.ae/wp-content/uploads/2025/01/2Hmd00PvQ_adljAgq9qgOw-1024x574.webp",
@@ -436,11 +417,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Invest in a good quality Wallbox if you can. It’s safer, faster, and adds convenience. Always use certified electricians for installation. Never compromise on earthing.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "buying-guide",
     featuredImage: "https://tse4.mm.bing.net/th/id/OIP.dMvcUlSz9yqc10IRs2jurQHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -509,11 +486,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Thought:</strong> Spend on safety first. A good helmet is cheaper than a hospital bill. Ride safe, ride smart.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "buying-guide",
     featuredImage: "https://static.wixstatic.com/media/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg/v1/fill/w_980,h_560,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg",
@@ -587,11 +560,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Never skip Zero Dep for new cars. It’s the most valuable add-on. Compare policies online, but prioritize claim settlement reputation over saving ₹1,000.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "buying-guide",
     featuredImage: "https://img.freepik.com/premium-photo/car-keys-insurance-documents-close-up_392895-405185.jpg",
@@ -665,11 +634,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Emergency Kit for Monsoon:</strong> Torch, umbrella, raincoat, tow rope, jumper cables, and a charged phone. Stay safe!</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "buying-guide",
     featuredImage: "https://media.torque.com.sg/public/2019/04/21549073_m.jpg",
@@ -750,11 +715,7 @@ const buyingGuidesPosts = [
     </ul>
     
     <p><strong>Final Advice:</strong> Always ask the dealer for a detailed breakdown of subsidies. Verify eligibility on the official FAME portal (fame-india.gov.in) if in doubt. Don't let dealers hide subsidies in 'handling charges'.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "buying-guide",
     featuredImage: "https://electricvehicletalks.com/wp-content/uploads/2025/03/Government-EV-Subsidies-How-to-Apply-and-Maximize-Your-Savings.webp",

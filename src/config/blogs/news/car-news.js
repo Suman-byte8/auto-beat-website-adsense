@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Car News Posts
 
 const carNewsPosts = [
@@ -33,11 +34,7 @@ const carNewsPosts = [
     <p>With this launch, Tata Motors now offers the Curvv EV in three battery configurations: Standard Range (45 kWh, ₹16.49 lakh), Long Range (55 kWh, ₹17.99 lakh), and Max Range (64 kWh, ₹18.99 lakh). Bookings are open via the Tata Motors website and dealerships, with deliveries commencing from June 2026. The company also announced a <strong>8-year/1.6 lakh km warranty</strong> on the battery pack.</p>
     
     <p><em>Pro Tip:</em> Early bird customers booking before June 30, 2026, receive free home charger installation and 1 year of complimentary roadside assistance.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "cars-news",
     featuredImage: "https://automobilehive.com/wp-content/uploads/2024/09/image-of-Tata-Curvv-EV-1-1024x576.jpg",
@@ -83,11 +80,7 @@ const carNewsPosts = [
 
     <h2>What's Next?</h2>
     <p>Mahindra plans to launch the smaller <strong>BE 6e</strong> electric SUV in August 2026, followed by an electric Thar and Scorpio-N by 2027. The XEV 9e's strong booking numbers signal growing consumer confidence in Indian EVs beyond the sub-₹15 lakh segment.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "cars-news",
     featuredImage: "https://i.pinimg.com/736x/a5/53/8e/a5538e67a88a09d27f00e099784ec896.jpg",
@@ -136,11 +129,7 @@ const carNewsPosts = [
     <p>By democratizing ADAS technology, Hyundai aims to strengthen the Creta's leadership in the competitive compact SUV segment. With over 1.2 million units sold since 2015, the Creta faces stiff competition from the Kia Seltos, Maruti Grand Vitara, and Tata Curvv. This safety-first update could prove decisive for family buyers prioritizing occupant protection.</p>
     
     <p><em>Expert Take:</em> "Making ADAS standard is a bold move that raises the benchmark for the segment. Competitors will now face pressure to follow suit or risk appearing outdated on safety." — Automotive Safety Analyst, Global NCAP India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "cars-news",
     featuredImage: "https://i.pinimg.com/736x/6a/be/8b/6abe8b13809cb443dc41a94ececa2087.jpg",
@@ -194,11 +183,7 @@ const carNewsPosts = [
     <p>Maruti Suzuki's extensive service network (3,000+ touchpoints) and lower maintenance costs further strengthen its value proposition.</p>
     
     <p><em>Buyer Advice:</em> The price cut is valid for bookings made between May 25 - June 30, 2026. Existing bookings will be honored at the revised price if delivery occurs before July 31.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "cars-news",
     featuredImage: "https://i.pinimg.com/736x/46/2b/ae/462bae256804e50df32e618a77ccf17b.jpg",
@@ -251,11 +236,7 @@ const carNewsPosts = [
     <p>MG's BaaS pilot could accelerate EV adoption in India by addressing two key barriers: high upfront cost and battery anxiety. If successful, expect other manufacturers to explore similar models, especially for sub-₹10 lakh EVs. However, challenges remain around battery standardization, swap infrastructure, and residual value calculations.</p>
     
     <p><em>Expert Opinion:</em> "BaaS makes sense for city cars with predictable usage. But widespread adoption requires industry-wide battery standards and robust second-life recycling ecosystems." — Dr. Anjali Menon, EV Policy Researcher</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "cars-news",
     featuredImage: "https://i.pinimg.com/736x/71/6c/06/716c0691fbcb685182be9cc7ec558e83.jpg",
@@ -309,11 +290,7 @@ const carNewsPosts = [
     <p>With India's CAFE II norms tightening in 2027 and hybrid demand growing 300% YoY, Honda is accelerating electrification without waiting for full EV infrastructure. The Elevate e:HEV serves as a bridge technology while the brand develops its first dedicated EV for India (expected 2028).</p>
     
     <p><em>Insider Note:</em> Honda is reportedly offering 5-year/1 lakh km warranty on the hybrid battery and free scheduled maintenance for the first 3 years to attract early adopters.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "cars-news",
     featuredImage: "https://i.pinimg.com/1200x/4c/b6/c9/4cb6c9af21c1d7be87f2df807cbdbb3a.jpg",
@@ -373,11 +350,7 @@ const carNewsPosts = [
     <p>Tata's ability to score 5 stars under these tougher norms demonstrates significant R&D investment in passive safety.</p>
     
     <p><em>Statement from Tata Motors:</em> "This recognition reaffirms our commitment to making advanced safety accessible to every Indian family. The Nexon facelift's 5-star rating is not just an award—it's a promise." — Shailesh Chandra, MD, Tata Passenger Electric Mobility</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "cars-news",
     featuredImage: "https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80",
@@ -429,11 +402,7 @@ const carNewsPosts = [
     </ul>
     
     <p><em>Executive Quote:</em> "The 1 lakh milestone reflects Indian customers' smart choice for sustainable mobility. We remain committed to offering 'Multi-Pathway' electrification solutions tailored to India's diverse needs." — Vikram Gulati, Senior Vice President, Sales, TKM</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "cars-news",
     featuredImage: "https://i.pinimg.com/736x/a8/13/64/a81364702934c37747515442588d52f4.jpg",
@@ -501,11 +470,7 @@ const carNewsPosts = [
     <p><em>Note:</em> Prices are ex-showroom, Delhi. Road tax and insurance extra.</p>
     
     <p><em>Market Outlook:</em> With the Carens facelift, Kia strengthens its position in the 6/7-seater MPV segment against rivals like the Maruti XL6, Toyota Innova Hycross, and Mahindra Marazzo. The turbo-petrol option specifically targets buyers seeking SUV-like performance in an MPV package.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "cars-news",
     featuredImage: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80",
@@ -575,11 +540,7 @@ const carNewsPosts = [
     </ol>
     
     <p><em>Expert Take:</em> "While not a true off-roader, the Kushaq Adventure Edition offers compelling styling and practical upgrades for weekend explorers. At ₹16.49 lakh, it undercuts rivals like the Jeep Meridian and MG Hector Plus while delivering Skoda's signature driving dynamics." — Automotive Journalist, Overland India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "cars-news",
     featuredImage: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",

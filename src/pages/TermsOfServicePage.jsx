@@ -1,11 +1,14 @@
 import { Helmet } from "../components/Helmet";
+import siteConfig from "../config/siteConfig";
 
 export default function TermsOfServicePage() {
   return (
     <>
       <Helmet
-        title="Terms of Service"
-        description="Read AutoStream's Terms of Service to understand the rules and guidelines for using our website."
+        title="Terms of Service - AutoBeat.in"
+        description={`Read ${siteConfig.name}'s Terms of Service to understand the rules and guidelines for using our website.`}
+        keywords="terms of service, terms and conditions, website rules"
+        noindex={false}
       />
       <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-bold text-gray-900">Terms of Service</h1>
@@ -15,7 +18,7 @@ export default function TermsOfServicePage() {
 
           <p>
             Please read these Terms of Service ("Terms") carefully before using the{" "}
-            <strong>AutoStream</strong> website. By accessing or using our website, you agree to be
+            <strong>{siteConfig.name}</strong> website. By accessing or using our website, you agree to be
             bound by these Terms. If you do not agree, please do not use our website.
           </p>
 

@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // EV News Posts
 
 const evNewsPosts =[
@@ -46,11 +47,7 @@ const evNewsPosts =[
     <p>With Tata's extensive service network (1,200+ touchpoints) and the growing ZeeZoo charging infrastructure, ownership confidence remains high.</p>
     
     <p><em>Expert Take:</em> "The Punch EV Long Range hits the sweet spot for urban families seeking an affordable EV with genuine inter-city capability. At ₹14.99 lakh, it democratizes long-range electric mobility." — EV Analyst, Indian Auto Press</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "ev-cars",
     featuredImage: "https://www.v3cars.com/media/model-imgs/1705644797-02-punch-ev-front-quater-exterior.webp",
@@ -112,11 +109,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Quote:</em> "The BE.6e represents our commitment to offering world-class electric mobility tailored for Indian conditions. With 500 km range and 800V fast charging, we're eliminating the key barriers to EV adoption." — Anish Shah, MD & CEO, Mahindra Group</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "ev-cars",
     featuredImage: "https://media.zigcdn.com/media/content/2024/Nov/674760a5a20be.png?tr=w-930",
@@ -171,11 +164,7 @@ const evNewsPosts =[
     <p>Hyundai's advantages include superior charging speed, spacious interior, and strong after-sales network.</p>
     
     <p><em>Buyer Advice:</em> The price reduction is valid for bookings made between May 25 - July 31, 2026. Existing bookings will be honored at the revised price if delivery occurs before August 31.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "ev-cars",
     featuredImage: "https://tse4.mm.bing.net/th/id/OIP.btDtEQpzTaI7Y0pvjFy_KgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -228,11 +217,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Statement:</em> "The EV9 represents Kia's ambition to lead in the premium electric SUV segment. With three-row practicality, cutting-edge technology, and 500+ km range, we're offering a compelling alternative to European luxury EVs." — Tae Jin Park, CEO, Kia India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "ev-cars",
     featuredImage: "https://d2v1gjawtegg5z.cloudfront.net/uploads/files/000/769/416/original/kia_EV9_2024_asset-carousel-1.jpg?1707669965",
@@ -295,11 +280,7 @@ const evNewsPosts =[
     <p>BYD's advantages include superior electric-only range, Blade Battery safety credentials, and aggressive pricing.</p>
     
     <p><em>Industry Insight:</em> "The Seal U DM-i could be a game-changer for Indian buyers hesitant about pure EVs. With 100 km electric range covering most daily commutes and hybrid capability for long trips, it addresses both environmental concerns and practicality." — Automotive Analyst, ICRA</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "ev-cars",
     featuredImage: "https://i.ytimg.com/vi/AahB5QziWQw/maxresdefault.jpg",
@@ -361,11 +342,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Quote:</em> "The EQA facelift embodies our commitment to electric luxury without compromise. With extended range, cutting-edge technology, and Mercedes-Benz craftsmanship, we're redefining premium electric mobility for Indian customers." — Martin Schwenk, MD & CEO, Mercedes-Benz India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "ev-cars",
     featuredImage: "https://www.autohit.co.uk/wp-content/uploads/2025/10/Mercedes-EQA-2026.webp",
@@ -427,11 +404,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Owner Feedback:</em> "After the update, I'm consistently getting 45-50 km more range on my daily Mumbai-Pune commute. The smarter regen braking feels more intuitive in stop-and-go traffic." — Rohan Mehta, iX1 Owner, Pune</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "ev-cars",
     featuredImage: "https://ev-database.org/img/auto/BMW_iX1_2022/BMW_iX1_2022-15@2x.jpg",
@@ -493,11 +466,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Statement:</em> "The Q4 Sportback e-tron embodies Audi's progressive luxury philosophy in the electric era. With its striking design, advanced technology, and quattro capability, we're offering a compelling alternative in the premium electric coupe-SUV segment." -- Balbir Singh Dhillon, Head, Audi India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "ev-cars",
     featuredImage: "https://tse1.mm.bing.net/th?q=2026%20Audi%20Q4%20Sportback%20e-tron%20SUV%20Colors",
@@ -559,11 +528,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Quote:</em> "The EX30 represents Volvo's commitment to making premium electric mobility accessible without compromising on safety, sustainability, or Scandinavian design. With class-leading efficiency and advanced technology, we're setting a new benchmark in the compact electric SUV segment." -- Thomas Ingelath, Senior Vice President Design, Volvo Cars</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "ev-cars",
     featuredImage: "https://imgd.aeplcdn.com/370x208/n/c9jt8hb_1873662.jpg?q=80",
@@ -637,11 +602,7 @@ const evNewsPosts =[
     </ol>
     
     <p><em>Industry Insight:</em> "The Ariya's testing in India signals Nissan's serious intent to compete in the premium EV segment. With its advanced technology, spacious interior, and e-4ORCE AWD capability, it could appeal to buyers seeking an alternative to European luxury EVs." — Automotive Analyst, CRISIL</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "ev-cars",
     featuredImage: "https://th.bing.com/th/id/OIP.TS_Tc1wIq9569SFnwsyW4AHaEo?w=276&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
@@ -719,11 +680,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Statement:</em> "The Elroq represents Skoda's commitment to sustainable mobility without compromising on space, practicality, or Czech engineering. We're carefully preparing for its India launch to ensure it meets the unique needs of Indian customers." — Zac Hollis, Brand Director, Skoda Auto India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-18",
     category: "ev-cars",
     featuredImage: "https://cdn.motor1.com/images/mgl/W8YE1q/s3/skoda-elroq-sportline-2025-in-race-blau-metallic.jpg",
@@ -798,11 +755,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Comment:</em> "The ID.4 GTX represents the exciting intersection of electric mobility and driving pleasure. While we're still evaluating its India introduction, customer feedback on performance EVs is encouraging. We'll share concrete plans once our assessment is complete." — Steffen Knapp, Director, Volkswagen Passenger Cars India</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-17",
     category: "ev-cars",
     featuredImage: "https://images-bonnier.imgix.net/files/bil/production/VW-ID.4-GTX-test-anmeldelse-pris-raekkevidde-opladning-Bil-Magasinet-elbil-familiebil-garanti7.jpeg?auto=format",
@@ -863,11 +816,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Rider Feedback:</em> "The customizable ride modes are a game-changer. I've created a 'City Commute' profile with gentle throttle response for traffic and a 'Weekend Ride' profile with sportier settings for open roads. The navigation haptics make following directions much safer." — Priya Sharma, 450X Gen4 Owner, Bangalore</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-16",
     category: "ev-cars",
     featuredImage: "https://www.atherenergy.lk/ather-asset/images/450-dashboard-x-d.webp",
@@ -939,11 +888,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Executive Statement:</em> "Infrastructure is the backbone of EV adoption. By expanding our Hypercharger network to 3,000 stations, we're eliminating range anxiety and making electric mobility convenient for millions of Indians. This is just the beginning of our commitment to building India's most accessible charging ecosystem." — Bhavish Aggarwal, Founder & CEO, Ola Electric</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-15",
     category: "ev-bikes",
     featuredImage: "https://english.cdn.zeenews.com/sites/default/files/2021/12/30/1000901-ola-charger.jpg",
@@ -1012,11 +957,7 @@ const evNewsPosts =[
     </ul>
     
     <p><em>Industry Outlook:</em> "Crossing 2 million EVs is a testament to India's commitment to sustainable mobility. With improving products, expanding infrastructure, and supportive policies, we're on track to reach 10 million cumulative EVs by 2030." — Sohinder Gill, Director General, SMEV</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-14",
     category: "ev-cars",
     featuredImage: "https://tse4.mm.bing.net/th/id/OIP.4Rj3WOjh5gWkm2s9oNfIKQHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",

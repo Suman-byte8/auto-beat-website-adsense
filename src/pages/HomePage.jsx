@@ -1,20 +1,32 @@
 import { Helmet } from "../components/Helmet";
+import JsonLd from "../components/JsonLd";
 import BlogCard from "../components/BlogCard";
 import { AdGroup } from "../components/AdUnit";
 import { homepageAdLayout } from "../config/adsConfig";
 import { getFeaturedPosts, getRecentPosts, categoryNames } from "../config/blogData";
+import {
+  generateOrganizationSchema,
+  generateWebsiteSchema,
+} from "../services/seoService";
 import { Link } from "react-router-dom";
 
 export default function HomePage() {
   const featuredPosts = getFeaturedPosts(4);
   const recentPosts = getRecentPosts(null, 8);
 
+  const organizationSchema = generateOrganizationSchema();
+  const websiteSchema = generateWebsiteSchema();
+
   return (
     <>
       <Helmet
         title="Automotive News, Reviews & Guides"
         description="Your daily source for automotive news, in-depth reviews, buying guides, and motorsport coverage."
+        ogImage="https://autobeat.in/images/og-default.jpg"
+        keywords="automotive news, car reviews, bike news, EV news, car prices, buying guides, motorsport"
       />
+
+      <JsonLd schemas={[organizationSchema, websiteSchema]} />
 
       {/* Ad: Banner (desktop) + Mobile Banner */}
       <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">

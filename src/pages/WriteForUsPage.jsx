@@ -7,8 +7,9 @@ export default function WriteForUsPage() {
   return (
     <>
       <Helmet
-        title="Write for Us / Tip Us"
-        description={`Contribute to ${siteConfig.name} or send us a news tip.`}
+        title="Write for Us / Tip Us - AutoBeat.in"
+        description={`Contribute articles to ${siteConfig.name} or send us automotive news tips and updates.`}
+        keywords="write for us, automotive tips, submit news, contribute article"
       />
 
       {/* Ad: Top Banner */}

@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Regional Posts
 
 const regionalPosts = [
@@ -45,11 +46,7 @@ const regionalPosts = [
     </ul>
 
     <p><em>Note:</em> Subsidies are subject to fund availability and may close before the stated vehicle count limits if the annual budget is exhausted. Apply early for guaranteed benefit.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "regional",
     featuredImage: "https://www.carbike360.com/_next/image?url=https:%2F%2Fcb360static.s3.ap-south-1.amazonaws.com%2Fsmall_State_Wise_Subsidy_for_Electric_Vehicle_a263c2112a.png&w=750&q=100",
@@ -96,11 +93,7 @@ const regionalPosts = [
 
     <h2>State Government Support</h2>
     <p>The West Bengal Industrial Development Corporation (WBIDC) has offered a 10-year electricity duty exemption, subsidized land at ₹1 crore/acre, and stamp duty waiver for the project.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-04-28",
     category: "regional",
     featuredImage: "https://www.tatamotors.com/wp-content/uploads/2024/01/Image-2-lowres.jpg",
@@ -147,11 +140,7 @@ const regionalPosts = [
     </ul>
 
     <p>Despite challenges, the electric mobility transformation in Malda stands as a model for semi-urban EV adoption across eastern India.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-08",
     category: "regional",
     featuredImage: "https://storage.googleapis.com/tagthai-prd-content/tuk_tukblue_tuk_tuk_thai_style_taxi_bangkok_thailand_bda735d334/tuk_tukblue_tuk_tuk_thai_style_taxi_bangkok_thailand_bda735d334.jpg",

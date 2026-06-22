@@ -1,11 +1,14 @@
 import { Helmet } from "../components/Helmet";
+import siteConfig from "../config/siteConfig";
 
 export default function PrivacyPolicyPage() {
   return (
     <>
       <Helmet
-        title="Privacy Policy"
-        description="Read AutoStream's Privacy Policy to understand how we collect, use, and protect your personal information."
+        title="Privacy Policy - AutoBeat.in"
+        description={`Read ${siteConfig.name}'s Privacy Policy to understand how we collect, use, and protect your personal information.`}
+        keywords="privacy policy, data protection, user information"
+        noindex={false}
       />
       <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-bold text-gray-900">Privacy Policy</h1>
@@ -14,7 +17,7 @@ export default function PrivacyPolicyPage() {
         <div className="prose prose-lg mt-8 max-w-none text-gray-700">
 
           <p>
-            Welcome to <strong>AutoStream</strong> ("we", "our", or "us"). We are committed to
+            Welcome to <strong>{siteConfig.name}</strong> ("we", "our", or "us"). We are committed to
             protecting your personal information and your right to privacy. This Privacy Policy
             explains how we collect, use, disclose, and safeguard your information when you visit
             our website.

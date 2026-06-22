@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Car Prices Posts
 
 const carsPricesPosts = [
@@ -45,11 +46,7 @@ const carsPricesPosts = [
       <li><strong>CNG Availability:</strong> WagonR, Swift, Dzire, Ertiga, and XL6 continue to offer factory-fitted CNG options, crucial for high-run users.</li>
       <li><strong>Entry Level:</strong> Alto K10 and S-Presso remain the most affordable entry points into new car ownership.</li>
     </ul>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "cars-prices",
     featuredImage: "https://gadgets180.com/wp-content/uploads/2025/12/grand-vitara-2026.webp",
@@ -94,11 +91,7 @@ const carsPricesPosts = [
       <li><strong>Turbo Petrol Popularity:</strong> 1.0L Turbo (Hyundai) and 1.4L Turbo (Kia) remain popular for performance seekers.</li>
       <li><strong>EV Lineup:</strong> Hyundai Ioniq 5 prices reduced by ₹2 Lakh recently, making it more competitive against Kia EV6.</li>
     </ul>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "cars-prices",
     featuredImage: "https://carfromjapan.com/wp-content/uploads/2021/11/Hyundai-and-Kia-logos-1024x576.jpg",
@@ -155,11 +148,7 @@ const carsPricesPosts = [
       <li><strong>Mahindra's Premium Push:</strong> XUV700 and Scorpio-N continue to command waiting periods due to high demand.</li>
       <li><strong>Safety:</strong> Most Tata and Mahindra cars come with 5-star Global NCAP ratings, justifying their price premium.</li>
     </ul>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "cars-prices",
     featuredImage: "https://fossbytes.com/wp-content/uploads/2021/05/Tata-Safari-Vs-Mahindra-XUV500-Best-SUV-in-India.jpg",
@@ -217,11 +206,7 @@ const carsPricesPosts = [
       <li><strong>Toyota/Honda:</strong> Best for resale value and low maintenance. Hyryder/City e:HEV are efficiency kings.</li>
       <li><strong>Skoda/VW:</strong> Best for driving pleasure and build quality. 1.5 TSI engines are powerful but require premium fuel for best performance.</li>
     </ul>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "cars-prices",
     featuredImage: "https://static3.toyotabharat.com/assets/toyota-360/images/one3d-entrance-static.jpg",
@@ -279,11 +264,7 @@ const carsPricesPosts = [
 
     <h2>Note on Pricing</h2>
     <p>Luxury car prices are highly dependent on customization and optional packages. On-road prices can be 15-20% higher than ex-showroom due to high RTO taxes in states like Karnataka and Maharashtra. Always check with local dealers for current offers and exchange bonuses.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "cars-prices",
     featuredImage: "https://tse4.mm.bing.net/th/id/OIP.7HxLdl-iRH1RXNOU80uE0AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",

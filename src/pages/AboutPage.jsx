@@ -1,12 +1,22 @@
 import { Helmet } from "../components/Helmet";
+import JsonLd from "../components/JsonLd";
 import siteConfig from "../config/siteConfig";
 import { AdGroup } from "../components/AdUnit";
 import { listingAdLayout } from "../config/adsConfig";
+import { generateOrganizationSchema } from "../services/seoService";
 
 export default function AboutPage() {
+  const organizationSchema = generateOrganizationSchema();
+
   return (
     <>
-      <Helmet title="About Us" description={`Learn more about ${siteConfig.name} and our mission.`} />
+      <Helmet
+        title="About Us - AutoBeat.in"
+        description={`Learn more about ${siteConfig.name} and our mission to deliver the latest automotive news, reviews, and guides.`}
+        keywords="about autobeat, automotive blog, car reviews, bike news"
+      />
+
+      <JsonLd schemas={[organizationSchema]} />
 
       {/* Ad: Top Banner */}
       <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">

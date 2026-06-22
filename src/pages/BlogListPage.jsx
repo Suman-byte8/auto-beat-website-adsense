@@ -1,5 +1,6 @@
 import { useLocation, useSearchParams, Link } from "react-router-dom";
 import { Helmet } from "../components/Helmet";
+import JsonLd from "../components/JsonLd";
 import BlogCard from "../components/BlogCard";
 import Pagination from "../components/Pagination";
 import { AdGroup } from "../components/AdUnit";
@@ -9,6 +10,10 @@ import {
   categoryNames,
   categoryParents,
 } from "../config/blogData";
+import {
+  getCategoryMetadata,
+  generateBreadcrumbSchema,
+} from "../services/seoService";
 import navigationConfig from "../config/navigationConfig";
 
 // Map URL path (without leading slash) to category slug
@@ -49,6 +54,9 @@ export default function BlogListPage() {
 
   const parentId = categoryParents[currentCategory];
 
+  // Get SEO metadata for this category
+  const categoryMeta = getCategoryMetadata(currentCategory);
+
   // Breadcrumbs
   const breadcrumbs = [{ label: "Home", path: "/" }];
   if (parentId) {
@@ -62,12 +70,18 @@ export default function BlogListPage() {
   }
   breadcrumbs.push({ label: categoryLabel, path: "" });
 
+  // Generate breadcrumb schema
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
+
   return (
     <>
       <Helmet
-        title={`${categoryLabel} Archives`}
-        description={`Browse all articles in ${categoryLabel}.`}
+        title={categoryMeta.title}
+        description={categoryMeta.description}
+        keywords={categoryMeta.keywords}
       />
+
+      <JsonLd schemas={[breadcrumbSchema]} />
 
       {/* Ad: Top Banner */}
       <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">

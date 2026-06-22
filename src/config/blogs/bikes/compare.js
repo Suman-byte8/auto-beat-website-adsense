@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Bikes Compare Posts
 
 const bikesComparePosts = [
@@ -41,11 +42,7 @@ const bikesComparePosts = [
     <h2>Verdict</h2>
     <p><strong>Buy the RE Meteor 350 if:</strong> You love that iconic thumper character, plan lots of highway cruising, and want the Tripper navigation convenience.<br/>
     <strong>Buy the Honda CB350 if:</strong> You want the most refined, fuel-efficient 350cc on the market with Honda's legendary reliability and HSTC safety net.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-18",
     category: "bikes-compare",
     featuredImage: "https://img-cdn.thepublive.com/fit-in/1280x960/filters:format(webp)/dnp-english/media/post_attachments/wp-content/uploads/2023/11/20231120_090629.webp",
@@ -91,11 +88,7 @@ const bikesComparePosts = [
     <h2>Verdict</h2>
     <p><strong>Pulsar NS200:</strong> Best value streetfighter — 90% of the performance at 80% of the price. Ideal for daily+weekend use.<br/>
     <strong>KTM Duke 200:</strong> Worth the premium if you track or aggressively canyon-carve. The chassis, suspension, and slipper clutch make it a genuinely better handler.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-04-08",
     category: "bikes-compare",
     featuredImage: "https://media.zigcdn.com/media/content/2023/Mar/64145d39cef1f.jpg?tr=w-930",
@@ -147,11 +140,7 @@ const bikesComparePosts = [
     <h2>Verdict</h2>
     <p><strong>Hero Xpulse 200:</strong> The best entry point into adventure riding. Perfect for light trails, occasional mountain rides, and building off-road skills on a budget.<br/>
     <strong>RE Himalayan 450:</strong> Worth every rupee if you plan multi-day expeditions to Leh, Spiti, or the Northeast. The performance, comfort, and technology gap is real at those distances.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-03-10",
     category: "bikes-compare",
     featuredImage: "https://imgd.aeplcdn.com/642x336/n/cw/ec/98203/royalenfield-himalayan-right-side-view6.jpeg?wm=2&q=80",

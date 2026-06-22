@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Vehicle Reviews Posts
 
 const vehicleReviewsPosts = [
@@ -70,11 +71,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.2/5</strong> – The Curvv EV Long Range proves that electric mobility can be stylish, practical, and affordable. While real-world range falls short of ARAI claims (as with all EVs), the overall package represents exceptional value in India's evolving EV landscape.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "cars-reviews",
     featuredImage: "https://ppstata.com/wp-content/uploads/2024/08/Curvv-Pristine-White-1.jpg",
@@ -162,11 +159,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.4/5</strong> – The Mahindra XEV 9e proves that Indian manufacturers can compete with global premium EVs. Its blend of range, technology, and practicality makes it a compelling choice for discerning electric SUV buyers.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "cars-reviews",
     featuredImage: "https://cdni.autocarindia.com/Utils/ImageResizer.ashx?n=https://cdni.autocarindia.com/Galleries/20241126091044_Mahindra_XEV_9e_red.png&w=736&h=488&q=75&c=1",
@@ -254,11 +247,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.1/5</strong> – The Hyundai Creta facelift doubles down on its strengths: comfort, technology, and safety. By making ADAS standard, Hyundai raises the segment benchmark and reinforces the Creta's position as India's most sensible family SUV.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "cars-reviews",
     featuredImage: "https://clickpetroleoegas.com.br/wp-content/uploads/2025/04/nova-hyundai-creta-2026.jpg",
@@ -346,11 +335,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.0/5</strong> – The Royal Enfield Hunter 350 Retro Limited Edition successfully blends vintage charm with modern urban practicality. While not the most powerful or feature-packed motorcycle in its class, it delivers an emotionally engaging ownership experience that's hard to quantify on a spec sheet.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "bikes-reviews",
     featuredImage: "https://www.bikes4sale.in/pictures/default/royal-enfield-hunter-350-retro/royal-enfield-hunter-350-retro-pic-1.jpg",
@@ -447,11 +432,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.3/5</strong> – The KTM 390 Adventure X delivers genuine off-road capability without sacrificing on-road usability. While its tall seat height and firm suspension demand rider commitment, those who embrace its purpose will find it an incredibly rewarding adventure companion.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "bikes-reviews",
     featuredImage: "https://images.carandbike.com/cms/articles/2023/6/3207492/KTM_390_ADV_X_Static_1_3f96219f38.jpg",
@@ -549,11 +530,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.2/5</strong> – The Ola Electric Roadster Pro Max successfully translates electric vehicle advantages to the motorcycle segment. While charging infrastructure remains a consideration for long-distance travel, its blend of performance, technology, and running cost savings makes it a compelling choice for urban commuters ready to embrace electric mobility.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "bikes-reviews",
     featuredImage: "https://images.carandbike.com/cms/articles/2024/8/3214201/Ola_Roadster_Pro_caae86c55d.jpg",
@@ -651,11 +628,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.3/5</strong> – The Maruti Suzuki Grand Vitara Strong Hybrid remains the efficiency benchmark in India's compact SUV segment. Its Toyota-sourced hybrid technology delivers real-world fuel savings without compromising practicality or refinement. With the recent price cut, it represents exceptional value for cost-conscious families seeking electrified mobility.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "cars-reviews",
     featuredImage: "https://bestgaddi.com/wp-content/uploads/2025/04/Untitled-design-2025-04-09T125022.069.webp",
@@ -750,11 +723,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.1/5</strong> – The Yamaha MT-15 V3 remains the benchmark for agile, engaging riding in India's premium 150cc segment. While newer rivals offer more features or power, the MT-15's combination of lightweight dynamics, refined engine, and distinctive styling continues to deliver a uniquely satisfying riding experience.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "bikes-reviews",
     featuredImage: "https://sepeda-motor.info/wp-content/uploads/2022/06/Yamaha-MT-15-Cyan-Storm.jpg",
@@ -852,11 +821,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.4/5</strong> – The Ather 450X Gen4 successfully combines premium technology, engaging performance, and practical urban usability. While its price positions it at the top of the electric scooter segment, its blend of features, refinement, and running cost savings justifies the investment for discerning urban commuters ready to embrace electric mobility.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "bikes-reviews",
     featuredImage: "https://m.media-amazon.com/images/I/31++XU0-uTL.jpg",
@@ -962,11 +927,7 @@ const vehicleReviewsPosts = [
     </ul>
     
     <p><strong>Rating: 4.0/5</strong> – The Bajaj Chetak Electric Urban Range successfully combines timeless styling with practical electric mobility. While its range and performance are adequate rather than class-leading, its blend of premium design, refined ride, and strong brand support makes it a compelling choice for style-conscious urban commuters ready to embrace electric mobility.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "bikes-reviews",
     featuredImage: "https://innovativeschools.in/wp-content/uploads/2025/08/Bajaj-Chetak-3001-Electric-Scoote.webp",

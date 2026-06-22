@@ -1,3 +1,4 @@
+import { DEFAULT_AUTHOR } from "../../author";
 // Comparisons Posts
 
 const comparisonsPosts = [
@@ -62,11 +63,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Tata Curvv EV Long Range offers the best value proposition for most Indian buyers, while the Mahindra XEV 9e justifies its premium with superior technology and range. The MG ZS EV remains a safe, well-rounded choice for those prioritizing brand familiarity.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "cars-compare",
     featuredImage: "https://www.electrive.com/media/2024/12/toyota-urban-cruiser-2024-09-min-1400x933.jpg",
@@ -137,11 +134,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Hyundai Creta facelift edges ahead with standard ADAS and refined execution, but the Maruti Grand Vitara Strong Hybrid is the smart choice for cost-conscious buyers. The Kia Seltos remains a stylish alternative for those prioritizing design and features.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "cars-compare",
     featuredImage: "https://th.bing.com/th/id/OIP.VZJhaoC0iZgD0U8GKMg4RgHaEO?w=318&h=181&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
@@ -218,11 +211,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Yamaha MT-15 V3 remains the agility benchmark for urban riders, while the KTM Duke 200 delivers unmatched power for enthusiasts. The TVS Apache RTR 200 4V offers the best value proposition with feature-packed performance at an aggressive price.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "bikes-compare",
     featuredImage: "https://www.carnbikecafe.com/storage/news/IWRyDeysg2ZfMTSgH7ufaXmItBiIo3lb7qgnJPsx.jpg",
@@ -294,11 +283,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Ather 450X Gen4 remains the benchmark for premium execution and user experience. The Ola S1 Pro offers more power and features for enthusiasts, while the TVS iQube ST provides reliable, comfortable commuting at the best value.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "bikes-compare",
     featuredImage: "https://www.timesbull.com/wp-content/uploads/2025/11/Ola-S1-Pro-Gen-2-Vs-Ather-450X-Vs-TVS-X-1024x576.jpg",
@@ -370,11 +355,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The KTM 390 Adventure X is the off-road purist's choice with unmatched capability. The BMW G 310 GS offers premium refinement for road-focused adventurers. The Suzuki V-Strom SX250 delivers exceptional value and comfort for riders prioritizing practicality over extreme performance.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "bikes-compare",
     featuredImage: "https://cdn-fastly.motorcycle.com/media/2023/06/07/18201/mos-2023-black-hills-adventure.jpg?size=1224x1438&nocrop=1",
@@ -445,11 +426,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Maruti Grand Vitara Strong Hybrid offers the best value proposition for most Indian buyers seeking hybrid efficiency. The Toyota Hyryder provides a more premium SUV experience at a slight premium. The Honda City e:HEV is the choice for those prioritizing sedan dynamics and refinement over SUV practicality.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "cars-compare",
     featuredImage: "https://www.timesbull.com/wp-content/uploads/2025/07/Top-3-Hybrid-Cars-in-India.jpg",
@@ -521,11 +498,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Ola Roadster Pro Max offers the best balance of performance, features, and ecosystem for urban riders. The Revolt RV400 Mk2 provides exceptional value with engaging character. The Ultraviolette F77 Recon is the uncompromising choice for performance enthusiasts willing to pay a premium for track-capable engineering.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "bikes-compare",
     featuredImage: "https://tse3.mm.bing.net/th/id/OIP.Smwkdwtoqxjv13pNTswfcQHaDd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -596,11 +569,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Honda City remains the benchmark for family comfort and refinement, especially with the e:HEV hybrid option. The Hyundai Verna offers the best balance of features, dynamics, and value. The Skoda Slavia is the choice for driving enthusiasts prioritizing European engineering and premium feel.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "cars-compare",
     featuredImage: "https://smartcdn.gprod.postmedia.digital/driving/wp-content/uploads/2019/02/unhaggle-compacts.jpg",
@@ -680,11 +649,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Royal Enfield Hunter 350 offers the best balance of retro character and urban usability. The Classic 350 remains the choice for purists seeking authentic vintage experience. The Yamaha FZ-X provides reliable, efficient retro styling at the most accessible price point.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "bikes-compare",
     featuredImage: "https://img.republicworld.com/all_images/neo-retro-bikes-in-india-1722336419507-16_9.webp",
@@ -757,11 +722,7 @@ const comparisonsPosts = [
     </ul>
     
     <p><strong>Final Verdict:</strong> The Mahindra XEV 9e offers exceptional value with practical Indian-focused engineering. The Hyundai Ioniq 5 justifies its premium with cutting-edge design and charging technology. The Kia EV6 is the choice for performance enthusiasts seeking sportier dynamics and GT-level power.</p>`,
-    author: {
-      name: "Social Buzz Media",
-      avatar: "/src/assets/social_buzz_media.png",
-      bio: "Social Buzz Media | Digital Marketing Agency in Malda",
-    },
+    author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "cars-compare",
     featuredImage: "https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80",
