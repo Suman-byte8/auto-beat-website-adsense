@@ -1,5 +1,5 @@
 import { useState } from "react";
-import authorAvatar from "../assets/social_buzz_media.png";
+import authorAvatar from "../assets/autobeat_logo.png";
 import noImage from "../assets/no-image.png";
 
 export default function AuthorBio({ author }) {
@@ -7,7 +7,7 @@ export default function AuthorBio({ author }) {
 
   return (
     <div className="flex items-start gap-4 rounded-xl border border-gray-200 bg-gray-50 p-6">
-      <div className="h-16 w-16 flex-shrink-0 overflow-hidden rounded-full bg-gray-200">
+      <div className="h-16 w-16 shrink-0 overflow-hidden rounded-full bg-gray-200">
         <img
           src={imgSrc}
           alt={author.name}
