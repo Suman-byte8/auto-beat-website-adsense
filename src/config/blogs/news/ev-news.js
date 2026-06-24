@@ -1,11 +1,12 @@
 import { DEFAULT_AUTHOR } from "../../author";
 // EV News Posts
 
-const evNewsPosts =[
+const evNewsPosts = [
   {
     id: "post-301",
     slug: "tata-punch-ev-facelift-2026-long-range-variant-launch",
-    title: "Tata Punch EV Facelift 2026: Long Range Variant with 425 km Range Launched at ₹14.99 Lakh",
+    title:
+      "Tata Punch EV Facelift 2026: Long Range Variant with 425 km Range Launched at ₹14.99 Lakh",
     excerpt:
       "Tata Motors expands the Punch EV lineup with a new Long Range variant featuring a 45 kWh battery, 425 km ARAI-certified range, and fast-charging capability at an aggressive price point.",
     content: `<p>Tata Motors has launched the <strong>Punch EV Long Range</strong> variant, significantly expanding the appeal of India's best-selling electric micro-SUV. Priced at <strong>₹14.99 lakh</strong> (ex-showroom), this new derivative addresses range anxiety with a <strong>425 km ARAI-certified range</strong>.</p>
@@ -50,16 +51,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "ev-cars",
-    featuredImage: "https://www.v3cars.com/media/model-imgs/1705644797-02-punch-ev-front-quater-exterior.webp",
+    featuredImage:
+      "https://www.v3cars.com/media/model-imgs/1705644797-02-punch-ev-front-quater-exterior.webp",
     featuredImageAlt: "Tata Punch EV Long Range in Pristine White",
-    tags: ["Tata Motors", "Punch EV", "Long Range", "Electric SUV", "India 2026", "EV Launch"],
+    tags: [
+      "Tata Motors",
+      "Punch EV",
+      "Long Range",
+      "Electric SUV",
+      "India 2026",
+      "EV Launch",
+    ],
     relatedPosts: ["post-302", "post-305", "post-310"],
     featured: true,
   },
   {
     id: "post-302",
     slug: "mahindra-be6e-electric-suv-india-launch-june-2026",
-    title: "Mahindra BE.6e Electric SUV Launch Confirmed for June 2026: Starting at ₹21.99 Lakh",
+    title:
+      "Mahindra BE.6e Electric SUV Launch Confirmed for June 2026: Starting at ₹21.99 Lakh",
     excerpt:
       "Mahindra confirms the India launch date for the BE.6e electric SUV, built on the INGLO platform with 500 km range, 800V architecture, and advanced ADAS features.",
     content: `<p>Mahindra & Mahindra has officially confirmed that the <strong>BE.6e</strong>, the second model in its Born Electric (BE) series, will launch in India on <strong>June 20, 2026</strong>. Priced from <strong>₹21.99 lakh</strong> (ex-showroom), the BE.6e targets premium EV buyers seeking range, technology, and SUV practicality.</p>
@@ -112,16 +122,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "ev-cars",
-    featuredImage: "https://media.zigcdn.com/media/content/2024/Nov/674760a5a20be.png?tr=w-930",
+    featuredImage:
+      "https://media.zigcdn.com/media/content/2024/Nov/674760a5a20be.png?tr=w-930",
     featuredImageAlt: "Mahindra BE.6e in Everest White",
-    tags: ["Mahindra", "BE.6e", "Electric SUV", "INGLO Platform", "India Launch", "2026"],
+    tags: [
+      "Mahindra",
+      "BE.6e",
+      "Electric SUV",
+      "INGLO Platform",
+      "India Launch",
+      "2026",
+    ],
     relatedPosts: ["post-301", "post-303", "post-308"],
     featured: true,
   },
   {
     id: "post-303",
     slug: "hyundai-ioniq-5-india-price-reduction-may-2026",
-    title: "Hyundai Ioniq 5 India Price Reduced by ₹2 Lakh: Now Starts at ₹44.99 Lakh",
+    title:
+      "Hyundai Ioniq 5 India Price Reduced by ₹2 Lakh: Now Starts at ₹44.99 Lakh",
     excerpt:
       "Hyundai Motor India announces a strategic price reduction on the Ioniq 5 electric crossover to boost competitiveness in the premium EV segment ahead of new model launches.",
     content: `<p>Hyundai Motor India has announced a <strong>₹2 lakh price reduction</strong> across all variants of the <strong>Ioniq 5</strong> electric crossover. The entry-level RWD Standard Range variant now starts at <strong>₹44.99 lakh</strong> (ex-showroom), down from ₹46.99 lakh.</p>
@@ -167,16 +186,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "ev-cars",
-    featuredImage: "https://tse4.mm.bing.net/th/id/OIP.btDtEQpzTaI7Y0pvjFy_KgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featuredImage:
+      "https://tse4.mm.bing.net/th/id/OIP.btDtEQpzTaI7Y0pvjFy_KgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featuredImageAlt: "Hyundai Ioniq 5 in Digital Teal Pearl",
-    tags: ["Hyundai", "Ioniq 5", "Price Cut", "Electric Crossover", "Premium EV", "India"],
+    tags: [
+      "Hyundai",
+      "Ioniq 5",
+      "Price Cut",
+      "Electric Crossover",
+      "Premium EV",
+      "India",
+    ],
     relatedPosts: ["post-302", "post-304", "post-309"],
     featured: false,
   },
   {
     id: "post-304",
     slug: "kia-ev9-india-bookings-open-september-2026-deliveries",
-    title: "Kia EV9 Bookings Open in India: Flagship Electric SUV Deliveries from September 2026",
+    title:
+      "Kia EV9 Bookings Open in India: Flagship Electric SUV Deliveries from September 2026",
     excerpt:
       "Kia India opens bookings for the three-row EV9 electric SUV at ₹69.95 lakh. First customer deliveries scheduled for September 2026 with advanced tech and 500+ km range.",
     content: `<p>Kia India has officially opened bookings for its flagship <strong>EV9 electric SUV</strong>, with prices starting at <strong>₹69.95 lakh</strong> (ex-showroom). First customer deliveries are scheduled to commence from <strong>September 2026</strong>, positioning the EV9 as a premium alternative to the Mercedes EQB and BMW iX.</p>
@@ -220,16 +248,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "ev-cars",
-    featuredImage: "https://d2v1gjawtegg5z.cloudfront.net/uploads/files/000/769/416/original/kia_EV9_2024_asset-carousel-1.jpg?1707669965",
+    featuredImage:
+      "https://d2v1gjawtegg5z.cloudfront.net/uploads/files/000/769/416/original/kia_EV9_2024_asset-carousel-1.jpg?1707669965",
     featuredImageAlt: "Kia EV9 in Gravity Blue",
-    tags: ["Kia", "EV9", "Electric SUV", "Premium EV", "India Bookings", "2026"],
+    tags: [
+      "Kia",
+      "EV9",
+      "Electric SUV",
+      "Premium EV",
+      "India Bookings",
+      "2026",
+    ],
     relatedPosts: ["post-302", "post-303", "post-311"],
     featured: true,
   },
   {
     id: "post-305",
     slug: "byd-seal-u-dmi-plug-in-hybrid-india-launch-q4-2026",
-    title: "BYD Seal U DM-i Plug-in Hybrid Confirmed for India Launch in Q4 2026",
+    title:
+      "BYD Seal U DM-i Plug-in Hybrid Confirmed for India Launch in Q4 2026",
     excerpt:
       "BYD India confirms the Q4 2026 launch of the Seal U DM-i plug-in hybrid SUV, offering 1,000+ km combined range, 100 km electric-only range, and competitive pricing under ₹25 lakh.",
     content: `<p>BYD India has confirmed that the <strong>Seal U DM-i</strong> plug-in hybrid SUV will launch in the Indian market in <strong>Q4 2026</strong>. This strategic move introduces BYD's acclaimed DM-i (Dual Mode intelligent) technology to Indian buyers seeking electrification without range anxiety.</p>
@@ -285,14 +322,22 @@ const evNewsPosts =[
     category: "ev-cars",
     featuredImage: "https://i.ytimg.com/vi/AahB5QziWQw/maxresdefault.jpg",
     featuredImageAlt: "BYD Seal U DM-i in Atlantis Grey",
-    tags: ["BYD", "Seal U DM-i", "Plug-in Hybrid", "PHEV", "India Launch", "2026"],
+    tags: [
+      "BYD",
+      "Seal U DM-i",
+      "Plug-in Hybrid",
+      "PHEV",
+      "India Launch",
+      "2026",
+    ],
     relatedPosts: ["post-301", "post-306", "post-312"],
     featured: false,
   },
   {
     id: "post-306",
     slug: "mercedes-eqa-facelift-2026-india-launch-extended-range",
-    title: "Mercedes-Benz EQA Facelift 2026 Launched in India: Extended Range & New Tech at ₹64.90 Lakh",
+    title:
+      "Mercedes-Benz EQA Facelift 2026 Launched in India: Extended Range & New Tech at ₹64.90 Lakh",
     excerpt:
       "Mercedes-Benz India launches the updated EQA electric SUV with 500+ km range, MBUX Hyperscreen option, and enhanced ADAS. Starting at ₹64.90 lakh ex-showroom.",
     content: `<p>Mercedes-Benz India has launched the <strong>facelifted EQA</strong> electric SUV, featuring significant upgrades in range, technology, and design. Priced from <strong>₹64.90 lakh</strong> (ex-showroom), the updated EQA strengthens Mercedes' position in the premium compact electric SUV segment.</p>
@@ -345,9 +390,17 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "ev-cars",
-    featuredImage: "https://www.autohit.co.uk/wp-content/uploads/2025/10/Mercedes-EQA-2026.webp",
+    featuredImage:
+      "https://www.autohit.co.uk/wp-content/uploads/2025/10/Mercedes-EQA-2026.webp",
     featuredImageAlt: "Mercedes-Benz EQA facelift in High-Tech Silver",
-    tags: ["Mercedes-Benz", "EQA", "Facelift", "Electric SUV", "Luxury EV", "India"],
+    tags: [
+      "Mercedes-Benz",
+      "EQA",
+      "Facelift",
+      "Electric SUV",
+      "Luxury EV",
+      "India",
+    ],
     relatedPosts: ["post-303", "post-307", "post-313"],
     featured: true,
   },
@@ -407,7 +460,8 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "ev-cars",
-    featuredImage: "https://ev-database.org/img/auto/BMW_iX1_2022/BMW_iX1_2022-15@2x.jpg",
+    featuredImage:
+      "https://ev-database.org/img/auto/BMW_iX1_2022/BMW_iX1_2022-15@2x.jpg",
     featuredImageAlt: "BMW iX1 xDrive30 in Storm Bay Metallic",
     tags: ["BMW", "iX1", "OTA Update", "Range Boost", "Electric SUV", "India"],
     relatedPosts: ["post-306", "post-308", "post-314"],
@@ -416,7 +470,8 @@ const evNewsPosts =[
   {
     id: "post-308",
     slug: "audi-q4-sportback-e-tron-india-launch-july-2026",
-    title: "Audi Q4 Sportback e-tron India Launch Confirmed for July 2026: Starting at ₹69.90 Lakh",
+    title:
+      "Audi Q4 Sportback e-tron India Launch Confirmed for July 2026: Starting at ₹69.90 Lakh",
     excerpt:
       "Audi India confirms the July 2026 launch of the Q4 Sportback e-tron electric coupe-SUV. Priced from ₹69.90 lakh, it offers 500+ km range, premium interiors, and quattro AWD.",
     content: `<p>Audi India has officially confirmed that the <strong>Q4 Sportback e-tron</strong> will launch in the Indian market on <strong>July 15, 2026</strong>. Priced from <strong>₹69.90 lakh</strong> (ex-showroom), the sleek electric coupe-SUV targets premium buyers seeking style, performance, and Audi's signature craftsmanship.</p>
@@ -469,16 +524,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "ev-cars",
-    featuredImage: "https://tse1.mm.bing.net/th?q=2026%20Audi%20Q4%20Sportback%20e-tron%20SUV%20Colors",
+    featuredImage:
+      "https://tse1.mm.bing.net/th?q=2026%20Audi%20Q4%20Sportback%20e-tron%20SUV%20Colors",
     featuredImageAlt: "Audi Q4 Sportback e-tron in Glacier White Metallic",
-    tags: ["Audi", "Q4 Sportback e-tron", "Electric Coupe-SUV", "Premium EV", "India Launch", "2026"],
+    tags: [
+      "Audi",
+      "Q4 Sportback e-tron",
+      "Electric Coupe-SUV",
+      "Premium EV",
+      "India Launch",
+      "2026",
+    ],
     relatedPosts: ["post-306", "post-307", "post-315"],
     featured: true,
   },
   {
     id: "post-309",
     slug: "volvo-ex30-india-bookings-open-deliveries-august-2026",
-    title: "Volvo EX30 Bookings Open in India: Compact Electric SUV Deliveries from August 2026",
+    title:
+      "Volvo EX30 Bookings Open in India: Compact Electric SUV Deliveries from August 2026",
     excerpt:
       "Volvo Car India opens bookings for the EX30 compact electric SUV at ₹49.90 lakh. First deliveries scheduled for August 2026 with Scandinavian design and advanced safety tech.",
     content: `<p>Volvo Car India has officially opened bookings for its smallest electric SUV, the <strong>EX30</strong>, with prices starting at <strong>₹49.90 lakh</strong> (ex-showroom). First customer deliveries are scheduled to commence from <strong>August 2026</strong>, positioning the EX30 as an accessible entry point to premium electric mobility.</p>
@@ -531,16 +595,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "ev-cars",
-    featuredImage: "https://imgd.aeplcdn.com/370x208/n/c9jt8hb_1873662.jpg?q=80",
+    featuredImage:
+      "https://imgd.aeplcdn.com/370x208/n/c9jt8hb_1873662.jpg?q=80",
     featuredImageAlt: "Volvo EX30 in Crystal White Metallic",
-    tags: ["Volvo", "EX30", "Compact Electric SUV", "Premium EV", "India Bookings", "2026"],
+    tags: [
+      "Volvo",
+      "EX30",
+      "Compact Electric SUV",
+      "Premium EV",
+      "India Bookings",
+      "2026",
+    ],
     relatedPosts: ["post-308", "post-310", "post-316"],
     featured: true,
   },
   {
     id: "post-310",
     slug: "nissan-ariya-india-testing-confirmed-2027-launch",
-    title: "Nissan Ariya Electric SUV Spotted Testing in India: Launch Expected Early 2027",
+    title:
+      "Nissan Ariya Electric SUV Spotted Testing in India: Launch Expected Early 2027",
     excerpt:
       "Spy shots confirm Nissan is testing the Ariya electric SUV in India. Expected to launch in Q1 2027 at ₹55-60 lakh, targeting the premium electric crossover segment.",
     content: `<p>Exclusive spy footage captured near Nissan's Chennai plant confirms that the <strong>Ariya electric SUV</strong> is undergoing real-world testing in Indian conditions. Industry insiders anticipate a formal launch in <strong>Q1 2027</strong>, with pricing expected between <strong>₹55-60 lakh</strong> (ex-showroom).</p>
@@ -605,16 +678,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "ev-cars",
-    featuredImage: "https://th.bing.com/th/id/OIP.TS_Tc1wIq9569SFnwsyW4AHaEo?w=276&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
+    featuredImage:
+      "https://th.bing.com/th/id/OIP.TS_Tc1wIq9569SFnwsyW4AHaEo?w=276&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
     featuredImageAlt: "Nissan Ariya prototype in camouflage testing in India",
-    tags: ["Nissan", "Ariya", "Electric SUV", "Spy Shots", "India Testing", "2027 Launch"],
+    tags: [
+      "Nissan",
+      "Ariya",
+      "Electric SUV",
+      "Spy Shots",
+      "India Testing",
+      "2027 Launch",
+    ],
     relatedPosts: ["post-304", "post-309", "post-317"],
     featured: false,
   },
   {
     id: "post-311",
     slug: "skoda-elroq-electric-suv-india-plans-2027",
-    title: "Skoda Elroq Electric SUV India Plans Confirmed: Launch Expected Late 2027",
+    title:
+      "Skoda Elroq Electric SUV India Plans Confirmed: Launch Expected Late 2027",
     excerpt:
       "Skoda Auto India confirms plans to introduce the Elroq electric SUV in late 2027. Built on VW Group's MEB platform, it will offer 500+ km range and premium Czech engineering.",
     content: `<p>Skoda Auto India has officially confirmed that the <strong>Elroq electric SUV</strong> will be introduced in the Indian market in <strong>late 2027</strong>. This strategic move expands Skoda's electrification roadmap following the successful launch of the Enyaq iV in select global markets.</p>
@@ -683,16 +765,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-18",
     category: "ev-cars",
-    featuredImage: "https://cdn.motor1.com/images/mgl/W8YE1q/s3/skoda-elroq-sportline-2025-in-race-blau-metallic.jpg",
+    featuredImage:
+      "https://cdn.motor1.com/images/mgl/W8YE1q/s3/skoda-elroq-sportline-2025-in-race-blau-metallic.jpg",
     featuredImageAlt: "Skoda Elroq concept in Race Blue",
-    tags: ["Skoda", "Elroq", "Electric SUV", "MEB Platform", "India Plans", "2027 Launch"],
+    tags: [
+      "Skoda",
+      "Elroq",
+      "Electric SUV",
+      "MEB Platform",
+      "India Plans",
+      "2027 Launch",
+    ],
     relatedPosts: ["post-310", "post-312", "post-318"],
     featured: false,
   },
   {
     id: "post-312",
     slug: "volkswagen-id4-gtx-performance-ev-india-consideration",
-    title: "Volkswagen ID.4 GTX Performance EV Under Consideration for India Launch",
+    title:
+      "Volkswagen ID.4 GTX Performance EV Under Consideration for India Launch",
     excerpt:
       "Volkswagen India is evaluating the ID.4 GTX performance electric SUV for a potential India launch. With dual-motor AWD and 299 PS, it could arrive in 2027 at ₹55-60 lakh.",
     content: `<p>Volkswagen India has confirmed that the <strong>ID.4 GTX</strong> performance electric SUV is under active consideration for introduction in the Indian market. While no official launch date has been announced, industry sources suggest a potential arrival in <strong>2027</strong> with pricing expected between <strong>₹55-60 lakh</strong> (ex-showroom).</p>
@@ -758,16 +849,25 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-17",
     category: "ev-cars",
-    featuredImage: "https://images-bonnier.imgix.net/files/bil/production/VW-ID.4-GTX-test-anmeldelse-pris-raekkevidde-opladning-Bil-Magasinet-elbil-familiebil-garanti7.jpeg?auto=format",
+    featuredImage:
+      "https://images-bonnier.imgix.net/files/bil/production/VW-ID.4-GTX-test-anmeldelse-pris-raekkevidde-opladning-Bil-Magasinet-elbil-familiebil-garanti7.jpeg?auto=format",
     featuredImageAlt: "Volkswagen ID.4 GTX in Moonstone Grey",
-    tags: ["Volkswagen", "ID.4 GTX", "Performance EV", "Electric SUV", "India Consideration", "2027"],
+    tags: [
+      "Volkswagen",
+      "ID.4 GTX",
+      "Performance EV",
+      "Electric SUV",
+      "India Consideration",
+      "2027",
+    ],
     relatedPosts: ["post-311", "post-313", "post-319"],
     featured: false,
   },
   {
     id: "post-313",
     slug: "ather-450x-gen4-software-update-2026-new-features",
-    title: "Ather 450X Gen4 Receives Major OTA Update: New Ride Modes, Navigation Enhancements",
+    title:
+      "Ather 450X Gen4 Receives Major OTA Update: New Ride Modes, Navigation Enhancements",
     excerpt:
       "Ather Energy rolls out significant OTA software update for the 450X Gen4, adding customizable ride modes, improved navigation, and enhanced connectivity features.",
     content: `<p>Ather Energy has released a major <strong>over-the-air (OTA) software update</strong> for the <strong>450X Gen4</strong> electric scooter, introducing highly anticipated features including customizable ride modes, enhanced navigation, and improved connectivity. The update is being rolled out to all Gen4 units starting May 2026.</p>
@@ -819,16 +919,26 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-16",
     category: "ev-cars",
-    featuredImage: "https://www.atherenergy.lk/ather-asset/images/450-dashboard-x-d.webp",
-    featuredImageAlt: "Ather 450X Gen4 touchscreen displaying new ride mode interface",
-    tags: ["Ather Energy", "450X Gen4", "OTA Update", "Software Features", "Electric Scooter", "India"],
+    featuredImage:
+      "https://www.atherenergy.lk/ather-asset/images/450-dashboard-x-d.webp",
+    featuredImageAlt:
+      "Ather 450X Gen4 touchscreen displaying new ride mode interface",
+    tags: [
+      "Ather Energy",
+      "450X Gen4",
+      "OTA Update",
+      "Software Features",
+      "Electric Scooter",
+      "India",
+    ],
     relatedPosts: ["post-301", "post-307", "post-320"],
     featured: false,
   },
   {
     id: "post-314",
     slug: "ola-electric-hypercharger-network-expansion-2026",
-    title: "Ola Electric Expands Hypercharger Network to 3,000 Stations Across 200 Indian Cities",
+    title:
+      "Ola Electric Expands Hypercharger Network to 3,000 Stations Across 200 Indian Cities",
     excerpt:
       "Ola Electric announces major expansion of its Hypercharger network, reaching 3,000 fast-charging stations across 200 cities to support growing EV adoption in India.",
     content: `<p>Ola Electric has announced a significant expansion of its <strong>Hypercharger network</strong>, now comprising <strong>3,000 fast-charging stations</strong> across <strong>200 Indian cities</strong>. This infrastructure push supports the company's growing portfolio of electric two-wheelers and upcoming four-wheeler launches.</p>
@@ -891,9 +1001,18 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-15",
     category: "ev-bikes",
-    featuredImage: "https://english.cdn.zeenews.com/sites/default/files/2021/12/30/1000901-ola-charger.jpg",
-    featuredImageAlt: "Ola Electric Hypercharger station with multiple vehicles charging",
-    tags: ["Ola Electric", "Hypercharger", "Charging Infrastructure", "EV Network", "India Expansion", "2026"],
+    featuredImage:
+      "https://english.cdn.zeenews.com/sites/default/files/2021/12/30/1000901-ola-charger.jpg",
+    featuredImageAlt:
+      "Ola Electric Hypercharger station with multiple vehicles charging",
+    tags: [
+      "Ola Electric",
+      "Hypercharger",
+      "Charging Infrastructure",
+      "EV Network",
+      "India Expansion",
+      "2026",
+    ],
     relatedPosts: ["post-301", "post-302", "post-313"],
     featured: true,
   },
@@ -960,12 +1079,103 @@ const evNewsPosts =[
     author: DEFAULT_AUTHOR,
     date: "2026-05-14",
     category: "ev-cars",
-    featuredImage: "https://tse4.mm.bing.net/th/id/OIP.4Rj3WOjh5gWkm2s9oNfIKQHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    featuredImageAlt: "Collage of Indian EVs: two-wheelers, cars, and three-wheelers",
-    tags: ["India EV Sales", "2 Million Milestone", "Electric Mobility", "Market Growth", "SMEV", "2026"],
+    featuredImage:
+      "https://tse4.mm.bing.net/th/id/OIP.4Rj3WOjh5gWkm2s9oNfIKQHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featuredImageAlt:
+      "Collage of Indian EVs: two-wheelers, cars, and three-wheelers",
+    tags: [
+      "India EV Sales",
+      "2 Million Milestone",
+      "Electric Mobility",
+      "Market Growth",
+      "SMEV",
+      "2026",
+    ],
     relatedPosts: ["post-301", "post-314", "post-320"],
     featured: true,
-  }
-]
+  },
+  {
+    id: "post-316",
+    slug: "india-electric-car-market-2026-analysis-range-safety-pricing",
+    title:
+      "The State of EVs in India (2026): A Deep Dive into Technology, Range, and Ownership",
+    excerpt:
+      "Electric mobility has hit the mainstream in 2026. Explore the latest in EV performance, charging infrastructure, and the best-selling models currently dominating the Indian roads.",
+    content: `<p>The landscape of Indian motoring has undergone a radical shift. By 2026, the 'range anxiety' of the past has been replaced by a surge in high-performance, long-range electric vehicles. With entry-level premium EVs now starting around ₹24.99 Lakh, the transition from internal combustion to battery power is no longer just for early adopters—it’s the new standard for the modern urban commuter.</p>
+    
+    <h2>Performance: The Silent Revolution</h2>
+    <p>Modern EVs in 2026 are defined by their effortless power delivery. Unlike traditional engines that need to 'rev up,' electric motors provide peak torque instantly. A typical mid-range crossover today offers impressive numbers that rival luxury sedans from five years ago.</p>
+    
+    <table>
+      <tr><th>Technical Metric</th><th>Average 2026 Standard</th></tr>
+      <tr><td>Motor Type</td><td>Permanent Magnet Synchronous</td></tr>
+      <tr><td>Power Output</td><td>~140 kW (approx. 188 hp)</td></tr>
+      <tr><td>Peak Torque</td><td>280 Nm to 310 Nm</td></tr>
+      <tr><td>Transmission</td><td>Single-Speed Integrated Drive</td></tr>
+    </table>
+
+    <h2>Design & Aesthetics: Form Meets Function</h2>
+    <p>The 'weird' EV designs of the early 2020s have matured. The current crop of EVs focuses on aerodynamics to maximize range. Expect a vehicle length of roughly 4300mm, featuring clean lines, flush door handles, and signature LED lighting that distinguishes them from their petrol counterparts. The focus has shifted from being 'flashy' to being 'efficiently futuristic.'</p>
+
+    <h2>Cabin Experience: The Digital Lounge</h2>
+    <p>Step inside, and you’re greeted by a minimalist philosophy. The 2026 EV cabin acts as a mobile tech hub. Physical buttons have largely been replaced by intuitive haptic controls and massive displays.</p>
+    <ul>
+      <li><strong>Connectivity:</strong> Wireless integration for smartphones is now standard across all trims.</li>
+      <li><strong>Infotainment:</strong> 10.25-inch to 12-inch high-definition touchscreens with built-in 5G connectivity.</li>
+      <li><strong>Comfort:</strong> Ventilated seating and panoramic glass roofs are the most requested features this year.</li>
+    </ul>
+
+    <h2>The Pros and Cons of Going Electric in 2026</h2>
+    <p><strong>The Advantages:</strong></p>
+    <ul>
+      <li><strong>Operational Costs:</strong> Running an EV remains significantly cheaper than petrol or diesel, especially with home charging.</li>
+      <li><strong>Driving Dynamics:</strong> A low center of gravity (due to floor-mounted batteries) ensures superior handling.</li>
+      <li><strong>Environmental Impact:</strong> Zero tailpipe emissions contribute to cleaner city air.</li>
+    </ul>
+    <p><strong>The Challenges:</strong></p>
+    <ul>
+      <li><strong>Initial Investment:</strong> Despite falling battery prices, the upfront cost remains higher than ICE cars.</li>
+      <li><strong>Charging Logistics:</strong> While highway chargers are common, apartment-dwellers without dedicated parking still face charging hurdles.</li>
+    </ul>
+
+    <h2>Safety Standards: Protection Through Intelligence</h2>
+    <p>Safety in 2026 is driven by software as much as hardware. Active safety suites (ADAS) are now the benchmark for any EV buyer.</p>
+    <ul>
+      <li><strong>Passive Safety:</strong> 6 Airbags and reinforced battery cages are mandatory.</li>
+      <li><strong>ADAS Level 2:</strong> Includes Autonomous Emergency Braking (AEB), Lane Keep Assist, and Adaptive Cruise Control.</li>
+      <li><strong>Vision:</strong> 360-degree high-res cameras are essential for navigating tight urban spots.</li>
+    </ul>
+
+    <h2>Is a 2026 EV Right for Your Lifestyle?</h2>
+    <p>If your daily commute is under 120 km and you have access to a 15A plug at home or work, an EV is statistically the most logical choice. However, for those frequently traveling to remote regions with limited infrastructure, a Strong Hybrid might still be the better bridge.</p>
+    
+    <table>
+      <tr><th>Model Example</th><th>Battery Range (ARAI)</th><th>Approx. Price</th></tr>
+      <tr><td>Standard EV Sedan</td><td>450 km</td><td>₹24.99 Lakh</td></tr>
+      <tr><td>Long Range SUV</td><td>520 km</td><td>₹28.50 Lakh</td></tr>
+      <tr><td>City Commuter</td><td>310 km</td><td>₹18.00 Lakh</td></tr>
+    </table>
+
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>1. Can I take my EV on long interstate trips?</strong><br>Yes. By mid-2026, major national highways feature fast chargers every 40-60 km, making long-distance travel viable with 30-minute 'coffee-break' charging stops.</p>
+    <p><strong>2. What is the real-world battery life?</strong><br>Most 2026 models are designed to retain 80-85% of their health over 8 years or 1.6 lakh kilometers.</p>
+    <p><strong>3. How long does a full charge take?</strong><br>Using a 50kW DC fast charger, you can hit 10% to 80% in about 50 minutes. A standard home wall-box will take 7 to 9 hours for a full top-up.</p>`,
+    author: "AutoTech Insights",
+    date: "2026-06-08",
+    category: "ev-cars",
+    featuredImage:
+      "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=1000",
+    featuredImageAlt: "Electric vehicle charging at a modern station",
+    tags: [
+      "Electric Vehicles",
+      "EV India 2026",
+      "Clean Energy",
+      "Future Cars",
+      "EV Range",
+    ],
+    relatedPosts: ["post-301", "post-314", "post-320"],
+    featured: true,
+  },
+];
 
 export default evNewsPosts;

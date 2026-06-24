@@ -8,7 +8,7 @@ const siteConfig = {
   url: "https://autobeat.in",
   logo: "/images/logo.svg",
   logoAlt: "AutoBeat.in Logo",
-  founded: 2018,
+  founded: 2026,
   locale: "en_IN",
   country: "India",
   social: {
@@ -19,11 +19,11 @@ const siteConfig = {
     rss: "/rss",
   },
   contact: {
-    email: "hello@autobeat.in",
-    phone: "+91 9999999999",
+    email: "hellosocialbuzzmedia@gmail.com",
+    phone: "+91 80177 20547",
     address: "India",
-    tipEmail: "tips@autobeat.in",
-    pressEmail: "press@autobeat.in",
+    tipEmail: "hellosocialbuzzmedia@gmail.com",
+    pressEmail: "hellosocialbuzzmedia@gmail.com",
   },
   seo: {
     defaultTitle: "AutoBeat.in - Automotive News, Reviews, Prices & Guides",

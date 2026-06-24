@@ -8,7 +8,7 @@ export const adUnits = [
     size: "970x250",
     width: 970,
     height: 250,
-    slot: "1234567890",
+    slot: "9122344950",
     label: "Main Banner (970x250)",
     responsiveVisibility: "hidden md:block", // hidden on mobile, visible on md+
     position: "top",
@@ -18,7 +18,7 @@ export const adUnits = [
     size: "300x250",
     width: 300,
     height: 250,
-    slot: "1234567891",
+    slot: "6454039348",
     label: "Medium Rectangle (300x250)",
     responsiveVisibility: "block", // visible everywhere
     position: "sidebar",
@@ -28,7 +28,7 @@ export const adUnits = [
     size: "970x90",
     width: 970,
     height: 90,
-    slot: "1234567892",
+    slot: "9810830425",
     label: "Large Leaderboard (970x90)",
     responsiveVisibility: "hidden lg:block", // hidden on mobile/tablet
     position: "mid-content",
@@ -38,7 +38,7 @@ export const adUnits = [
     size: "728x90",
     width: 728,
     height: 90,
-    slot: "1234567893",
+    slot: "3985834277",
     label: "Standard Leaderboard (728x90)",
     responsiveVisibility: "hidden md:block lg:hidden", // tablet only
     position: "mid-content",
@@ -48,7 +48,7 @@ export const adUnits = [
     size: "300x50",
     width: 300,
     height: 50,
-    slot: "1234567894",
+    slot: "5873631013",
     label: "Mobile Banner (300x50)",
     responsiveVisibility: "block md:hidden", // mobile only
     position: "top",
@@ -58,7 +58,7 @@ export const adUnits = [
     size: "320x100",
     width: 320,
     height: 100,
-    slot: "1234567895",
+    slot: "5873631013", // Using the 300x50 slot for now
     label: "Mobile Leaderboard (320x100)",
     responsiveVisibility: "block md:hidden", // mobile only
     position: "mid-content",
@@ -68,7 +68,7 @@ export const adUnits = [
     size: "300x600",
     width: 300,
     height: 600,
-    slot: "1234567896",
+    slot: "8441908435",
     label: "Skyscraper (300x600)",
     responsiveVisibility: "hidden lg:block", // desktop only
     position: "sidebar",
@@ -78,7 +78,7 @@ export const adUnits = [
     size: "300x250",
     width: 300,
     height: 250,
-    slot: "1234567897",
+    slot: "6454039348", // Reusing the MPU 300x250 slot
     label: "Medium Rectangle 2 (300x250)",
     responsiveVisibility: "block", // visible everywhere
     position: "footer",

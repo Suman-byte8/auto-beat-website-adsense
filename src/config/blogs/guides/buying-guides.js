@@ -5,7 +5,8 @@ const buyingGuidesPosts = [
   {
     id: "post-701",
     slug: "first-car-buying-guide-india-2026-budget-specs-safety",
-    title: "First Car Buying Guide India 2026: Safety, Budget, and Essential Features Checklist",
+    title:
+      "First Car Buying Guide India 2026: Safety, Budget, and Essential Features Checklist",
     excerpt:
       "Buying your first car in India? This comprehensive guide covers safety ratings, budget planning, fuel types, and must-have features for new buyers in 2026.",
     content: `<p>Buying your first car is a milestone moment. In 2026, the Indian automotive landscape offers more choices than ever, from efficient petrols to feature-packed EVs. But with so many options, how do you choose the right one? This guide simplifies the process, focusing on safety, value, and practicality for Indian roads.</p>
@@ -72,16 +73,24 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "buying-guide",
-    featuredImage: "https://img.freepik.com/premium-photo/beautiful-young-couple-signs-documents-car-dealership-showroom_93675-92952.jpg",
+    featuredImage:
+      "https://img.freepik.com/premium-photo/beautiful-young-couple-signs-documents-car-dealership-showroom_93675-92952.jpg",
     featuredImageAlt: "Happy couple signing car purchase documents",
-    tags: ["First Car", "Buying Guide", "Car Safety", "India 2026", "New Car Tips"],
+    tags: [
+      "First Car",
+      "Buying Guide",
+      "Car Safety",
+      "India 2026",
+      "New Car Tips",
+    ],
     relatedPosts: ["post-702", "post-703", "post-705"],
     featured: true,
   },
   {
     id: "post-702",
     slug: "electric-scooter-buying-guide-india-2026-range-charging-battery",
-    title: "Electric Scooter Buying Guide 2026: How to Choose the Right EV for Your Commute",
+    title:
+      "Electric Scooter Buying Guide 2026: How to Choose the Right EV for Your Commute",
     excerpt:
       "Confused about EV scooters? We break down battery types, real-world range, charging infrastructure, and hidden costs to help you pick the perfect electric two-wheeler.",
     content: `<p>Electric scooters are no longer just 'alternatives' – they are becoming the primary choice for urban commuters in India. With options from Ather, Ola, TVS, and Bajaj, choosing the right one can be overwhelming. This guide cuts through the marketing hype to help you make an informed decision.</p>
@@ -138,16 +147,24 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "buying-guide",
-    featuredImage: "https://ampere.greaveselectricmobility.com/storage/posts/April2026/g6R94c8ucbysUjsSaS0I.webp",
+    featuredImage:
+      "https://ampere.greaveselectricmobility.com/storage/posts/April2026/g6R94c8ucbysUjsSaS0I.webp",
     featuredImageAlt: "Person charging electric scooter at home",
-    tags: ["Electric Scooter", "EV Guide", "Buying Tips", "Battery Life", "India 2026"],
+    tags: [
+      "Electric Scooter",
+      "EV Guide",
+      "Buying Tips",
+      "Battery Life",
+      "India 2026",
+    ],
     relatedPosts: ["post-701", "post-704", "post-706"],
     featured: true,
   },
   {
     id: "post-703",
     slug: "family-suv-buying-guide-india-2026-space-safety-comfort",
-    title: "Family SUV Buying Guide 2026: Prioritizing Space, Safety, and Comfort for Indian Roads",
+    title:
+      "Family SUV Buying Guide 2026: Prioritizing Space, Safety, and Comfort for Indian Roads",
     excerpt:
       "Looking for the perfect family SUV? We explain how to evaluate boot space, rear seat comfort, safety features, and ride quality for long Indian journeys.",
     content: `<p>An SUV is often the default choice for Indian families, offering commanding visibility, rugged looks, and versatility. But not all SUVs are created equal. Here’s how to choose the right one for your family’s needs in 2026.</p>
@@ -205,7 +222,8 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "buying-guide",
-    featuredImage: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1FTcA3.img?w=768&h=431&m=6&x=235&y=159&s=30&d=30",
+    featuredImage:
+      "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1FTcA3.img?w=768&h=431&m=6&x=235&y=159&s=30&d=30",
     featuredImageAlt: "Family loading luggage into SUV",
     tags: ["Family SUV", "Buying Guide", "Car Safety", "Space", "India 2026"],
     relatedPosts: ["post-701", "post-702", "post-707"],
@@ -277,16 +295,24 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "buying-guide",
-    featuredImage: "https://cdn-fastly.motorcycle.com/media/2023/04/13/11486260/motorcycle-beginner-rider-training.jpg?size=720x845&nocrop=1",
+    featuredImage:
+      "https://cdn-fastly.motorcycle.com/media/2023/04/13/11486260/motorcycle-beginner-rider-training.jpg?size=720x845&nocrop=1",
     featuredImageAlt: "Beginner rider sitting on motorcycle",
-    tags: ["First Bike", "Motorcycle Guide", "Commuter", "Sport Bike", "India 2026"],
+    tags: [
+      "First Bike",
+      "Motorcycle Guide",
+      "Commuter",
+      "Sport Bike",
+      "India 2026",
+    ],
     relatedPosts: ["post-701", "post-705", "post-708"],
     featured: false,
   },
   {
     id: "post-705",
     slug: "used-car-buying-guide-india-2026-inspection-checklist",
-    title: "Used Car Buying Guide 2026: How to Inspect, Verify, and Negotiate Like a Pro",
+    title:
+      "Used Car Buying Guide 2026: How to Inspect, Verify, and Negotiate Like a Pro",
     excerpt:
       "Buying a used car in India? Avoid lemons with our step-by-step inspection checklist, document verification tips, and negotiation strategies for 2026.",
     content: `<p>The used car market in India is booming, offering great value for money. But it’s also fraught with risks. From accident-damaged cars to odometer tampering, pitfalls are everywhere. This guide empowers you to buy a pre-owned car with confidence.</p>
@@ -350,16 +376,24 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "buying-guide",
-    featuredImage: "https://inspector.ae/wp-content/uploads/2025/01/2Hmd00PvQ_adljAgq9qgOw-1024x574.webp",
+    featuredImage:
+      "https://inspector.ae/wp-content/uploads/2025/01/2Hmd00PvQ_adljAgq9qgOw-1024x574.webp",
     featuredImageAlt: "Mechanic inspecting used car engine",
-    tags: ["Used Car", "Buying Guide", "Inspection", "Second Hand", "India 2026"],
+    tags: [
+      "Used Car",
+      "Buying Guide",
+      "Inspection",
+      "Second Hand",
+      "India 2026",
+    ],
     relatedPosts: ["post-701", "post-703", "post-709"],
     featured: true,
   },
   {
     id: "post-706",
     slug: "electric-car-home-charging-guide-india-2026-installation-costs",
-    title: "EV Home Charging Guide 2026: Installation, Costs, and Safety Tips for Indian Homes",
+    title:
+      "EV Home Charging Guide 2026: Installation, Costs, and Safety Tips for Indian Homes",
     excerpt:
       "Planning to buy an EV? Learn everything about installing a home charging station in India, from electrical load requirements to government subsidies and safety norms.",
     content: `<p>One of the biggest concerns for new EV buyers is charging. While public networks are expanding, home charging remains the most convenient and cost-effective option. Here’s how to set up a safe and efficient home charging point in India.</p>
@@ -420,16 +454,24 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "buying-guide",
-    featuredImage: "https://tse4.mm.bing.net/th/id/OIP.dMvcUlSz9yqc10IRs2jurQHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featuredImage:
+      "https://tse4.mm.bing.net/th/id/OIP.dMvcUlSz9yqc10IRs2jurQHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featuredImageAlt: "EV charger installed on home wall",
-    tags: ["EV Charging", "Home Charger", "Installation", "Electric Car", "India 2026"],
+    tags: [
+      "EV Charging",
+      "Home Charger",
+      "Installation",
+      "Electric Car",
+      "India 2026",
+    ],
     relatedPosts: ["post-702", "post-701", "post-710"],
     featured: false,
   },
   {
     id: "post-707",
     slug: "bike-accessories-essentials-guide-india-2026-safety-gear",
-    title: "Essential Motorcycle Accessories Guide 2026: Safety Gear, Maintenance, and Utility",
+    title:
+      "Essential Motorcycle Accessories Guide 2026: Safety Gear, Maintenance, and Utility",
     excerpt:
       "Just bought a bike? Don't hit the road without these essential accessories. From helmets to tire inflators, we list the must-haves for every Indian rider.",
     content: `<p>Buying the bike is just the beginning. Equipping it with the right accessories enhances safety, comfort, and longevity. Here’s a curated list of essential accessories for Indian riders in 2026.</p>
@@ -489,16 +531,24 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "buying-guide",
-    featuredImage: "https://static.wixstatic.com/media/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg/v1/fill/w_980,h_560,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg",
+    featuredImage:
+      "https://static.wixstatic.com/media/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg/v1/fill/w_980,h_560,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg",
     featuredImageAlt: "Motorcycle helmet and gloves on tank",
-    tags: ["Bike Accessories", "Safety Gear", "Helmet", "Riding Gear", "India 2026"],
+    tags: [
+      "Bike Accessories",
+      "Safety Gear",
+      "Helmet",
+      "Riding Gear",
+      "India 2026",
+    ],
     relatedPosts: ["post-704", "post-708", "post-711"],
     featured: false,
   },
   {
     id: "post-708",
     slug: "car-insurance-guide-india-2026-comprehensive-third-party",
-    title: "Car Insurance Guide 2026: Comprehensive vs Third-Party, Add-ons, and Claims",
+    title:
+      "Car Insurance Guide 2026: Comprehensive vs Third-Party, Add-ons, and Claims",
     excerpt:
       "Confused about car insurance? We explain the difference between comprehensive and third-party policies, essential add-ons, and how to file a claim smoothly in India.",
     content: `<p>Car insurance is mandatory in India, but many buyers treat it as a mere formality. Choosing the right policy can save you lakhs in case of an accident or theft. Here’s everything you need to know about car insurance in 2026.</p>
@@ -563,7 +613,8 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "buying-guide",
-    featuredImage: "https://img.freepik.com/premium-photo/car-keys-insurance-documents-close-up_392895-405185.jpg",
+    featuredImage:
+      "https://img.freepik.com/premium-photo/car-keys-insurance-documents-close-up_392895-405185.jpg",
     featuredImageAlt: "Car insurance documents and keys",
     tags: ["Car Insurance", "Zero Dep", "Claims", "NCB", "India 2026"],
     relatedPosts: ["post-701", "post-705", "post-712"],
@@ -572,7 +623,8 @@ const buyingGuidesPosts = [
   {
     id: "post-709",
     slug: "monsoon-car-care-guide-india-2026-maintenance-tips",
-    title: "Monsoon Car Care Guide 2026: Essential Maintenance Tips for Rainy Season",
+    title:
+      "Monsoon Car Care Guide 2026: Essential Maintenance Tips for Rainy Season",
     excerpt:
       "Prepare your car for the Indian monsoon with our comprehensive maintenance checklist. From wipers to underbody coating, keep your vehicle safe and dry.",
     content: `<p>The Indian monsoon is tough on cars. Water logging, humidity, and slippery roads can cause significant damage if you’re not prepared. Here’s a complete guide to monsoon-proofing your car in 2026.</p>
@@ -639,14 +691,21 @@ const buyingGuidesPosts = [
     category: "buying-guide",
     featuredImage: "https://media.torque.com.sg/public/2019/04/21549073_m.jpg",
     featuredImageAlt: "Car driving through rain",
-    tags: ["Monsoon Care", "Car Maintenance", "Rain Safety", "Tips", "India 2026"],
+    tags: [
+      "Monsoon Care",
+      "Car Maintenance",
+      "Rain Safety",
+      "Tips",
+      "India 2026",
+    ],
     relatedPosts: ["post-701", "post-705", "post-713"],
     featured: false,
   },
   {
     id: "post-710",
     slug: "ev-subsidy-fame-ii-guide-india-2026-state-incentives",
-    title: "EV Subsidy & FAME II Guide 2026: How to Claim Benefits and Save Money",
+    title:
+      "EV Subsidy & FAME II Guide 2026: How to Claim Benefits and Save Money",
     excerpt:
       "Navigate the complex world of EV subsidies in India. Learn about FAME II, state-specific incentives, and how to ensure you get the maximum discount on your electric vehicle.",
     content: `<p>Electric vehicles are cheaper than ever thanks to government subsidies. But navigating the rules of FAME II and state policies can be tricky. This guide simplifies the process so you can claim every rupee you’re entitled to in 2026.</p>
@@ -718,12 +777,89 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "buying-guide",
-    featuredImage: "https://electricvehicletalks.com/wp-content/uploads/2025/03/Government-EV-Subsidies-How-to-Apply-and-Maximize-Your-Savings.webp",
+    featuredImage:
+      "https://electricvehicletalks.com/wp-content/uploads/2025/03/Government-EV-Subsidies-How-to-Apply-and-Maximize-Your-Savings.webp",
     featuredImageAlt: "Electric vehicle charging with subsidy icon",
-    tags: ["EV Subsidy", "FAME II", "Government Scheme", "Tax Benefit", "India 2026"],
+    tags: [
+      "EV Subsidy",
+      "FAME II",
+      "Government Scheme",
+      "Tax Benefit",
+      "India 2026",
+    ],
     relatedPosts: ["post-702", "post-706", "post-714"],
     featured: true,
-  }
-]
+  },
+  {
+    id: "post-711",
+    slug: "used-maruti-suzuki-fronx-buying-guide-reliability-price-checklist",
+    title:
+      "Buying a Second-Hand Maruti Fronx? The Ultimate Pre-Owned Inspection Guide",
+    excerpt:
+      "Looking for a used Maruti Suzuki Fronx? From engine choices to common reliability issues and resale pricing, here is everything you need to check before signing the papers.",
+    content: `<p>The Maruti Suzuki Fronx has quickly become one of India’s most desirable crossovers since its 2023 launch. Blending the reliability of the Baleno with aggressive SUV styling, it’s a popular choice in the pre-owned market. However, buying a used one requires a keen eye for specific details. Here is our comprehensive guide to picking the right one.</p>
+    
+    <h2>The Appeal: Why a Used Fronx Makes Sense</h2>
+    <p>The Fronx offers a distinct 'Grand Vitara-lite' look, higher ground clearance than a standard hatchback, and a choice of two very different petrol engines. In the used market, it’s a great way to skip the waiting period and save on the initial depreciation hit of a brand-new car.</p>
+
+    <h2>1. Engine & Performance: Which to Choose?</h2>
+    <p>When browsing listings, you will encounter three main powertrain options:</p>
+    <ul>
+      <li><strong>1.2L DualJet Petrol:</strong> The reliable workhorse. Best for city commuters who prioritize smooth power delivery and high fuel efficiency (approx. 21-22 km/l).</li>
+      <li><strong>1.0L Boosterjet (Turbo):</strong> For the enthusiasts. This engine brings back the 'punch' with 100hp and a choice of a 6-speed torque converter automatic. It’s better for highway cruising.</li>
+      <li><strong>S-CNG Variants:</strong> Available in the 1.2L trim, this is the king of low running costs, though you sacrifice nearly all of your boot space.</li>
+    </ul>
+
+    <h2>2. Features and Variant Value</h2>
+    <p>The Fronx is well-equipped, but the feature gap between trims is significant. If you are looking at the <strong>Zeta</strong> or <strong>Alpha</strong> trims, ensure these high-tech features are fully functional:</p>
+    <ul>
+      <li><strong>9-inch SmartPlay Pro+ System:</strong> Check for any lag or connectivity issues with wireless Android Auto/Apple CarPlay.</li>
+      <li><strong>360-Degree Camera:</strong> Ensure the stitching of the four camera feeds is seamless on the screen.</li>
+      <li><strong>Head-Up Display (HUD):</strong> Check if the motor functions smoothly when the display pops up from the dashboard.</li>
+    </ul>
+
+    <h2>3. Inspection Checklist: What to Look Out For</h2>
+    <p>While Maruti cars are generally reliable, keep an eye on these specific "Fronx-specific" areas during your test drive:</p>
+    <ul>
+      <li><strong>Interior Cabin Rattles:</strong> Some early batches reported minor rattles from the door pads and the dashboard assembly when driving over broken roads.</li>
+      <li><strong>Suspension Health:</strong> Listen for 'thudding' sounds from the front end. Some owners have reported premature bush wear if the car has been driven hard over potholes.</li>
+      <li><strong>Infotainment Glitches:</strong> On the 7-inch and 9-inch screens, check if the system reboots randomly or fails to pair with your phone—this is often fixed with a software update but is worth noting.</li>
+      <li><strong>Clutch Feel:</strong> In MT variants, ensure the clutch isn't feeling too 'heavy' or 'springy,' which could indicate high wear in city-driven examples.</li>
+    </ul>
+
+    <h2>4. Second-Hand Pricing Expectations</h2>
+    <p>The Fronx holds its value well. Depending on the city and condition, expect the following price brackets in the used market:</p>
+    <table>
+      <tr><th>Variant Type</th><th>Estimated Price (Used)</th><th>Ideal For</th></tr>
+      <tr><td>Base (Sigma/Delta)</td><td>₹6.5L - ₹7.5L</td><td>Budget buyers / Customization fans</td></tr>
+      <li>Mid (Delta+/Zeta)</td><td>₹7.8L - ₹8.8L</td><td>Value-for-money seekers</td></tr>
+      <tr><td>Top (Alpha/Turbo)</td><td>₹9.0L - ₹10.5L</td><td>Tech-savvy buyers wanting the 'Turbo' experience</td></tr>
+    </table>
+
+    <h2>5. Technical Snapshot (Fact File)</h2>
+    <ul>
+      <li><strong>Ground Clearance:</strong> 190mm (Excellent for Indian speed breakers)</li>
+      <li><strong>Boot Space:</strong> 308 Litres (Petrol) / Minimal (CNG)</li>
+      <li><strong>Safety:</strong> Equipped with 6 airbags, ESP, and Hill-Hold Assist on higher trims.</li>
+    </ul>
+
+    <p><strong>Verdict:</strong> A used Maruti Fronx is a 'safe' bet. It’s easy to maintain, looks modern, and has a widespread service network. Just ensure you verify the service history to confirm the 1.0L Turbo (if you choose it) has been maintained with the correct grade of synthetic oil.</p>`,
+    author: "Technical Team",
+    date: "2026-06-22",
+    category: "buying-guide",
+    featuredImage:
+      "https://imgd.aeplcdn.com/1280x720/n/cw/ec/130591/fronx-exterior-right-front-three-quarter-110.jpeg?isig=0&q=80",
+    featuredImageAlt: "Modern crossover car in a showroom",
+    tags: [
+      "Used Maruti Fronx",
+      "Pre-owned Cars",
+      "Car Inspection",
+      "Maruti Suzuki",
+      "Second Hand Car Guide",
+    ],
+    relatedPosts: ["post-701", "post-705", "post-710"],
+    featured: true,
+  },
+];
 
 export default buyingGuidesPosts;
