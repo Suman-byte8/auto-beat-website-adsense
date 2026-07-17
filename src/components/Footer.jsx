@@ -163,7 +163,7 @@ export default function Footer() {
             <p className="text-sm text-gray-500">
               &copy; {currentYear} {siteConfig.name}. All rights reserved.
             </p>
-            <div className="flex gap-6">
+            <div className="flex flex-wrap gap-4 justify-center sm:justify-end">
               <Link
                 to="/privacy-policy"
                 className="text-sm text-gray-500 transition-colors hover:text-gray-400"
@@ -175,6 +175,18 @@ export default function Footer() {
                 className="text-sm text-gray-500 transition-colors hover:text-gray-400"
               >
                 Terms of Service
+              </Link>
+              <Link
+                to="/disclaimer"
+                className="text-sm text-gray-500 transition-colors hover:text-gray-400"
+              >
+                Disclaimer
+              </Link>
+              <Link
+                to="/cookie-policy"
+                className="text-sm text-gray-500 transition-colors hover:text-gray-400"
+              >
+                Cookie Policy
               </Link>
               <Link
                 to="/advertise"

@@ -5,7 +5,8 @@ const carNewsPosts = [
   {
     id: "post-101",
     slug: "tata-curvv-ev-max-range-variant-launched-may-2026",
-    title: "Tata Curvv EV Max Range Variant Launched at ₹18.99 Lakh, Targets MG ZS EV",
+    title:
+      "Tata Curvv EV Max Range Variant Launched at ₹18.99 Lakh, Targets MG ZS EV",
     excerpt:
       "Tata Motors expands its electric SUV lineup with a long-range Curvv EV variant offering 500 km ARAI-certified mileage, competitive pricing, and fast-charging capability.",
     content: `<p>Tata Motors has officially launched the much-awaited <strong>Curvv EV Max Range</strong> variant in India today, priced at an introductory ₹18.99 lakh (ex-showroom). This new derivative slots above the existing Long Range variant and directly challenges rivals like the MG ZS EV and Hyundai Creta Electric in the premium electric SUV segment.</p>
@@ -37,16 +38,24 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "cars-news",
-    featuredImage: "https://automobilehive.com/wp-content/uploads/2024/09/image-of-Tata-Curvv-EV-1-1024x576.jpg",
+    featuredImage:
+      "https://automobilehive.com/wp-content/uploads/2024/09/image-of-Tata-Curvv-EV-1-1024x576.jpg",
     featuredImageAlt: "Tata Curvv EV Max Range in Pristine White",
-    tags: ["Tata Motors", "Curvv EV", "Electric SUV", "EV Launch", "India 2026"],
+    tags: [
+      "Tata Motors",
+      "Curvv EV",
+      "Electric SUV",
+      "EV Launch",
+      "India 2026",
+    ],
     relatedPosts: ["post-98", "post-102", "post-105"],
     featured: true,
   },
   {
     id: "post-102",
     slug: "mahindra-xev-9e-bookings-surge-first-deliveries-june-2026",
-    title: "Mahindra XEV 9e Bookings Cross 25,000 Units Ahead of June Deliveries",
+    title:
+      "Mahindra XEV 9e Bookings Cross 25,000 Units Ahead of June Deliveries",
     excerpt:
       "Mahindra's all-electric XEV 9e SUV sees overwhelming demand with 25,000+ bookings in 3 weeks. First customer deliveries scheduled for June 15, 2026.",
     content: `<p>Mahindra & Mahindra has announced that bookings for its flagship electric SUV, the <strong>XEV 9e</strong>, have surpassed <strong>25,000 units</strong> within just three weeks of opening reservations. The brand confirms that first customer deliveries will commence from <strong>June 15, 2026</strong>, starting with metro cities.</p>
@@ -83,16 +92,24 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "cars-news",
-    featuredImage: "https://i.pinimg.com/736x/a5/53/8e/a5538e67a88a09d27f00e099784ec896.jpg",
+    featuredImage:
+      "https://i.pinimg.com/736x/a5/53/8e/a5538e67a88a09d27f00e099784ec896.jpg",
     featuredImageAlt: "Mahindra XEV 9e in Everest White",
-    tags: ["Mahindra", "XEV 9e", "Electric SUV", "EV Bookings", "INGLO Platform"],
+    tags: [
+      "Mahindra",
+      "XEV 9e",
+      "Electric SUV",
+      "EV Bookings",
+      "INGLO Platform",
+    ],
     relatedPosts: ["post-101", "post-103", "post-110"],
     featured: false,
   },
   {
     id: "post-103",
     slug: "hyundai-creta-facelift-2026-adas-level-2-standard",
-    title: "Hyundai Creta Facelift 2026: ADAS Level 2 Now Standard Across All Variants",
+    title:
+      "Hyundai Creta Facelift 2026: ADAS Level 2 Now Standard Across All Variants",
     excerpt:
       "Hyundai India makes advanced safety accessible by including ADAS Level 2 features as standard equipment on the updated Creta, starting at ₹11.25 lakh.",
     content: `<p>Hyundai Motor India has rolled out the <strong>2026 facelift of the Creta</strong> with a major safety upgrade: <strong>ADAS Level 2</strong> driver assistance systems are now standard across all petrol and diesel variants, starting from the base E trim priced at ₹11.25 lakh (ex-showroom).</p>
@@ -132,7 +149,8 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "cars-news",
-    featuredImage: "https://i.pinimg.com/736x/6a/be/8b/6abe8b13809cb443dc41a94ececa2087.jpg",
+    featuredImage:
+      "https://i.pinimg.com/736x/6a/be/8b/6abe8b13809cb443dc41a94ececa2087.jpg",
     featuredImageAlt: "2026 Hyundai Creta facelift in Titan Grey",
     tags: ["Hyundai", "Creta", "ADAS", "Safety", "2026 Facelift", "India"],
     relatedPosts: ["post-102", "post-104", "post-109"],
@@ -141,7 +159,8 @@ const carNewsPosts = [
   {
     id: "post-104",
     slug: "maruti-grand-vitara-strong-hybrid-price-cut-may-2026",
-    title: "Maruti Suzuki Grand Vitara Strong Hybrid Gets ₹50,000 Price Cut, Starts at ₹10.95 Lakh",
+    title:
+      "Maruti Suzuki Grand Vitara Strong Hybrid Gets ₹50,000 Price Cut, Starts at ₹10.95 Lakh",
     excerpt:
       "Maruti Suzuki reduces prices on the Grand Vitara Strong Hybrid variants to boost demand ahead of the festive season, making India's best-selling hybrid SUV even more affordable.",
     content: `<p>In a strategic move to reignite demand, <strong>Maruti Suzuki India</strong> has announced a <strong>₹50,000 price reduction</strong> across all Strong Hybrid variants of the Grand Vitara. The entry-level Sigma Strong Hybrid now starts at <strong>₹10.95 lakh</strong> (ex-showroom), down from ₹11.45 lakh.</p>
@@ -186,16 +205,25 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "cars-news",
-    featuredImage: "https://i.pinimg.com/736x/46/2b/ae/462bae256804e50df32e618a77ccf17b.jpg",
-    featuredImageAlt: "Maruti Suzuki Grand Vitara Strong Hybrid in Arctic White",
-    tags: ["Maruti Suzuki", "Grand Vitara", "Strong Hybrid", "Price Cut", "Fuel Efficiency"],
+    featuredImage:
+      "https://i.pinimg.com/736x/46/2b/ae/462bae256804e50df32e618a77ccf17b.jpg",
+    featuredImageAlt:
+      "Maruti Suzuki Grand Vitara Strong Hybrid in Arctic White",
+    tags: [
+      "Maruti Suzuki",
+      "Grand Vitara",
+      "Strong Hybrid",
+      "Price Cut",
+      "Fuel Efficiency",
+    ],
     relatedPosts: ["post-103", "post-107", "post-112"],
     featured: false,
   },
   {
     id: "post-105",
     slug: "mg-motor-india-battery-as-a-service-comet-ev",
-    title: "MG Motor India Introduces 'Battery as a Service' for Comet EV, Lowers Entry Price to ₹5.99 Lakh",
+    title:
+      "MG Motor India Introduces 'Battery as a Service' for Comet EV, Lowers Entry Price to ₹5.99 Lakh",
     excerpt:
       "MG's innovative BaaS model allows Comet EV buyers to purchase the car without the battery, reducing upfront cost and offering flexible subscription plans for urban commuters.",
     content: `<p>MG Motor India has disrupted the entry-level EV segment by launching a <strong>Battery as a Service (BaaS)</strong> program for its compact <strong>Comet EV</strong>. Under this model, customers can buy the vehicle sans battery for <strong>₹5.99 lakh</strong> (ex-showroom) and subscribe to battery usage plans starting at ₹4,999/month.</p>
@@ -239,16 +267,25 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "cars-news",
-    featuredImage: "https://i.pinimg.com/736x/71/6c/06/716c0691fbcb685182be9cc7ec558e83.jpg",
+    featuredImage:
+      "https://i.pinimg.com/736x/71/6c/06/716c0691fbcb685182be9cc7ec558e83.jpg",
     featuredImageAlt: "MG Comet EV in Aurora Blue",
-    tags: ["MG Motor", "Comet EV", "Battery as a Service", "BaaS", "Affordable EV", "India"],
+    tags: [
+      "MG Motor",
+      "Comet EV",
+      "Battery as a Service",
+      "BaaS",
+      "Affordable EV",
+      "India",
+    ],
     relatedPosts: ["post-101", "post-106", "post-111"],
     featured: true,
   },
   {
     id: "post-106",
     slug: "honda-elevate-ehev-mild-hybrid-testing-pune-launch-q3-2026",
-    title: "Honda Elevate e:HEV Mild Hybrid Spotted Testing in Pune – Launch Expected Q3 2026",
+    title:
+      "Honda Elevate e:HEV Mild Hybrid Spotted Testing in Pune – Launch Expected Q3 2026",
     excerpt:
       "Spy shots reveal Honda testing the Elevate with a 1.5L i-MMD mild-hybrid system in Pune. Expected to launch in September 2026 at ₹14.5 lakh, targeting Creta and Seltos hybrids.",
     content: `<p>Exclusive spy footage captured near Honda's Pithampur plant confirms that the <strong>Honda Elevate</strong> is being tested with a new <strong>e:HEV mild-hybrid powertrain</strong>. Industry insiders suggest a formal launch in <strong>September 2026</strong>, timed to capitalize on the festive buying season.</p>
@@ -293,16 +330,25 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "cars-news",
-    featuredImage: "https://i.pinimg.com/1200x/4c/b6/c9/4cb6c9af21c1d7be87f2df807cbdbb3a.jpg",
+    featuredImage:
+      "https://i.pinimg.com/1200x/4c/b6/c9/4cb6c9af21c1d7be87f2df807cbdbb3a.jpg",
     featuredImageAlt: "Honda Elevate spy shot in camouflage",
-    tags: ["Honda", "Elevate", "e:HEV", "Mild Hybrid", "Spy Shots", "2026 Launch"],
+    tags: [
+      "Honda",
+      "Elevate",
+      "e:HEV",
+      "Mild Hybrid",
+      "Spy Shots",
+      "2026 Launch",
+    ],
     relatedPosts: ["post-104", "post-107", "post-113"],
     featured: false,
   },
   {
     id: "post-107",
     slug: "global-ncap-5-star-rating-tata-nexon-facelift-2026",
-    title: "Global NCAP Awards 5-Star Safety Rating to Tata Nexon Facelift 2026",
+    title:
+      "Global NCAP Awards 5-Star Safety Rating to Tata Nexon Facelift 2026",
     excerpt:
       "The updated Tata Nexon achieves 5 stars for adult and child occupant protection in Global NCAP tests, reinforcing Tata's leadership in vehicle safety for Indian consumers.",
     content: `<p>In a significant validation of its safety engineering, the <strong>Tata Nexon facelift (2026)</strong> has been awarded a <strong>5-star rating for both Adult Occupant Protection (AOP) and Child Occupant Protection (COP)</strong> by Global NCAP, tested under the latest, more stringent protocols.</p>
@@ -353,16 +399,25 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "cars-news",
-    featuredImage: "https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80",
+    featuredImage:
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80",
     featuredImageAlt: "Tata Nexon facelift in Daytona Grey during crash test",
-    tags: ["Tata Motors", "Nexon", "Global NCAP", "5-Star Safety", "Crash Test", "India"],
+    tags: [
+      "Tata Motors",
+      "Nexon",
+      "Global NCAP",
+      "5-Star Safety",
+      "Crash Test",
+      "India",
+    ],
     relatedPosts: ["post-103", "post-108", "post-114"],
     featured: true,
   },
   {
     id: "post-108",
     slug: "toyota-hyryder-strong-hybrid-1-lakh-sales-milestone-india",
-    title: "Toyota Hyryder Strong Hybrid Crosses 1 Lakh Sales Milestone in India",
+    title:
+      "Toyota Hyryder Strong Hybrid Crosses 1 Lakh Sales Milestone in India",
     excerpt:
       "Toyota Kirloskar Motor celebrates the 100,000th unit sale of the Hyryder Strong Hybrid in India, highlighting growing consumer preference for fuel-efficient hybrid SUVs.",
     content: `<p><strong>Toyota Kirloskar Motor (TKM)</strong> has announced a major milestone: the <strong>Hyryder Strong Hybrid</strong> has surpassed <strong>100,000 cumulative sales</strong> in India since its July 2022 launch. This achievement underscores the rising acceptance of electrified powertrains among Indian SUV buyers.</p>
@@ -405,16 +460,25 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "cars-news",
-    featuredImage: "https://i.pinimg.com/736x/a8/13/64/a81364702934c37747515442588d52f4.jpg",
+    featuredImage:
+      "https://i.pinimg.com/736x/a8/13/64/a81364702934c37747515442588d52f4.jpg",
     featuredImageAlt: "Toyota Hyryder Strong Hybrid in Enticed Red",
-    tags: ["Toyota", "Hyryder", "Strong Hybrid", "Sales Milestone", "Fuel Efficiency", "India"],
+    tags: [
+      "Toyota",
+      "Hyryder",
+      "Strong Hybrid",
+      "Sales Milestone",
+      "Fuel Efficiency",
+      "India",
+    ],
     relatedPosts: ["post-104", "post-106", "post-115"],
     featured: false,
   },
   {
     id: "post-109",
     slug: "kia-carens-facelift-2026-1-5l-turbo-petrol-engine-launch",
-    title: "Kia Carens Facelift 2026 Launched with New 1.5L Turbo-Petrol Engine, Starts at ₹11.79 Lakh",
+    title:
+      "Kia Carens Facelift 2026 Launched with New 1.5L Turbo-Petrol Engine, Starts at ₹11.79 Lakh",
     excerpt:
       "Kia India updates the Carens MPV with a powerful new 1.5L turbo-petrol engine, refreshed styling, and enhanced connectivity features, starting at ₹11.79 lakh.",
     content: `<p>Kia India has officially launched the <strong>2026 facelift of the Carens</strong> MPV, headlined by an all-new <strong>1.5L T-GDi turbo-petrol engine</strong>. Priced from <strong>₹11.79 lakh</strong> (ex-showroom), the updated Carens targets families seeking space, performance, and modern tech.</p>
@@ -473,7 +537,8 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "cars-news",
-    featuredImage: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80",
+    featuredImage:
+      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80",
     featuredImageAlt: "Kia Carens facelift 2026 in Gravity Grey",
     tags: ["Kia", "Carens", "Facelift", "Turbo-Petrol", "MPV", "India 2026"],
     relatedPosts: ["post-103", "post-108", "post-116"],
@@ -482,7 +547,8 @@ const carNewsPosts = [
   {
     id: "post-110",
     slug: "skoda-kushaq-adventure-edition-limited-run-1000-units",
-    title: "Skoda Kushaq Adventure Edition Launched: Limited Run of 1,000 Units at ₹16.49 Lakh",
+    title:
+      "Skoda Kushaq Adventure Edition Launched: Limited Run of 1,000 Units at ₹16.49 Lakh",
     excerpt:
       "Skoda Auto India unveils the exclusive Kushaq Adventure Edition with off-road styling cues, enhanced ground clearance, and unique features. Only 1,000 units available.",
     content: `<p>Skoda Auto India has launched the <strong>Kushaq Adventure Edition</strong>, a limited-run special variant capped at <strong>1,000 units</strong> nationwide. Priced at <strong>₹16.49 lakh</strong> (ex-showroom), this edition targets enthusiasts seeking rugged aesthetics and enhanced capability without compromising on-road refinement.</p>
@@ -543,12 +609,479 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "cars-news",
-    featuredImage: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+    featuredImage:
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
     featuredImageAlt: "Skoda Kushaq Adventure Edition in Matte Carbon Steel",
-    tags: ["Skoda", "Kushaq", "Adventure Edition", "Limited Edition", "SUV", "India"],
+    tags: [
+      "Skoda",
+      "Kushaq",
+      "Adventure Edition",
+      "Limited Edition",
+      "SUV",
+      "India",
+    ],
     relatedPosts: ["post-101", "post-107", "post-117"],
     featured: true,
-  }
-]
+  },
+  {
+    id: "post-111",
+    slug: "july-2026-car-launches-maruti-brezza-renault-kwid-nissan-tekton-mg-suv",
+    title:
+      "July 2026 Car Launches: New Maruti Brezza, Renault Kwid, Nissan Tekton & MG Hybrid SUV Coming Soon",
+    excerpt:
+      "July 2026 is set to be a major month for the Indian automotive market as Maruti Suzuki, Renault, Nissan, and MG prepare to launch new and updated models. Here's everything buyers need to know before making a purchase.",
+    content: `<p>July 2026 is shaping up to be one of the busiest months for car launches in India, with <strong>Maruti Suzuki, Renault, Nissan, and MG Motor</strong> all preparing to introduce new or updated models within a few weeks. If you're planning to buy a new car, waiting until these launches conclude could give you more options and potentially better value for your money.</p>
+
+  <h2>Maruti Suzuki Brezza Facelift Expected by End of July</h2>
+
+  <p>The updated <strong>Maruti Suzuki Brezza</strong> is expected to arrive by the end of July with several important upgrades. Industry reports suggest the compact SUV may finally receive a <strong>1.0-litre Boosterjet turbo-petrol engine</strong>, the same unit found in the Fronx. The engine is expected to produce approximately <strong>99 bhp and 147.6 Nm of torque</strong>.</p>
+
+  <p>The existing <strong>1.5-litre naturally aspirated petrol engine</strong> is likely to continue alongside the new turbo variant. Maruti is also expected to improve the CNG model by relocating the cylinder beneath the vehicle floor instead of occupying boot space, improving luggage capacity.</p>
+
+  <h3>Expected Features</h3>
+
+  <ul>
+    <li>1.0-litre Boosterjet turbo-petrol engine</li>
+    <li>1.5-litre naturally aspirated petrol option</li>
+    <li>Underbody-mounted CNG tank</li>
+    <li>10.1-inch touchscreen infotainment system</li>
+    <li>Ventilated front seats</li>
+    <li>Updated interior technology and convenience features</li>
+  </ul>
+
+  <p>Although Maruti Suzuki has not officially confirmed these updates, the refresh is expected to strengthen the Brezza against competitors like the Tata Nexon and Hyundai Venue.</p>
+
+  <h2>Renault Kwid Facelift Launches on July 3</h2>
+
+  <p>Renault will unveil the refreshed <strong>Kwid</strong> on <strong>July 3, 2026</strong>. The hatchback is expected to adopt styling inspired by the international Dacia Spring while retaining its familiar <strong>1.0-litre petrol engine</strong> and existing manual and automatic transmission choices.</p>
+
+  <p>The update focuses primarily on refreshed styling while maintaining the Kwid's affordability and practicality for first-time car buyers.</p>
+
+  <h2>Nissan Tekton Makes Global Debut on July 9</h2>
+
+  <p>On <strong>July 9</strong>, Nissan will introduce the all-new <strong>Tekton</strong>, a midsize SUV designed to compete directly with established rivals in the segment. The SUV is expected to share its platform and powertrains with the Renault Duster.</p>
+
+  <h3>Expected Engine Options</h3>
+
+  <ul>
+    <li>1.0-litre turbo-petrol engine</li>
+    <li>1.3-litre turbo-petrol engine</li>
+  </ul>
+
+  <p>Design inspiration reportedly comes from the larger Nissan Patrol, giving the Tekton a bold and premium appearance aimed at buyers considering vehicles such as the Hyundai Creta and Kia Seltos.</p>
+
+  <h2>MG to Reveal New Plug-in Hybrid SUV</h2>
+
+  <p>MG is also expected to unveil a new energy vehicle on <strong>July 9</strong>. The SUV is believed to be based on the China-spec <strong>Wuling Starlight 560</strong> and will feature a plug-in hybrid powertrain.</p>
+
+  <h3>Expected Powertrain</h3>
+
+  <ul>
+    <li>1.5-litre petrol engine</li>
+    <li>20.5 kWh battery pack</li>
+    <li>Combined output of approximately 197 bhp</li>
+  </ul>
+
+  <p>The new model will strengthen MG's growing electrified vehicle lineup in the Indian market.</p>
+
+  <h2>Should You Wait Before Buying?</h2>
+
+  <p>If you're shopping for a <strong>compact SUV or hatchback</strong>, delaying your purchase until these launches are complete could be worthwhile. The arrival of the updated Brezza and Kwid may influence pricing across their respective segments and introduce new features that improve overall value.</p>
+
+  <p>For buyers considering a <strong>midsize SUV</strong>, the Nissan Tekton offers an entirely new option that deserves comparison against established rivals before making a final decision.</p>
+
+  <h2>Final Thoughts</h2>
+
+  <p>July 2026 promises to be an exciting month for Indian car buyers. Whether you're interested in an affordable hatchback, a feature-rich compact SUV, a premium midsize SUV, or a hybrid vehicle, the upcoming launches from Maruti Suzuki, Renault, Nissan, and MG are expected to reshape the market. Waiting just a few weeks could help buyers make a more informed purchase decision while benefiting from new features, improved technology, and potentially competitive pricing.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-01",
+    category: "cars-news",
+    featuredImage:
+      "https://content.carlelo.com/media/brands/news/cover/MarutiBrezzaFacelifttoGetBiggerBootSpaceWithNewCNGSetup.webp",
+    featuredImageAlt:
+      "Upcoming car launches in India including Maruti Brezza, Renault Kwid, Nissan Tekton and MG SUV",
+    tags: [
+      "Maruti Suzuki",
+      "Brezza",
+      "Renault",
+      "Kwid",
+      "Nissan",
+      "Tekton",
+      "MG",
+      "SUV",
+      "Hybrid",
+      "Car Launch",
+      "India",
+      "July 2026",
+    ],
+    relatedPosts: ["post-101", "post-107", "post-117"],
+    featured: true,
+  },
+  {
+    id: "post-112",
+    slug: "tata-sierra-ev-2026-india-launch-range-features-price",
+    title:
+      "Tata Sierra EV 2026: India Launch, Expected Range, AWD Option & Premium Features",
+    excerpt:
+      "Tata Motors is set to revive the iconic Sierra as an all-electric SUV in early 2026. Built on the new acti.ev+ Gen2 platform, the Sierra EV will offer RWD and AWD variants, premium technology, and a competitive driving range.",
+    content: `<p>Tata Motors is preparing to bring back one of its most iconic nameplates with the <strong>Tata Sierra EV 2026</strong>. Reimagined as a premium all-electric SUV, the new Sierra combines nostalgic design elements with modern technology, making it one of the most anticipated EV launches in India. Built on Tata's latest <strong>acti.ev+ Gen2 dedicated electric vehicle platform</strong>, the Sierra EV is expected to launch before <strong>March 2026</strong>.</p>
+
+  <h2>A Legendary Name Returns</h2>
+
+  <p>The original Tata Sierra was one of India's first lifestyle SUVs and gained a loyal following for its distinctive design. The 2026 Sierra EV retains the iconic silhouette while introducing a futuristic appearance featuring LED lighting, flush door handles, aerodynamic styling, and a spacious premium cabin.</p>
+
+  <p>The new platform allows Tata Motors to deliver improved safety, better battery packaging, and enhanced ride quality while supporting multiple drivetrain configurations.</p>
+
+  <h2>Expected Powertrain Options</h2>
+
+  <p>The Tata Sierra EV will be among the first SUVs in its segment to offer both <strong>Rear-Wheel Drive (RWD)</strong> and <strong>All-Wheel Drive (AWD)</strong> variants at launch.</p>
+
+  <ul>
+    <li>Rear-Wheel Drive (RWD) configuration</li>
+    <li>All-Wheel Drive (AWD) configuration</li>
+    <li>Built on Tata's dedicated acti.ev+ Gen2 platform</li>
+    <li>Designed for improved efficiency and performance</li>
+  </ul>
+
+  <p>The AWD variant is expected to provide improved traction and driving confidence on challenging road conditions while offering stronger overall performance.</p>
+
+  <h2>Expected Battery & Driving Range</h2>
+
+  <p>Although Tata Motors has not officially revealed the battery specifications, industry reports suggest the Sierra EV could offer multiple battery pack options with a real-world driving range suitable for both city commuting and long-distance travel.</p>
+
+  <ul>
+    <li>Expected range of over 500 km on a full charge (claimed)</li>
+    <li>Fast DC charging support</li>
+    <li>Regenerative braking with multiple levels</li>
+    <li>Vehicle-to-Load (V2L) functionality expected</li>
+  </ul>
+
+  <h2>Expected Interior Features</h2>
+
+  <p>The Sierra EV is expected to feature Tata's latest premium cabin design with advanced connectivity, comfort, and safety technologies.</p>
+
+  <ul>
+    <li>Large dual-screen dashboard layout</li>
+    <li>Fully digital instrument cluster</li>
+    <li>Large touchscreen infotainment system</li>
+    <li>Wireless Android Auto and Apple CarPlay</li>
+    <li>Wireless smartphone charging</li>
+    <li>Panoramic sunroof</li>
+    <li>Ventilated front seats</li>
+    <li>Premium connected car technology</li>
+    <li>Multi-colour ambient lighting</li>
+    <li>OTA software updates</li>
+  </ul>
+
+  <h2>Safety Features</h2>
+
+  <p>Tata Motors is expected to equip the Sierra EV with a comprehensive suite of safety technologies, continuing the brand's strong focus on occupant protection.</p>
+
+  <ul>
+    <li>Six or more airbags</li>
+    <li>Electronic Stability Control (ESC)</li>
+    <li>360-degree surround camera</li>
+    <li>Level 2 ADAS features</li>
+    <li>Adaptive Cruise Control</li>
+    <li>Lane Keep Assist</li>
+    <li>Blind Spot Monitoring</li>
+    <li>Automatic Emergency Braking</li>
+  </ul>
+
+  <h2>Expected Launch & Price</h2>
+
+  <p>Tata Motors is expected to launch the Sierra EV in India before <strong>March 2026</strong>. The electric SUV is likely to be positioned above the Curvv EV and compete with premium midsize electric SUVs in the market.</p>
+
+  <ul>
+    <li><strong>Expected Launch:</strong> Before March 2026</li>
+    <li><strong>Expected Starting Price:</strong> ₹22 lakh to ₹28 lakh (ex-showroom)</li>
+    <li><strong>Available Variants:</strong> RWD and AWD</li>
+  </ul>
+
+  <h2>Expected Rivals</h2>
+
+  <ul>
+    <li>Mahindra BE 6</li>
+    <li>Mahindra XEV 9e</li>
+    <li>MG ZS EV</li>
+    <li>Hyundai Creta Electric</li>
+    <li>Maruti e Vitara</li>
+  </ul>
+
+  <h2>Final Thoughts</h2>
+
+  <p>The Tata Sierra EV 2026 represents more than just the return of an iconic SUV—it marks Tata Motors' next step in premium electric mobility. With its dedicated EV platform, modern technology, expected long driving range, and the availability of both RWD and AWD variants, the Sierra EV is positioned to become one of the most exciting electric SUVs in the Indian market. If Tata delivers competitive pricing alongside its expected feature list, the Sierra EV could emerge as a strong contender in India's rapidly growing premium EV segment.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-01",
+    category: "cars-news",
+    featuredImage:
+      "https://imgd.aeplcdn.com/1920x1080/n/cw/ec/139467/sierra-ev-exterior-right-front-three-quarter.jpeg?isig=0&q=80&q=80",
+    featuredImageAlt: "Tata Sierra EV 2026 electric SUV",
+    tags: [
+      "Tata Motors",
+      "Tata Sierra EV",
+      "Sierra",
+      "Electric SUV",
+      "EV",
+      "AWD",
+      "RWD",
+      "acti.ev",
+      "India",
+      "2026",
+      "Tata EV",
+    ],
+    relatedPosts: ["post-101", "post-107", "post-110"],
+    featured: true,
+  },
+  {
+    id: "post-514",
+    slug: "tata-sierra-ev-colour-options-variant-wise-2026",
+    title: "Tata Sierra EV: Variant-Wise Colour Options Explained",
+    excerpt:
+      "The Tata Sierra EV, priced at Rs 18.79 lakh (ex-showroom), comes in seven distinct shades across its five variants. Here's a closer look at which colours are offered with each trim.",
+    content: `<p>Tata Motors has launched the new <strong>Sierra EV</strong> at Rs 18.79 lakh (ex-showroom), carrying forward the retro-inspired design cues and bold stance that defined the original Sierra. While the styling and feature-rich cabin already make it stand out, the right exterior shade can take its appeal up a notch. Tata offers its latest electric SUV in a spread of colours — from understated and refined to bold and eye-catching — each complementing the SUV's distinctive character.</p>
+  <p>If you're planning to book a Sierra EV and want to know which colours come with which trim, here's a detailed variant-wise breakdown.</p>
+
+  <h2>Tata Sierra EV: Colour Options</h2>
+  <p>The 2026 Tata Sierra EV is offered across 5 variants — Pure, Pure S, Adventure, Empowered, and Empowered A. Buyers can choose from seven shades: Nainital Nocturne, Andaman Adventure, Bengal Rouge, Rishikesh Rapids, Pristine White, Coorg Clouds, and Pure Grey. Here's a closer look at each:</p>
+
+  <h3>Nainital Nocturne (New)</h3>
+  <p>Nainital Nocturne is the range-topping shade for the Sierra EV. Featuring subtle navy blue undertones, it strikes a balance between sporty and elegant without being overly flashy. This colour is reserved exclusively for the top-spec Empowered A variant with the AWD drivetrain.</p>
+
+  <h3>Rishikesh Rapids (New)</h3>
+  <p>Another new addition, Rishikesh Rapids brings a more sophisticated character to the SUV's styling, especially when paired with the glossy black cladding and design elements found on higher trims. This shade is limited to the Empowered and Empowered A variants.</p>
+
+  <h3>Andaman Adventure</h3>
+  <p>Carried over from the Sierra ICE, Andaman Adventure is a bright yellow that commands instant attention on the road. It's likely to resonate with younger buyers who want their SUV to have a distinct, energetic personality. This shade is available from the Adventure variant upward.</p>
+
+  <h3>Bengal Rouge</h3>
+  <p>Bengal Rouge is another shade shared with the ICE Sierra's palette. This vivid red brings out the Sierra EV's sportier side and ensures strong road presence. Like Andaman Adventure, it's offered from the Adventure variant onward.</p>
+
+  <h3>Coorg Clouds</h3>
+  <p>Coorg Clouds gives the Sierra EV a clean, premium look thanks to its light silver finish. It also does a nice job of accentuating the SUV's design lines while staying relatively low-maintenance. This shade is available across the entire variant lineup.</p>
+
+  <h3>Pure Grey</h3>
+  <p>Pure Grey offers a subtle, contemporary look — understated without feeling plain. It's a practical pick for buyers who prefer a more mature, timeless finish, and it's available on every variant.</p>
+
+  <h3>Pristine White</h3>
+  <p>Pristine White continues to be one of the most dependable and widely chosen colours in India, where white remains the country's favourite car hue by a wide margin. It pairs nicely with the black body cladding, giving the Sierra EV a crisp, classy finish. This shade, too, is available across all variants.</p>
+
+  <p>To sum up: the base Pure and Pure S variants get a choice of three colours, while the higher trims unlock up to six shades. Nainital Nocturne stays exclusive to the top-spec AWD variant. Aside from Rishikesh Rapids and Nainital Nocturne, every other shade is shared with the Sierra ICE.</p>
+
+  <h2>Price And Rivals</h2>
+  <p>The Tata Sierra EV starts at Rs 18.79 lakh (ex-showroom), placing it in competition with several established electric SUVs, including the Hyundai Creta Electric, MG Windsor EV and ZS EV, Mahindra BE 6, VinFast VF6 and VF7, Maruti e Vitara, and Toyota Urban Cruiser Ebella. It also faces competition from within Tata's own EV lineup, going up against siblings like the Curvv EV and Harrier EV.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-15",
+    category: "cars-news",
+    featuredImage:
+      "https://socialbuzzmedia.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-15-2026-11_53_04-AM.png",
+    featuredImageAlt: "Tata Sierra EV colour options lineup",
+    tags: ["Tata", "Sierra EV", "Colour Options", "Electric SUV", "India"],
+    relatedPosts: ["post-112"],
+    featured: false,
+  },
+  {
+    id: "post-516",
+    slug: "volkswagen-id-cross-compact-suv-global-debut-2026",
+    title: "Volkswagen ID. Cross: New MEB+ Based Compact Electric SUV Unveiled",
+    excerpt:
+      "Volkswagen has entered the affordable EV space with the all-new ID. Cross — built on the MEB+ platform, offering up to 427 km of range, three power outputs, and a starting price under 28,000 euros (approx. Rs 30.84 lakh).",
+    content: `<p>Affordable electric SUVs are becoming an increasingly important focus for European carmakers, and Volkswagen has now stepped into this space with the all-new <strong>ID. Cross</strong>. Built on the MEB+ platform, this compact EV arrives with up to 427 km of WLTP-rated range, three power outputs, and a starting price under 28,000 euros — roughly Rs 30.84 lakh.</p>
+
+    <h2>Size and Practicality</h2>
+    <p>Slotting in below Volkswagen's larger electric SUVs, the ID. Cross measures 4,153 mm in length, 1,794 mm in width, and 1,581 mm in height. Its 2,601 mm wheelbase gives it noticeably more cabin room than the combustion-powered T-Cross. Boot space comes in at 475 litres, aided by extra storage beneath the adjustable luggage floor, while the front trunk adds another 25 litres — handy for charging cables and smaller items. Versions fitted with the larger battery pack can also tow trailers up to 1,200 kg.</p>
+
+    <h2>Powertrain and Range</h2>
+    <p>The ID. Cross uses Volkswagen's latest APP290 front-mounted electric motor, offered in three states of tune: 85 kW (116 PS), 99 kW (135 PS), and 155 kW (211 PS). Buyers can pick between 37 kWh and 52 kWh battery packs, with the larger unit delivering a WLTP-certified range of up to 427 km.</p>
+    <p>AC charging tops out at 11 kW, while DC fast charging goes up to 90 kW on the smaller battery and 105 kW on the larger one. Volkswagen claims a 10-80% charge time of roughly 23-24 minutes, depending on the variant.</p>
+
+    <h2>Design</h2>
+    <p>Exterior styling leans into clean lines, upright proportions, and a floating roof effect, complemented by sharp lighting signatures front and rear, pronounced C-pillars, and illuminated Volkswagen badges. Higher trims can be optioned with IQ.LIGHT LED matrix headlamps and 3D LED tail lamps.</p>
+    <p>Inside, the cabin follows a minimalist theme with soft-touch materials, fabric-finished dashboard panels, and metallic switchgear. A 10.25-inch Digital Cockpit Pro sits in front of the driver, paired with a 12.9-inch central touchscreen running Volkswagen's latest infotainment software. A standout feature is a retro display mode that mimics the instrument graphics of the original Golf, while still retaining modern functions like road sign recognition. Wireless connectivity, connected services, and over-the-air update support are all built into the new infotainment setup.</p>
+
+    <h2>Features and Safety Tech</h2>
+    <p>Volkswagen has brought several assistance features usually reserved for bigger vehicles into the ID. Cross. The optional Connected Travel Assist can automatically slow the car in response to a detected red traffic light, within the system's limits. Other available features include One Pedal Driving, a 360-degree camera, Park Assist Pro with smartphone-based remote parking, and an adaptive DCC suspension setup on the 155 kW variant.</p>
+    <p>Higher-end options include 12-way electrically adjustable front seats with pneumatic massage and driver memory function, a 425-watt Harman Kardon sound system with ten speakers, a panoramic glass roof, heated front seats, a heated steering wheel, and Vehicle-to-Load (V2L) capability that can supply up to 3.6 kW of external power.</p>
+
+    <h2>Variants</h2>
+    <p>The ID. Cross will be offered in three trims — Trend, Life, and Style. Even the base Trend variant gets DC fast charging as standard. Moving up to Life adds 18-inch alloy wheels, dual-zone climate control, adaptive cruise control, a rear-view camera, and Junction Assist. The range-topping Style trim brings IQ.LIGHT matrix headlamps, illuminated front and rear VW logos, heated seats, a heated steering wheel, personalised cabin trim, and keyless entry.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-17",
+    category: "cars-news",
+    featuredImage: "https://gaadiwaadi.com/wp-content/uploads/2026/07/Volkswagen-ID.-Cross-EV-1260x720.jpg",
+    featuredImageAlt: "Volkswagen ID. Cross compact electric SUV",
+    tags: ["Volkswagen", "ID. Cross", "Electric SUV", "MEB+", "Global"],
+    relatedPosts: ["post-102"],
+    featured: false,
+  },
+  {
+    id: "post-517",
+    slug: "hyundai-compact-electric-suv-spied-launch-2027",
+    title: "Hyundai's All-New Compact EV Spied Ahead Of Launch",
+    excerpt:
+      "Hyundai's upcoming compact electric SUV, spotted testing multiple times, is expected to launch by late 2026 or early 2027 with two battery options, a range of over 500 km, and a loaded features list.",
+    content: `<p>Hyundai is edging closer to rounding out its electric vehicle lineup in India, with its all-new compact electric SUV now spotted undergoing road tests on multiple occasions. The heavily camouflaged prototype suggests a launch window before the end of 2026 or in the early months of 2027. Positioned below the Creta Electric, this model is set to become Hyundai's most affordable electric SUV yet, with an expected certified range crossing 500 km.</p>
+
+    <h2>Shared Underpinnings With Kia Syros EV</h2>
+    <p>Hyundai and Kia routinely share technology across their global product lines, and this upcoming compact EV is expected to have significant overlap with the recently revealed Kia Syros EV. The Syros EV offers 42 kWh and 51.4 kWh battery options, delivering ARAI-certified ranges of 443 km and 526 km respectively. If Hyundai follows a similar battery strategy for its compact e-SUV, the larger pack option should comfortably cross the 500 km mark as well.</p>
+
+    <h2>Design</h2>
+    <p>Spy shots suggest Hyundai has gone with a ground-up, distinctive design rather than adapting an existing ICE SUV platform. The test mule shows a tall stance similar to the Venue, along with styling cues that appear influenced by Hyundai's global electric vehicle lineup.</p>
+    <p>Up front, sleek segmented LED daytime running lights sit high on the fascia, while the main headlamp units are positioned lower within the bumper. Despite heavy camouflage, several details are visible — flush-fitting door handles, black roof rails, aerodynamic alloy wheels around 16 inches in size, a roof-mounted spoiler, and vertically oriented rear reflectors.</p>
+
+    <h2>Features And Technology</h2>
+    <p>Expect a touchscreen infotainment display around 12.3 inches, a fully digital instrument cluster, connected car technology, and Level 2 ADAS on the top-spec variants. As with the Syros EV, the larger battery version is also likely to support DC fast charging. Battery thermal management, regenerative braking, and connected charging functions should feature prominently as well.</p>
+    <p>Other expected highlights include wireless Android Auto and Apple CarPlay, over-the-air software updates, wireless smartphone charging, ventilated front seats, a panoramic sunroof, a 360-degree camera, Level 2 ADAS, six airbags, and a comprehensive active safety package.</p>
+
+    <h2>Rivals</h2>
+    <p>Once launched, Hyundai's new compact EV will go up against the Tata Nexon EV, Tata Punch EV, Mahindra XUV 3XO EV, and the Kia Syros EV.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-17",
+    category: "ev-news",
+    featuredImage: "https://gaadiwaadi.com/wp-content/uploads/2026/04/upcoming-hyundai-compact-ev-rendered-india-1260x720.jpg",
+    featuredImageAlt: "Hyundai compact electric SUV spied testing",
+    tags: ["Hyundai", "Compact EV", "Spy Shots", "Electric SUV", "India"],
+    relatedPosts: ["post-102"],
+    featured: false,
+  },
+  {
+  id: "post-302",
+  slug: "maruti-suzuki-invicto-zeta-plus-hybrid-eight-seat-price-hike-2026",
+  title: "Maruti Suzuki Invicto Zeta+ Hybrid 8-Seater Gets ₹25,000 Price Increase",
+  excerpt:
+    "Maruti Suzuki has revised the pricing of the Invicto Zeta+ Hybrid 8-seater, increasing its cost by ₹25,000. Other Invicto variants remain unaffected as the company continues its latest round of price revisions across multiple models.",
+  content: `<p>Maruti Suzuki has announced a <strong>₹25,000 price increase</strong> for the <strong>Invicto Zeta+ Hybrid 8-seater</strong>. The revision applies exclusively to this variant, while the <strong>Zeta+ Hybrid 7-seater</strong> and <strong>Alpha+ Hybrid 7-seater</strong> continue to be offered at their existing prices.</p>
+
+  <h2>Only One Variant Receives the Price Revision</h2>
+  <p>The latest pricing update affects only the eight-seat version of the Invicto Zeta+ Hybrid. Buyers considering the larger seating configuration will now have to pay an additional ₹25,000, whereas customers opting for the seven-seat variants will not see any change in pricing.</p>
+
+  <ul>
+    <li><strong>Variant affected:</strong> Invicto Zeta+ Hybrid 8-seater</li>
+    <li><strong>Price increase:</strong> ₹25,000</li>
+    <li><strong>Unaffected variants:</strong> Zeta+ Hybrid 7-seater and Alpha+ Hybrid 7-seater</li>
+    <li><strong>Availability:</strong> Maruti Suzuki Nexa dealerships nationwide</li>
+  </ul>
+
+  <h2>Part of a Wider Pricing Update</h2>
+  <p>The Invicto joins several other Maruti Suzuki models that have recently undergone price revisions. Over the past few weeks, the automaker has adjusted prices across multiple vehicles as part of its ongoing strategy to respond to changing production costs and market conditions.</p>
+
+  <p>Models that have recently received price updates include:</p>
+
+  <ul>
+    <li>Jimny</li>
+    <li>Dzire</li>
+    <li>Swift</li>
+    <li>Ertiga</li>
+    <li>Brezza</li>
+    <li>Baleno</li>
+    <li>Fronx</li>
+    <li>e Vitara</li>
+  </ul>
+
+  <h2>Hybrid MPV Continues Unchanged Mechanically</h2>
+  <p>Aside from the revised pricing, the Invicto remains mechanically unchanged. The premium MPV continues to offer its hybrid powertrain, spacious cabin, and feature-rich interior, making it a practical choice for families looking for fuel efficiency and comfort.</p>
+
+  <h2>Availability Through Nexa</h2>
+  <p>The Maruti Suzuki Invicto continues to be retailed through the company's <strong>Nexa dealership network</strong>. Customers interested in the eight-seat configuration should consider the updated pricing before making a purchase, while the seven-seat variants remain available at their previous prices.</p>
+
+  <p><em>Editor's Take:</em> Although the ₹25,000 increase raises the entry cost of the Invicto Zeta+ Hybrid 8-seater, the model still stands out in the premium MPV segment thanks to its efficient hybrid technology, spacious cabin, and refined driving experience. Buyers looking for maximum seating capacity may still find it a compelling option despite the revised pricing.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-07-15",
+  category: "cars-news",
+  featuredImage:
+    "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1200&q=80",
+  featuredImageAlt:
+    "Maruti Suzuki Invicto Zeta+ Hybrid 8-seater premium MPV",
+  tags: [
+    "Maruti Suzuki",
+    "Invicto",
+    "Hybrid MPV",
+    "Car Price Hike",
+    "Nexa",
+    "Automobile News"
+  ],
+  relatedPosts: ["post-303", "post-304", "post-305"],
+  featured: false,
+},
+{
+  id: "post-303",
+  slug: "software-ai-transforming-automotive-industry-india-future-2026",
+  title: "How Software and AI Are Reshaping the Automotive Industry and Driving India's Future",
+  excerpt:
+    "Software-defined vehicles and artificial intelligence are transforming the automotive sector by accelerating innovation, improving vehicle capabilities, and positioning India as a global hub for next-generation mobility engineering.",
+  content: `<p>The automotive industry is undergoing one of its biggest transformations as <strong>software-defined vehicles (SDVs)</strong> and <strong>artificial intelligence (AI)</strong> become central to vehicle development. Modern cars are no longer defined only by their engines and hardware—they are increasingly powered by intelligent software that enables connected services, regular updates, advanced safety features, and smarter driving experiences.</p>
+
+  <h2>Software Becomes the Core of Modern Vehicles</h2>
+  <p>Software has evolved from a supporting component to one of the most valuable aspects of a modern vehicle. Buyers now expect their cars to receive regular feature updates, performance improvements, and new digital capabilities throughout their ownership, much like smartphones and other consumer electronics.</p>
+
+  <ul>
+    <li>Continuous software updates and feature enhancements</li>
+    <li>Connected vehicle services and cloud integration</li>
+    <li>Improved vehicle customization through software</li>
+    <li>Faster innovation cycles for manufacturers</li>
+  </ul>
+
+  <h2>The Rise of Software-Defined Vehicles (SDVs)</h2>
+  <p>As software complexity continues to grow, automakers are moving away from isolated development processes toward integrated software ecosystems. Modern vehicle development now requires seamless coordination between software architecture, cybersecurity, safety systems, validation tools, and cloud infrastructure.</p>
+
+  <p>This shift allows manufacturers to develop vehicles that remain adaptable long after leaving the factory, enabling new features and improvements through software updates.</p>
+
+  <h2>Artificial Intelligence is Changing Automotive Engineering</h2>
+  <p>AI is transforming nearly every stage of vehicle development, from software engineering and testing to validation and advanced driver-assistance systems (ADAS). Development teams are increasingly adopting agile workflows and continuous integration practices instead of traditional linear development models.</p>
+
+  <ul>
+    <li>AI-assisted software development</li>
+    <li>Automated testing and validation</li>
+    <li>Improved engineering productivity</li>
+    <li>Faster development cycles</li>
+  </ul>
+
+  <p>Despite these advancements, human expertise remains essential. Engineers continue to play a critical role in defining system requirements, reviewing AI-generated outputs, ensuring software quality, and maintaining safety standards.</p>
+
+  <h2>Changing Role of Automotive Engineers</h2>
+  <p>As AI tools become more capable, automotive engineers are shifting their focus from writing large amounts of code to designing software architectures, validating complex systems, supervising AI-generated solutions, and ensuring overall vehicle reliability.</p>
+
+  <p>This evolution is expected to create greater demand for professionals skilled in systems engineering, AI integration, software validation, cybersecurity, and functional safety.</p>
+
+  <h2>India's Growing Opportunity</h2>
+  <p>India has already established itself as an important engineering and software development destination for the global automotive industry. With its large talent pool and rapidly expanding technology ecosystem, the country is well positioned to become a major contributor to software-defined mobility.</p>
+
+  <ul>
+    <li>Strong software engineering workforce</li>
+    <li>Growing automotive technology ecosystem</li>
+    <li>Increasing investments in AI and mobility solutions</li>
+    <li>Expanding collaboration between OEMs and technology companies</li>
+  </ul>
+
+  <h2>Challenges Ahead</h2>
+  <p>Developing advanced driver-assistance systems (ADAS) and autonomous driving technologies presents unique challenges, particularly in markets with diverse road conditions and complex traffic environments. Reliable validation, large-scale simulation, advanced sensors, and transparent AI systems will be essential for delivering safe and dependable mobility solutions.</p>
+
+  <p>At the same time, closer collaboration between automakers, semiconductor companies, software providers, and engineering firms will play a key role in building scalable and future-ready vehicle platforms.</p>
+
+  <h2>Looking Ahead</h2>
+  <p>The future of mobility will increasingly depend on software innovation rather than hardware alone. As connected vehicles, AI-powered features, and intelligent mobility solutions continue to evolve, countries with strong engineering capabilities are expected to lead the next generation of automotive innovation. India's expanding technology ecosystem positions it to become one of the world's leading hubs for software-driven mobility in the years ahead.</p>
+
+  <p><em>Editor's Take:</em> The automotive industry is entering a software-first era where digital capabilities, AI, and continuous innovation will define vehicle competitiveness. For India, this transformation presents a significant opportunity to strengthen its position as a global leader in automotive software engineering and intelligent mobility technologies.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-07-15",
+  category: "cars-news",
+  featuredImage:
+    "https://data.embeddedcomputing.com/uploads/resize/1256/756/external/data.embeddedcomputing.com/uploads/articles/primary_images/1682548060.jpg",
+  featuredImageAlt:
+    "Software-defined vehicle with AI-powered automotive technology visualization",
+  tags: [
+    "Software Defined Vehicles",
+    "Artificial Intelligence",
+    "Automotive Technology",
+    "ADAS",
+    "India",
+    "Connected Cars",
+    "Mobility",
+    "Automotive Industry"
+  ],
+  relatedPosts: ["post-301", "post-302", "post-304"],
+  featured: true,
+},
+];
 
 export default carNewsPosts;

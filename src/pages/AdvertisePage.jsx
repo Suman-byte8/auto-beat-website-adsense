@@ -8,7 +8,7 @@ export default function AdvertisePage() {
       <Helmet
         title="Advertise with Us - AutoBeat.in"
         description={`Reach India's passionate automotive audience. Learn about advertising opportunities on ${siteConfig.name}.`}
-        keywords="advertise, advertising opportunities, automotive marketing"
+        keywords="advertise, advertising opportunities, automotive marketing, sponsored content"
       />
       <main className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
 
@@ -30,8 +30,9 @@ export default function AdvertisePage() {
         <section className="mt-14">
           <h2 className="text-2xl font-bold text-gray-900">Why Advertise with Us?</h2>
           <p className="mt-3 text-gray-600">
-            AutoStream delivers authoritative automotive content across cars, bikes, EVs, and motorsport
+            {siteConfig.name} delivers authoritative automotive content across cars, bikes, EVs, and motorsport
             to a highly targeted Indian audience actively researching their next vehicle purchase.
+            Our readers are decision-ready consumers who trust our reviews and recommendations.
           </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-3">
             {[
@@ -62,7 +63,7 @@ export default function AdvertisePage() {
               },
               {
                 title: "Sponsored Content",
-                desc: "Native articles written by our editorial team that integrate your brand story with genuine automotive value for our readers.",
+                desc: "Native articles written by our editorial team that integrate your brand story with genuine automotive value for our readers. All sponsored content is clearly labeled.",
                 icon: "✍️",
               },
               {
@@ -77,7 +78,7 @@ export default function AdvertisePage() {
               },
               {
                 title: "Product Reviews",
-                desc: "In-depth, honest reviews of your vehicle or accessory, published as editorial content and promoted across our channels.",
+                desc: "In-depth, honest reviews of your vehicle or accessory, published as editorial content and promoted across our channels. Editorial opinions remain independent.",
                 icon: "⭐",
               },
               {
@@ -105,6 +106,10 @@ export default function AdvertisePage() {
         {/* Audience Demographics */}
         <section className="mt-14">
           <h2 className="text-2xl font-bold text-gray-900">Our Audience</h2>
+          <p className="mt-3 text-gray-600">
+            Our readers are passionate, informed, and actively engaged with automotive content.
+            Here's a demographic breakdown of our audience:
+          </p>
           <div className="mt-6 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
             <table className="w-full text-sm">
               <thead className="bg-gray-50">
@@ -131,6 +136,18 @@ export default function AdvertisePage() {
           </div>
         </section>
 
+        {/* Editorial Policy Note */}
+        <section className="mt-14 rounded-xl border border-blue-100 bg-blue-50 p-6">
+          <h2 className="text-lg font-bold text-blue-900">Our Editorial Independence Commitment</h2>
+          <p className="mt-2 text-sm text-blue-800">
+            All advertising on {siteConfig.name} is clearly separated from editorial content.
+            Sponsored articles are labeled "Sponsored Content." Our reviews and opinions are not
+            influenced by advertising relationships. We maintain strict editorial independence to
+            protect the trust of our readers. See our{" "}
+            <a href="/disclaimer" className="font-medium underline">Disclaimer</a> for full details.
+          </p>
+        </section>
+
         {/* CTA */}
         <section className="mt-14 rounded-2xl bg-gray-50 px-8 py-10 text-center">
           <h2 className="text-2xl font-bold text-gray-900">Ready to Reach Our Audience?</h2>
@@ -146,10 +163,10 @@ export default function AdvertisePage() {
               Contact Advertising Team
             </Link>
             <a
-              href="mailto:advertise@autostream.com"
+              href={`mailto:${siteConfig.contact.email}`}
               className="rounded-lg border border-gray-300 bg-white px-8 py-3 text-sm font-semibold text-gray-700 transition-colors hover:bg-gray-50"
             >
-              advertise@autostream.com
+              {siteConfig.contact.email}
             </a>
           </div>
         </section>

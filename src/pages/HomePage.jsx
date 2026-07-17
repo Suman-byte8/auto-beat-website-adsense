@@ -104,7 +104,7 @@ export default function HomePage() {
             Latest Articles
           </h2>
           <Link
-            to="/category/news"
+            to="/cars/news"
             className="text-sm font-semibold text-blue-600 hover:text-blue-700"
           >
             View All &rarr;
@@ -136,7 +136,7 @@ export default function HomePage() {
                 Latest updates from the automobile world
               </p>
               <Link
-                to="/category/news/car-news"
+                to="/cars/news"
                 className="mt-4 inline-block text-sm font-semibold text-blue-600 hover:text-blue-700"
               >
                 Read More &rarr;
@@ -153,7 +153,7 @@ export default function HomePage() {
                 In-depth test drives and comparisons
               </p>
               <Link
-                to="/category/reviews/vehicle-reviews"
+                to="/cars/reviews"
                 className="mt-4 inline-block text-sm font-semibold text-blue-600 hover:text-blue-700"
               >
                 Read More &rarr;
@@ -170,7 +170,7 @@ export default function HomePage() {
                 Expert advice for your next purchase
               </p>
               <Link
-                to="/category/guides/buying-guides"
+                to="/buying-guide"
                 className="mt-4 inline-block text-sm font-semibold text-blue-600 hover:text-blue-700"
               >
                 Read More &rarr;

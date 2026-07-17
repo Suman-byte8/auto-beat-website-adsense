@@ -6,7 +6,7 @@ const siteConfig = {
   description:
     "AutoBeat.in delivers the latest automotive news, in-depth reviews, expert buying guides, vehicle comparisons, EV updates, and motorsport coverage. Stay informed with AutoBeat - your trusted automotive information hub.",
   url: "https://autobeat.in",
-  logo: "/images/logo.svg",
+  logo: "/favicon.png",
   logoAlt: "AutoBeat.in Logo",
   founded: 2026,
   locale: "en_IN",
@@ -21,7 +21,7 @@ const siteConfig = {
   contact: {
     email: "hellosocialbuzzmedia@gmail.com",
     phone: "+91 80177 20547",
-    address: "India",
+    address: "Malda, West Bengal, India — 732101",
     tipEmail: "hellosocialbuzzmedia@gmail.com",
     pressEmail: "hellosocialbuzzmedia@gmail.com",
   },

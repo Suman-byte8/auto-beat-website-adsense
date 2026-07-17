@@ -935,7 +935,48 @@ const vehicleReviewsPosts = [
     tags: ["Bajaj", "Chetak Electric", "Urban Range", "Electric Scooter", "Bike Review", "India"],
     relatedPosts: ["post-506", "post-509", "post-512"],
     featured: false,
-  }
+  },
+  {
+  id: "post-511",
+  slug: "tata-sierra-ev-top-5-features-2026",
+  title: "Tata Sierra EV: 5 Standout Features Worth Knowing About",
+  excerpt:
+    "Tata's newly launched Sierra EV, starting at Rs 18.79 lakh, is turning heads with its retro-inspired design and feature-packed cabin. Here are 5 highlights worth knowing about.",
+  content: `<p>Tata's newest launch, the <strong>Sierra EV</strong>, hit the market just days ago starting at Rs 18.79 lakh (ex-showroom), and it's already generating buzz thanks to its throwback design language and a cabin packed with features. Early details suggest this SUV could easily become a go-to pick for families looking to go electric. With most specs and features now public, here's a rundown of five features from the 2026 Tata Sierra EV that genuinely caught our attention.</p>
+
+  <h2>Quad-Wheel Drive System</h2>
+  <p>The Sierra EV features Tata's new QWD (quad-wheel drive) setup — essentially a dual-motor layout with one motor on each axle. This all-wheel-drive configuration is available only with the larger 75 kWh battery, which delivers a claimed range of 624 km along with 504 Nm of torque.</p>
+  <p>It's paired with a boost mode, dedicated off-road terrain settings, and off-road assist functions that sharpen traction and handling across varied surfaces. Together, these additions make the Sierra EV a stronger option for buyers drawn to adventure and exploration.</p>
+
+  <h2>540-Degree Surround Camera with Transparent View</h2>
+  <p>A full camera package comes standard, including a 540-degree surround-view system with transparent mode, front/rear adaptive turn cameras, and blind-spot monitoring.</p>
+  <p>Beyond boosting overall safety, a highlight is the underbody front camera that gives drivers a direct look at the terrain ahead — genuinely useful off-road when navigating rocks, slopes, or rough patches with more confidence.</p>
+
+  <h2>Automated Parking Assistance</h2>
+  <p>Higher trims get an auto-park system loaded with more than 16 functions — covering parallel and perpendicular parking (both directions), angle parking, park-anywhere capability, reverse guidance, maneuver alerts, and rim protection.</p>
+  <p>This kind of assistance is especially valuable given how tight parking has become in many Indian cities, making it a genuinely useful everyday convenience.</p>
+
+  <h2>Remote Summon Function</h2>
+  <p>Borrowed from the Harrier EV (and originally popularized by Tesla), Summon Mode lets owners move the Sierra EV forward or backward remotely using the key fob or connected app — without sitting inside it.</p>
+  <p>It's a handy trick for squeezing in or out of cramped parking spots or crowded areas where getting into the vehicle directly is a hassle.</p>
+
+  <h2>AirConsole Gaming Integration</h2>
+  <p>The Sierra EV also supports AirConsole, turning the passenger-side display into a shared gaming console. Passengers can pair their phones as controllers, skipping the need to touch the screen directly while playing.</p>
+  <p>This comes in handy during charging breaks or idle waiting periods, keeping both kids and adults entertained on the go.</p>
+
+  <h2>Bonus: Adjustable Thigh Support and Sun Visor</h2>
+  <p>Two small but noticeable comfort touches inside the cabin: adjustable thigh support up front and an 8-way adjustable sun visor.</p>
+  <p>The thigh support improves seating posture and comfort for front passengers, while the flexible visor lets users block glare more precisely from the sides — a nice touch for eye comfort.</p>
+  <p>These may seem like minor additions, but they add up to a noticeably more comfortable experience on longer drives.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-07-13",
+  category: "cars-reviews",
+  featuredImage: "https://www.carblogindia.com/wp-content/uploads/2026/07/tata-sierra-ev-front-three-quarters-1140x641.jpg",
+  featuredImageAlt: "Tata Sierra EV retro-styled electric SUV",
+  tags: ["Tata", "Sierra EV", "Electric SUV", "Features", "India"],
+  relatedPosts: ["post-506", "post-510", "post-512"],
+  featured: false,
+}
 ];
 
 export default vehicleReviewsPosts;

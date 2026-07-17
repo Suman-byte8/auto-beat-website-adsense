@@ -2,7 +2,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { lazy, Suspense } from "react";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import Newsletter from "./components/Newsletter";
 import ScrollToTop from "./components/ScrollToTop";
 
 // Lazy-loaded pages
@@ -15,12 +14,15 @@ const WriteForUsPage = lazy(() => import("./pages/WriteForUsPage"));
 const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicyPage"));
 const TermsOfServicePage = lazy(() => import("./pages/TermsOfServicePage"));
 const AdvertisePage = lazy(() => import("./pages/AdvertisePage"));
+const DisclaimerPage = lazy(() => import("./pages/DisclaimerPage"));
+const CookiePolicyPage = lazy(() => import("./pages/CookiePolicyPage"));
+const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 
 function PageLoader() {
   return (
-    <div className="flex min-h-[60vh] items-center justify-center">
+    <div className="flex min-h-[60vh] items-center justify-center" aria-busy="true" aria-label="Loading page">
       <div className="flex flex-col items-center gap-4">
-        <div className="h-10 w-10 animate-spin rounded-full border-4 border-blue-200 border-t-blue-600" />
+        <div className="h-10 w-10 animate-spin rounded-full border-4 border-blue-200 border-t-blue-600" role="status" />
         <p className="text-sm text-gray-500">Loading...</p>
       </div>
     </div>
@@ -31,44 +33,54 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      {/* Skip to main content — accessibility for keyboard/screen reader users */}
+      <a
+        href="#main-content"
+        className="skip-nav"
+      >
+        Skip to main content
+      </a>
       <div className="flex min-h-screen flex-col bg-white">
         <Navbar />
-        <main className="flex-1">
+        <main id="main-content" className="flex-1">
           <Suspense fallback={<PageLoader />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
-              <Route path="/cars/*" element={<BlogListPage />} />
-              <Route path="/bikes/*" element={<BlogListPage />} />
-              <Route path="/ev/*" element={<BlogListPage />} />
+              {/* Cars */}
+              <Route path="/cars/news" element={<BlogListPage />} />
+              <Route path="/cars/reviews" element={<BlogListPage />} />
+              <Route path="/cars/prices" element={<BlogListPage />} />
+              <Route path="/cars/compare" element={<BlogListPage />} />
+              {/* Bikes */}
+              <Route path="/bikes/news" element={<BlogListPage />} />
+              <Route path="/bikes/reviews" element={<BlogListPage />} />
+              <Route path="/bikes/prices" element={<BlogListPage />} />
+              <Route path="/bikes/compare" element={<BlogListPage />} />
+              {/* EV */}
+              <Route path="/ev/cars" element={<BlogListPage />} />
+              <Route path="/ev/bikes" element={<BlogListPage />} />
+              {/* Other categories */}
               <Route path="/buying-guide" element={<BlogListPage />} />
               <Route path="/insurance" element={<BlogListPage />} />
               <Route path="/accessories" element={<BlogListPage />} />
               <Route path="/regional" element={<BlogListPage />} />
+              {/* Blog post */}
               <Route path="/post/:slug" element={<BlogPostPage />} />
+              {/* Static pages */}
               <Route path="/about" element={<AboutPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/write-for-us" element={<WriteForUsPage />} />
+              <Route path="/advertise" element={<AdvertisePage />} />
+              {/* Trust & Legal pages */}
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
               <Route path="/terms-of-service" element={<TermsOfServicePage />} />
-              <Route path="/advertise" element={<AdvertisePage />} />
-              <Route
-                path="*"
-                element={
-                  <div className="mx-auto max-w-4xl px-4 py-20 text-center sm:px-6 lg:px-8">
-                    <h1 className="text-6xl font-bold text-gray-300">404</h1>
-                    <h2 className="mt-4 text-2xl font-bold text-gray-900">
-                      Page Not Found
-                    </h2>
-                    <p className="mt-2 text-gray-600">
-                      The page you're looking for doesn't exist.
-                    </p>
-                  </div>
-                }
-              />
+              <Route path="/disclaimer" element={<DisclaimerPage />} />
+              <Route path="/cookie-policy" element={<CookiePolicyPage />} />
+              {/* 404 — catch-all */}
+              <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </Suspense>
         </main>
-        {/* <Newsletter /> */}
         <Footer />
       </div>
     </BrowserRouter>

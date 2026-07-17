@@ -50,18 +50,43 @@ export default function BlogPostPage() {
     categoryNames[post.category] || post.category;
   const parentCategory = categoryParents[post.category];
 
+  // Map category IDs to their valid URL paths
+  const categoryToPaths = {
+    "cars-news": "/cars/news",
+    "cars-reviews": "/cars/reviews",
+    "cars-prices": "/cars/prices",
+    "cars-compare": "/cars/compare",
+    "bikes-news": "/bikes/news",
+    "bikes-reviews": "/bikes/reviews",
+    "bikes-prices": "/bikes/prices",
+    "bikes-compare": "/bikes/compare",
+    "ev-cars": "/ev/cars",
+    "ev-bikes": "/ev/bikes",
+    "buying-guide": "/buying-guide",
+    "insurance": "/insurance",
+    "accessories": "/accessories",
+    "regional": "/regional",
+    "motorsport": "/cars/news",
+  };
+
+  const parentCategoryPaths = {
+    cars: "/cars/news",
+    bikes: "/bikes/news",
+    ev: "/ev/cars",
+  };
+
   const breadcrumbs = [
     { label: "Home", path: "/" },
   ];
   if (parentCategory) {
     breadcrumbs.push({
       label: parentCategory.charAt(0).toUpperCase() + parentCategory.slice(1),
-      path: `/category/${parentCategory}`,
+      path: parentCategoryPaths[parentCategory] || `/${parentCategory}`,
     });
   }
   breadcrumbs.push({
     label: categoryLabel,
-    path: `/category/${post.category}`,
+    path: categoryToPaths[post.category] || `/${post.category}`,
   });
   breadcrumbs.push({ label: post.title, path: "" });
 

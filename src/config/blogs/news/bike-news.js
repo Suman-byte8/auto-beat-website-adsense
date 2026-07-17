@@ -105,6 +105,54 @@ const bikeNewsPosts = [
     featured: false,
   },
   {
+    id: "post-515",
+    slug: "next-gen-ktm-790-adventure-spied-testing-2026",
+    title: "Next-Gen KTM 790 Adventure Spotted Testing With Major Redesign",
+    excerpt:
+      "Spy shots of the upcoming KTM 790 Adventure reveal a comprehensive redesign, featuring a new single-projector headlight, slimmer bodywork, and an updated chassis pointing toward a leaner, more modern adventure motorcycle.",
+    content: `<p>The next-generation <strong>KTM 790 Adventure</strong> has been caught testing, and the spy shots reveal a thorough redesign that pushes the bike toward a leaner, more contemporary adventure-touring look. The most striking changes are up front — a new headlight assembly and noticeably slimmer bodywork stand out immediately.</p>
+
+    <h2>Refreshed Front-End Design</h2>
+    <p>The biggest talking point is an entirely new front end. Test images clearly show a single projector headlamp integrated with LED daytime running lights — a sharp departure from the outgoing model's design. This updated setup gives the bike a more modern face and should also improve night-time visibility, an important factor for long-distance adventure touring.</p>
+
+    <h2>Slimmer Profile and Bodywork</h2>
+    <p>Compared to the current 790 Adventure, the test mule shows a clear reduction in visual bulk. KTM appears to be aiming for a sportier, more athletic stance overall. The fuel tank has been reworked from the ground up, blending into new, sharper-edged body panels. A tall windscreen is also visible, likely aimed at cutting down wind buffeting at higher speeds. On the ergonomics front, the split-seat setup of the current model has been swapped for a single-piece long seat.</p>
+
+    <h2>Unchanged Engine, Upgraded Gearbox</h2>
+    <p>Power is expected to come from the same 799cc liquid-cooled parallel-twin engine used in the new KTM 790 Duke, putting out 95PS and 87Nm. This should be mated to a 6-speed gearbox with a bidirectional quickshifter. The bigger changes appear to be on the chassis side — the test bike was seen running WP Apex suspension at both ends, along with new WP-branded brake calipers. Wheel sizes point to a 21-inch front and 18-inch rear combination, reinforcing the bike's off-road-focused intent.</p>
+
+    <h2>Modern Tech Integration</h2>
+    <p>The next-gen 790 Adventure is likely to retain the 5-inch TFT display with Bluetooth connectivity, enabling features like turn-by-turn navigation, multiple ride modes, and cruise control. It should also come with a solid safety suite, potentially including lean-sensitive traction control and cornering ABS, along with a dedicated off-road mode that gives riders more control on loose or uneven surfaces.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-15",
+    category: "bikes-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-15-2026-12_05_27-PM.png",
+    featuredImageAlt: "Next-gen KTM 790 Adventure spy shot testing",
+    tags: ["KTM", "790 Adventure", "Spy Shots", "Adventure Motorcycle", "Upcoming"],
+    relatedPosts: ["post-202"],
+    featured: false,
+  },
+  {
+    id: "post-518",
+    slug: "2026-royal-enfield-classic-350-launched-new-features",
+    title: "2026 Royal Enfield Classic 350 Launched At Rs 1.87 Lakh With New Features",
+    excerpt:
+      "Royal Enfield has rolled out the 2026 Classic 350 with useful updates like an assist and slipper clutch and USB Type-C fast charging, while keeping its familiar 349cc J-series engine and retro design intact.",
+    content: `<p>Royal Enfield has introduced the <strong>2026 Classic 350</strong> in India, priced between Rs 1.87 lakh and Rs 2.23 lakh (ex-showroom, Delhi). Rather than chasing cosmetic changes, this update focuses squarely on everyday usability — the motorcycle now gets an assist and slipper clutch, along with a USB Type-C fast charging port across every dual-channel ABS variant. The updated model is now available at dealerships across the country.</p>
+
+    <p>The Classic 350 has consistently been one of Royal Enfield's strongest volume drivers over the past several years. Instead of tampering with its well-established design language, this update brings in equipment upgrades that genuinely improve day-to-day riding. The assist and slipper clutch eases clutch effort during stop-and-go city traffic, while also enabling smoother downshifts by minimizing rear-wheel lock under hard braking. The USB Type-C port, meanwhile, is a practical addition for riders who depend on their phones for navigation and connectivity, whether on daily commutes or long tours.</p>
+
+    <p>As expected, the mechanical package remains unchanged. Power continues to come from the familiar 349cc single-cylinder air/oil-cooled J-series engine, producing 20.2 bhp at 6,100 rpm and 27 Nm of torque at 4,000 rpm.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-16",
+    category: "bikes-news",
+    featuredImage: "https://gaadiwaadi.com/wp-content/uploads/2026/07/2026-re-classic-350-2-1260x720.jpg",
+    featuredImageAlt: "2026 Royal Enfield Classic 350",
+    tags: ["Royal Enfield", "Classic 350", "New Launch", "India", "2026"],
+    relatedPosts: ["post-201"],
+    featured: false,
+  },
+  {
     id: "post-203",
     slug: "ola-electric-roadster-pro-max-range-200km-launch",
     title: "Ola Electric Roadster Pro Max with 200 km Range Launched at ₹1.49 Lakh",
@@ -848,7 +896,75 @@ const bikeNewsPosts = [
     tags: ["Yamaha", "NMAX 155", "Maxi-Scooter", "Premium Scooter", "Urban Commuter", "India"],
     relatedPosts: ["post-204", "post-213", "post-216"],
     featured: false,
-  }
+  },
+  {
+  id: "post-216",
+  slug: "yamaha-fz-blue-flex-launched-2026",
+  title: "Yamaha FZ Blue Flex Launched in India",
+  excerpt:
+    "Yamaha has rolled out the Flex Fuel-ready FZ Blue Flex at Rs 1,24,240 (ex-showroom, Delhi), making it the first 150cc bike compatible with E20 to E85 ethanol blends.",
+  content: `<p><strong>Quick Read</strong></p>
+  <ul>
+    <li>Priced at Rs 1,24,240 (ex-showroom, Delhi), with bookings now open at select dealerships</li>
+    <li>Runs on a 149cc air-cooled single-cylinder engine built to handle E20 through E85 ethanol blends</li>
+    <li>Rolling out first in six states: Delhi, Uttar Pradesh, Maharashtra, Karnataka, Telangana, and Tamil Nadu</li>
+  </ul>
+
+  <p>Yamaha has introduced the Flex Fuel-compatible <strong>FZ Blue Flex</strong> in India, priced at Rs 1,24,240 (ex-showroom, Delhi). It's notable for being the first 150cc motorcycle built to run on fuel blends ranging from E20 all the way to E85.</p>
+  <p>With this launch, Yamaha is pushing flex-fuel technology further into the mainstream 150cc commuter space. The bike's wider blend compatibility means owners will have more flexibility at the pump as higher ethanol blends become more widely available down the line.</p>
+
+  <h2>Design</h2>
+  <p>The FZ Blue Flex shares its look almost entirely with the FZ Rave, carrying over the same muscular tank and bold proportions. One difference is a slightly smaller 12-litre fuel tank, compared to the Rave's 13 litres. Lighting is fully LED, including the same LED projector headlamp setup. It comes in a single Black Metallic shade, paired with black alloy wheels and FZ Blue Flex badging to set it apart visually from the Rave.</p>
+
+  <h2>Powertrain And Technical Specs</h2>
+  <p>Power comes from an E85-compatible 149cc air-cooled single-cylinder engine, producing 11.7PS and 12.8Nm through a 5-speed gearbox — a slight dip of 0.7PS and 0.5Nm compared to the FZ Rave it's derived from.</p>
+  <p>Suspension duties are handled by a telescopic fork up front and a monoshock at the rear, with 17-inch wheels on both ends. Braking comes from a 282mm front disc and a 220mm rear disc. At 139kg, it's 3kg heavier than the Rave. Given the Rave's easygoing, comfortable riding character, the Blue Flex should feel similarly approachable.</p>
+
+  <h2>Features</h2>
+  <p>Instrumentation is handled by a negative LCD console displaying speed, revs, trip data, and fuel level. Safety-wise, it comes equipped with single-channel ABS.</p>
+
+  <h2>Price And Availability</h2>
+  <p>The FZ Blue Flex is priced at Rs 1,24,240 (ex-showroom, Delhi) and comes in just one variant — roughly Rs 400 more than the standard FZ Rave.</p>
+  <p>For now, it will only be sold through select Yamaha Blue Square dealerships across six states — Delhi, Uttar Pradesh, Maharashtra, Karnataka, Telangana, and Tamil Nadu — broadly matching where E85 fuel is currently accessible. Expect availability to expand as ethanol-blended fuel infrastructure grows across the country.</p>
+  <p>Overall, the FZ Blue Flex gives buyers a way to future-proof their purchase without paying a major premium over the E20-compatible FZ Rave — though it does skip some of the tech features found on other FZ S models running on E20 fuel.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-07-13",
+  category: "bikes-news",
+  featuredImage: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA27D0ah.img?w=768&h=432&m=6",
+  featuredImageAlt: "Yamaha FZ Blue Flex in Black Metallic",
+  tags: ["Yamaha", "FZ Blue Flex", "Flex Fuel", "150cc", "India"],
+  relatedPosts: ["post-204", "post-213", "post-216"],
+  featured: false,
+},
+{
+  id: "post-217",
+  slug: "zxmoto-820rr-r-sportbike-china-launch-2026",
+  title: "ZXMoto 820RR-R Goes On Sale In China",
+  excerpt:
+    "ZXMoto's 820RR-R has officially launched in China with confirmed production specs — a 145PS three-cylinder engine and a chassis pulled straight from a World Supersport-winning race bike, positioning it as a serious mid-range contender.",
+  content: `<p>ZXMoto's <strong>820RR-R</strong> sportbike is now on sale in China, with final production specifications locked in. Packing a 145PS three-cylinder engine and a chassis derived directly from a World Supersport championship-winning machine, the 820RR-R is no lightweight contender — it firmly plants itself in the mid-range performance segment.</p>
+
+  <h2>Race-Bred Pedigree</h2>
+  <p>The 820RR-R's chassis isn't just inspired by racing — it comes straight from it. Rider Valentin Debise has scored six World Supersport wins aboard this same platform, and the road-going bike's geometry and component choices trace directly back to that competition-focused foundation. Rake, ride height, and swingarm pivot point are all adjustable, giving track-day riders real control over dialing in their setup.</p>
+
+  <h2>Power and Hardware</h2>
+  <p>Under the hood is an 819cc three-cylinder engine fitted with titanium valves. ZXMoto claims peak output of 145PS at 13,500rpm and 82.71Nm at 10,000rpm. At just 186kg kerb weight, it comes in lighter than many rivals in the supersport class, translating to a strong power-to-weight ratio.</p>
+  <p>Component specification is high across the board: Brembo M50 calipers grip dual 330mm discs up front, KYB suspension — fully adjustable at both ends — handles damping duties, and the fork internals get a diamond-like carbon (DLC) coating to reduce friction. Forged wheels help keep unsprung weight down, while Pirelli Diablo Supercorsa V4 tyres provide the grip.</p>
+
+  <h2>A Massive Electronics Suite</h2>
+  <p>Electronics are handled by a 6-axis Inertial Measurement Unit (IMU), which enables cornering ABS and lean-sensitive traction control as standard. The package is rounded out with launch control, wheelie control, and a bidirectional quickshifter. All of this is displayed on a 6.2-inch TFT instrument cluster running on Android.</p>
+
+  <h2>Launch and Pricing</h2>
+  <p>In China, ZXMoto has priced the 820RR-R at roughly $9,100 USD — around Rs 7.6 lakh — putting it in direct competition with rivals like the upcoming Yamaha R9. While the bike is now available to Chinese buyers, ZXMoto hasn't confirmed plans to bring it to India, the US, or other international markets just yet. Still, there's hope the brand eventually expands its reach — India, in particular, could use a proper supersport rival to the Kawasaki Ninja ZX-6R.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-07-13",
+  category: "bikes-news",
+  featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a4f6bcaf0c1c.jpg?tr=w-930",
+  featuredImageAlt: "ZXMoto 820RR-R sportbike",
+  tags: ["ZXMoto", "820RR-R", "Sportbike", "China", "World Supersport"],
+  relatedPosts: ["post-204", "post-213", "post-216"],
+  featured: false,
+}
 ]
 
 export default bikeNewsPosts;

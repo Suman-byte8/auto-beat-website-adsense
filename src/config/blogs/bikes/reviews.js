@@ -134,6 +134,69 @@ const bikesReviewsPosts = [
     relatedPosts: [],
     featured: false,
   },
+  {
+  id: "post-301",
+  slug: "ather-450x-overtone-series-new-colours-2027-india",
+  title: "Ather 450X Overtone Series Debuts with Three New Colour Options and Faster Charging",
+  excerpt:
+    "Ather Energy has refreshed the 450X for 2027 with three striking Overtone Series colour schemes and a new 900W charger as standard, reducing charging time while giving the electric scooter a more premium appearance.",
+  content: `<p>Ather Energy has given the <strong>2027 Ather 450X</strong> a fresh identity by introducing the new <strong>Overtone Series</strong>, featuring three stylish colour options. Alongside the cosmetic update, the company has equipped the scooter with a <strong>900W fast charger</strong> as standard, which is claimed to reduce charging time by nearly <strong>30 percent</strong> compared to the previous setup.</p>
+
+  <h2>Still White</h2>
+  <p>The <strong>Still White</strong> finish combines a clean white body with contrasting dark grey and vibrant green graphics. Matching green accents on the seat hinge further enhance its sporty personality, making it one of the most eye-catching options in the range.</p>
+
+  <ul>
+    <li>Premium white body finish</li>
+    <li>Dark grey graphics with green highlights</li>
+    <li>Green seat hinge for a distinctive appearance</li>
+    <li>Ideal for riders looking for a bold design</li>
+  </ul>
+
+  <h2>Space Grey</h2>
+  <p>For buyers who prefer a more subtle design, <strong>Space Grey</strong> offers a sophisticated dark grey exterior paired with black graphics. Red detailing on the wheel rims, body graphics, and seat hinge adds a sporty contrast without being overly flashy.</p>
+
+  <ul>
+    <li>Dark grey bodywork</li>
+    <li>Minimal black graphics</li>
+    <li>Red accents on rims and seat hinge</li>
+    <li>Clean and understated styling</li>
+  </ul>
+
+  <h2>Lunar Grey</h2>
+  <p><strong>Lunar Grey</strong> sits comfortably between the other two options by blending subtle styling with vibrant details. Its light grey finish is complemented by yellow graphics and a matching yellow seat hinge, creating a modern yet refined look.</p>
+
+  <ul>
+    <li>Light grey paint finish</li>
+    <li>Yellow graphics across the body</li>
+    <li>Matching yellow seat hinge</li>
+    <li>Balanced styling for everyday riders</li>
+  </ul>
+
+  <h2>Standard 900W Charger</h2>
+  <p>Beyond the visual changes, Ather now includes a <strong>900W charger</strong> as standard equipment on the 450X. According to the company, the upgraded charger cuts charging time by approximately <strong>30 percent</strong>, making daily charging more convenient for commuters.</p>
+
+  <h2>Pricing</h2>
+  <p>With the introduction of the Overtone Series, the <strong>Ather 450X</strong> now carries a starting price of <strong>₹1.57 lakh (ex-showroom)</strong>. The refreshed colour palette adds greater visual appeal while maintaining the scooter's familiar performance and features.</p>
+
+  <p><em>Editor's Take:</em> The new Overtone Series gives the Ather 450X a much-needed design refresh without altering its proven electric platform. Combined with faster charging, the update makes the scooter even more attractive for urban EV buyers seeking both style and practicality.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-07-08",
+  category: "bikes-news",
+  featuredImage:
+    "https://autonexa.com/wp-content/uploads/2020/07/42409_Ather_electric_450-2018-008.jpg",
+  featuredImageAlt:
+    "2027 Ather 450X Overtone Series electric scooter in new colour options",
+  tags: [
+    "Ather",
+    "Ather 450X",
+    "Electric Scooter",
+    "Overtone Series",
+    "EV News",
+    "2027"
+  ],
+  relatedPosts: ["post-201", "post-205", "post-310"],
+  featured: false,
+},
 ];
 
 export default bikesReviewsPosts;
