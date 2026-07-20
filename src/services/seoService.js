@@ -54,9 +54,9 @@ export function generateOrganizationSchema() {
     url: siteConfig.url,
     logo: {
       "@type": "ImageObject",
-      url: getFullUrl("/images/logo.svg"),
+      url: `${siteConfig.url}/favicon.png`,
       width: 200,
-      height: 60,
+      height: 200,
     },
     description: siteConfig.description,
     sameAs: [
@@ -72,7 +72,7 @@ export function generateOrganizationSchema() {
     },
     founder: {
       "@type": "Organization",
-      name: siteConfig.name,
+      name: "Social Buzz Media",
     },
   };
 }
@@ -84,14 +84,7 @@ export function generateWebsiteSchema() {
     name: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${siteConfig.url}/search?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
+    // Note: potentialAction/SearchAction removed — no search functionality exists on this site
   };
 }
 
@@ -118,14 +111,14 @@ export function generateArticleSchema(post, options = {}) {
     author: {
       "@type": "Person",
       name: post.author.name,
-      url: getFullUrl("/author"),
+      url: getFullUrl("/about"),
     },
     publisher: {
       "@type": "Organization",
       name: siteConfig.name,
       logo: {
         "@type": "ImageObject",
-        url: getFullUrl("/images/logo.svg"),
+        url: `${siteConfig.url}/favicon.png`,
       },
     },
     mainEntityOfPage: {
@@ -315,82 +308,81 @@ export function generatePersonSchema(author) {
 }
 
 // ==================== Category Metadata ====================
-
 export const categoryMetadata = {
   "cars-news": {
-    title: "Car News & Latest Updates",
-    description: "Latest car news, launches, recalls, and industry updates. Stay updated with the newest automotive developments.",
-    keywords: "car news, automobile news, car launches, vehicle recalls",
+    title: "Car News — Latest Launches, Updates & Industry Announcements",
+    description: "Stay up to date with the latest Indian car news — new launches, price revisions, manufacturer announcements, government policy changes, and expert analysis on the automotive industry.",
+    keywords: "car news India, automobile news, car launches 2026, vehicle recalls, car price hike",
   },
   "cars-reviews": {
-    title: "Car Reviews & Ratings",
-    description: "Comprehensive car reviews, first drives, and ratings. Expert automotive reviews for sedans, SUVs, and hatchbacks.",
-    keywords: "car reviews, vehicle reviews, car ratings, first drive",
+    title: "Car Reviews — In-Depth First Drives & Expert Ratings",
+    description: "Read detailed car reviews and first-drive reports from the AutoBeat editorial team. We test performance, comfort, safety, and value across sedans, hatchbacks, and SUVs in real Indian conditions.",
+    keywords: "car reviews India, car test drive, sedan review, SUV review, car ratings 2026",
   },
   "cars-prices": {
-    title: "Car Prices in India",
-    description: "Updated car prices, ex-showroom rates, and on-road costs. Complete price list for all car models in India.",
-    keywords: "car prices, car cost, vehicle prices, automobile rates",
+    title: "Car Prices in India — Ex-Showroom & On-Road Rates",
+    description: "Find updated car prices for all major models available in India. Our price guides cover ex-showroom rates, on-road costs, variant-wise pricing, and monthly price revision updates.",
+    keywords: "car prices India, ex-showroom price, on-road car price, car variant price list",
   },
   "cars-compare": {
-    title: "Car Comparisons",
-    description: "Compare cars side-by-side. Detailed vehicle comparisons with specifications, pricing, and features.",
-    keywords: "car comparison, vehicle comparison, car vs car",
+    title: "Car Comparisons — Side-by-Side Specs, Features & Value",
+    description: "Compare cars head-to-head with detailed specification tables, feature breakdowns, and value analysis. Our car comparisons help you decide between shortlisted models before visiting a showroom.",
+    keywords: "car comparison India, car vs car, compare cars specs, which car to buy",
   },
   "bikes-news": {
-    title: "Bike News & Updates",
-    description: "Latest bike news, motorcycle launches, and two-wheeler updates. Breaking news from the motorcycle industry.",
-    keywords: "bike news, motorcycle news, two wheeler news, bike launches",
+    title: "Bike News — Motorcycle & Scooter Launches & Updates",
+    description: "The latest two-wheeler news from India — new motorcycle launches, scooter announcements, upcoming bikes, price revisions, and industry updates covering all major brands.",
+    keywords: "bike news India, motorcycle news, scooter news, two-wheeler launches 2026",
   },
   "bikes-reviews": {
-    title: "Bike Reviews & Ratings",
-    description: "Honest bike reviews, motorcycle ratings, and first rides. Expert reviews for cruisers, sports bikes, and commuters.",
-    keywords: "bike reviews, motorcycle reviews, bike ratings",
+    title: "Bike Reviews — Real-World Motorcycle & Scooter Tests",
+    description: "Honest, hands-on bike reviews and first-ride reports. We test commuter bikes, cruisers, sportsbikes, and adventure tourers on Indian roads to give you a realistic ownership picture.",
+    keywords: "bike reviews India, motorcycle review, scooter review, bike first ride, commuter bike test",
   },
   "bikes-prices": {
-    title: "Bike Prices in India",
-    description: "Updated motorcycle prices, ex-showroom rates, and on-road costs. Complete price list for all bikes in India.",
-    keywords: "bike prices, motorcycle prices, two wheeler prices",
+    title: "Bike Prices in India — All Models, All Variants",
+    description: "Up-to-date motorcycle and scooter prices across all brands in India. Find ex-showroom rates, variant breakdowns, and monthly price change summaries for two-wheelers.",
+    keywords: "bike prices India, motorcycle price, scooter price, two-wheeler price list 2026",
   },
   "bikes-compare": {
-    title: "Bike Comparisons",
-    description: "Compare motorcycles side-by-side. Detailed bike comparisons with specs, pricing, and features.",
-    keywords: "bike comparison, motorcycle comparison, bike vs bike",
+    title: "Bike Comparisons — Motorcycle vs Motorcycle, Feature by Feature",
+    description: "Detailed motorcycle and scooter comparisons covering engine performance, fuel efficiency, features, safety, and long-term ownership costs to help you pick the right two-wheeler.",
+    keywords: "bike comparison India, motorcycle vs motorcycle, scooter comparison, which bike to buy",
   },
   "ev-cars": {
-    title: "Electric Car News & Reviews",
-    description: "Latest electric car news, EV reviews, and updates. Discover the future of automotive with in-depth EV coverage.",
-    keywords: "electric cars, EV news, electric vehicles, EV reviews",
+    title: "Electric Car News & Reviews — India's EV Landscape",
+    description: "Comprehensive coverage of electric cars in India — new EV launches, real-world range tests, charging infrastructure updates, government subsidies, and in-depth EV reviews for Indian buyers.",
+    keywords: "electric car India, EV news, electric vehicle reviews, EV range test, EV subsidy India",
   },
   "ev-bikes": {
-    title: "Electric Bike & Scooter News",
-    description: "Latest electric bike and e-scooter news, reviews, and prices. Stay updated with the electric two-wheeler revolution.",
-    keywords: "electric bikes, e-bikes, e-scooters, electric motorcycles",
+    title: "Electric Bikes & Scooters — News, Reviews & Prices",
+    description: "Everything about electric two-wheelers in India — latest e-scooter launches, real-world range tests, battery technology explainers, charging guides, and brand-by-brand comparisons.",
+    keywords: "electric bike India, e-scooter news, EV scooter review, Ola Ather TVS iQube",
   },
   "buying-guide": {
-    title: "Automotive Buying Guides",
-    description: "Expert buying guides for cars and bikes. Learn how to choose the right vehicle for your needs.",
-    keywords: "buying guide, car buying guide, motorcycle buying guide",
+    title: "Automotive Buying Guides — Expert Advice for Indian Buyers",
+    description: "Step-by-step buying guides for cars, bikes, and EVs tailored to Indian road conditions, budgets, and regulations. From first-car advice to insurance tips, we help you make informed decisions.",
+    keywords: "car buying guide India, how to buy a car, first car tips, vehicle buying advice 2026",
   },
   "insurance": {
-    title: "Vehicle Insurance Guides",
-    description: "Comprehensive vehicle insurance guides. Understand car insurance, bike insurance, and coverage options.",
-    keywords: "car insurance, bike insurance, vehicle insurance",
+    title: "Vehicle Insurance Guides — Car & Bike Insurance in India",
+    description: "Practical guides to car and bike insurance in India — understand comprehensive vs third-party policies, add-ons, premium calculation, NCB benefits, and how to file a claim correctly.",
+    keywords: "car insurance India, bike insurance, vehicle insurance guide, IRDAI, comprehensive cover",
   },
   "accessories": {
-    title: "Vehicle Accessories & Upgrades",
-    description: "Car and bike accessories, upgrades, and customization guides. Enhance your vehicle with quality accessories.",
-    keywords: "car accessories, bike accessories, vehicle upgrades",
+    title: "Car & Bike Accessories — Reviews, Guides & Recommendations",
+    description: "Curated reviews and guides for car and bike accessories in India — dashcams, seat covers, infotainment upgrades, safety gear, and maintenance products reviewed by our editorial team.",
+    keywords: "car accessories India, bike accessories, dashcam review, car care products, auto upgrades",
   },
   "regional": {
-    title: "Regional Automotive News",
-    description: "Regional automotive news, local launches, and regional market updates.",
-    keywords: "regional news, local automotive news, market updates",
+    title: "Regional Automotive News — State-Level Updates Across India",
+    description: "State-specific automotive news and updates from across India — EV subsidies by state, regional launches, local RTO guidelines, city-specific driving regulations, and market trends.",
+    keywords: "regional car news India, EV subsidy by state, Bengal automotive, Mumbai car news, Delhi vehicle news",
   },
   "motorsport": {
-    title: "Motorsport News & Coverage",
-    description: "Latest motorsport news, F1, MotoGP, rally, and racing coverage. Complete motorsport updates and analysis.",
-    keywords: "motorsport, F1 news, MotoGP, racing news, rally",
+    title: "Motorsport News — F1, MotoGP, WRC & Indian Racing",
+    description: "In-depth coverage of global and Indian motorsport — Formula 1, MotoGP, WRC, WEC, and Indian racing series. Race results, team news, technical analysis, and driver profiles.",
+    keywords: "F1 news India, MotoGP updates, motorsport news, Indian Grand Prix, rally racing",
   },
 };
 

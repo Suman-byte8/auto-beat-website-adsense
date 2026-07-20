@@ -5,6 +5,7 @@
 export const DEFAULT_AUTHOR = {
   name: "AutoBeat Editorial Team",
   role: "Automotive Journalists & Analysts",
-  avatar: "/src/assets/autobeat_logo.png",
-  bio: "The AutoBeat.in Editorial Team comprises automotive journalists, industry analysts, and vehicle enthusiasts with combined expertise spanning cars, motorcycles, electric vehicles, and motorsport. Our writers conduct hands-on research, analyze manufacturer data, and consult industry sources to deliver accurate, unbiased automotive content to Indian readers.",
+  avatar: "/favicon.png",
+  url: "/about",
+  bio: "The AutoBeat.in Editorial Team is operated by Social Buzz Media, based in Malda, West Bengal, India. Our writers research automotive topics using official manufacturer specifications, government data, and industry publications. We cover cars, motorcycles, electric vehicles, insurance, and motorsport for Indian readers, with a focus on accuracy, practical advice, and transparent sourcing.",
 };

@@ -28,13 +28,12 @@ export default function HomePage() {
 
       <JsonLd schemas={[organizationSchema, websiteSchema]} />
 
-      {/* Ad: Banner (desktop) + Mobile Banner */}
-      <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">
-        <AdGroup adIds={[homepageAdLayout[0], homepageAdLayout[1]]} />
-      </div>
-
       {/* Hero Section */}
       <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        {/* Visually prominent H1 for the homepage */}
+        <h1 className="mb-6 text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+          Latest Automotive News, Reviews &amp; Guides
+        </h1>
         <div className="grid gap-6 lg:grid-cols-3">
           {/* Main Featured */}
           <div className="lg:col-span-2">
@@ -92,6 +91,11 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Ad: Banner (desktop) + Mobile Banner — placed after hero content */}
+      <div className="mx-auto max-w-7xl px-4 pt-2 sm:px-6 lg:px-8">
+        <AdGroup adIds={[homepageAdLayout[0], homepageAdLayout[1]]} />
+      </div>
+
       {/* Ad: Leaderboards (mid-content) */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <AdGroup adIds={[homepageAdLayout[4], homepageAdLayout[5], homepageAdLayout[6]]} />
@@ -100,9 +104,14 @@ export default function HomePage() {
       {/* Recent Posts Grid */}
       <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="mb-8 flex items-center justify-between">
-          <h2 className="text-2xl font-bold text-gray-900">
-            Latest Articles
-          </h2>
+          <div>
+            <h2 className="text-2xl font-bold text-gray-900">
+              Latest Articles
+            </h2>
+            <p className="mt-1 text-sm text-gray-500">
+              Stay informed with our most recent automotive news, reviews, and buyer advice.
+            </p>
+          </div>
           <Link
             to="/cars/news"
             className="text-sm font-semibold text-blue-600 hover:text-blue-700"

@@ -47,7 +47,7 @@ export function Helmet({
       <title>{fullTitle}</title>
       <meta name="description" content={metaDescription} />
       {keywords && <meta name="keywords" content={keywords} />}
-      <meta name="author" content={author || siteConfig.contact.email} />
+      <meta name="author" content={author || siteConfig.name} />
       
       {/* Indexing */}
       {noindex ? (
