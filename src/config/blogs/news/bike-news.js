@@ -3,6 +3,35 @@ import { DEFAULT_AUTHOR } from "../../author";
 
 const bikeNewsPosts = [
   {
+    id: "post-520",
+    slug: "bmw-concept-rr-design-patent-filed-india-2026",
+    title: "BMW Concept RR Design Patent Filed In India",
+    excerpt:
+      "BMW Motorrad has filed a design patent in India for its Concept RR — a 230 PS, carbon-fibre-heavy superbike based on the M 1000 RR platform that could preview the brand's next-generation flagship RR design.",
+    content: `<p><strong>Quick Read</strong></p>
+    <ul>
+      <li>Based on the BMW M 1000 RR platform, producing 230 PS</li>
+      <li>Features extensive carbon fibre bodywork and aerodynamic winglets</li>
+      <li>Could hint at BMW's next-generation RR superbike design direction</li>
+    </ul>
+
+    <p>BMW Motorrad has filed a design patent in India for what looks to be the <strong>Concept RR</strong>, offering the first indication that the brand may eventually bring its next-generation flagship supersport to the Indian market.</p>
+
+    <p>The BMW Concept RR made its debut at the Concorso d'Eleganza Villa d'Este at Lake Como last May. Built on the BMW M 1000 RR platform, the concept offers a glimpse into the future design and engineering direction of BMW's high-performance RR superbike lineup. Powering it is a liquid-cooled inline-four engine derived from BMW's WorldSBK race machine, putting out over 230 PS. For comparison, the BMW S 1000 RR currently sold in India makes 210 PS from its 999cc inline-four.</p>
+
+    <p>Aerodynamics have also been pushed further on the Concept RR, with heavy use of carbon fibre and aluminium, along with integrated winglets and airflow channels running through the bodywork from front to rear. The overall design clearly prioritizes high-speed stability while generating extra downforce. BMW Motorrad currently retails the S 1000 RR in India starting at Rs 23.25 lakh (ex-showroom), with the superbike having received refreshed bodywork for 2025 — including a redesigned fairing, updated winglets, and a front wheel cover with integrated brake ducts.</p>
+
+    <p>That said, the Concept RR is expected to push BMW's RR lineup considerably further in both performance and technology. This design patent filing is likely a precautionary step for now, since BMW hasn't officially revealed a production version of the Concept RR for any market yet. A global debut of the production model is expected first, with an India launch potentially following later. Even so, the patent filing is a solid signal that BMW may already have India on its radar for its next 230 PS-plus superbike.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-21",
+    category: "bikes-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a5f0838bf8b6.png?tr=w-930",
+    featuredImageAlt: "BMW Concept RR superbike design patent",
+    tags: ["BMW", "Concept RR", "Design Patent", "Superbike", "India"],
+    relatedPosts: [],
+    featured: false,
+  },
+  {
     id: "post-201",
     slug: "royal-enfield-hunter-350-retro-limited-edition-may-2026",
     title: "Royal Enfield Hunter 350 Retro Limited Edition Launched at ₹1.79 Lakh",
