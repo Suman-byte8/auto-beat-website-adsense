@@ -11,7 +11,7 @@ import {
 import { Link } from "react-router-dom";
 
 export default function HomePage() {
-  const featuredPosts = getFeaturedPosts(4);
+  const featuredPosts = getFeaturedPosts(3);
   const recentPosts = getRecentPosts(null, 8);
 
   const organizationSchema = generateOrganizationSchema();
@@ -61,7 +61,7 @@ export default function HomePage() {
                 Latest News
               </h3>
               <div className="space-y-4">
-                {recentPosts.slice(0, 5).map((post) => (
+                {recentPosts.slice(0, 3).map((post) => (
                   <Link
                     key={post.id}
                     to={`/post/${post.slug}`}

@@ -34,6 +34,16 @@ const blogPosts = [
   ...regionalPosts,
 ];
 
+function sortPostsByDate(posts) {
+  return [...posts].sort((a, b) => {
+    const aTime = new Date(a.date).getTime();
+    const bTime = new Date(b.date).getTime();
+    const aValue = Number.isNaN(aTime) ? 0 : aTime;
+    const bValue = Number.isNaN(bTime) ? 0 : bTime;
+    return bValue - aValue;
+  });
+}
+
 export const categoryNames = {
   "cars-news": "Car News",
   "cars-reviews": "Car Reviews",
@@ -71,7 +81,7 @@ export const categoryParents = {
 };
 
 export function getPostsByCategory(category, page = 1, perPage = 6) {
-  const filtered = blogPosts.filter((post) => post.category === category);
+  const filtered = sortPostsByDate(blogPosts.filter((post) => post.category === category));
   const total = filtered.length;
   const totalPages = Math.ceil(total / perPage);
   const start = (page - 1) * perPage;
@@ -80,15 +90,16 @@ export function getPostsByCategory(category, page = 1, perPage = 6) {
 }
 
 export function getAllPosts(page = 1, perPage = 6) {
-  const total = blogPosts.length;
+  const sortedPosts = sortPostsByDate(blogPosts);
+  const total = sortedPosts.length;
   const totalPages = Math.ceil(total / perPage);
   const start = (page - 1) * perPage;
-  const posts = blogPosts.slice(start, start + perPage);
+  const posts = sortedPosts.slice(start, start + perPage);
   return { posts, total, totalPages, page, perPage };
 }
 
 export function getFeaturedPosts(limit = 4) {
-  return blogPosts.filter((post) => post.featured).slice(0, limit);
+  return sortPostsByDate(blogPosts.filter((post) => post.featured)).slice(0, limit);
 }
 
 export function getPostBySlug(slug) {
@@ -101,10 +112,7 @@ export function getRelatedPosts(post) {
 }
 
 export function getRecentPosts(excludeSlug = null, limit = 4) {
-  return blogPosts
-    .filter((post) => post.slug !== excludeSlug)
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, limit);
+  return sortPostsByDate(blogPosts.filter((post) => post.slug !== excludeSlug)).slice(0, limit);
 }
 
 export default blogPosts;
