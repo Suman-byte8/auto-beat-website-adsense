@@ -33,13 +33,12 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600 to-indigo-700">
-              <span className="text-lg font-bold text-white">A</span>
-            </div>
-            <span className="text-xl font-bold text-gray-900">
-              {siteConfig.name}
-            </span>
+          <Link to="/" className="flex items-center gap-3">
+            <img
+              src={siteConfig.logo}
+              alt={siteConfig.logoAlt}
+              className="h-9 w-auto max-w-[160px] object-contain"
+            />
           </Link>
 
           {/* Desktop Navigation */}

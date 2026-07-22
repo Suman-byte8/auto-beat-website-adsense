@@ -1,4 +1,5 @@
 // Site Configuration - global metadata, social links, contact info
+import autobeatLogo from "../assets/autobeat_logo.png";
 
 const siteConfig = {
   name: "AutoBeat.in",
@@ -6,15 +7,16 @@ const siteConfig = {
   description:
     "AutoBeat.in delivers the latest automotive news, in-depth reviews, expert buying guides, vehicle comparisons, EV updates, and motorsport coverage. Stay informed with AutoBeat - your trusted automotive information hub.",
   url: "https://autobeat.in",
-  logo: "/favicon.png",
+  logo: autobeatLogo,
   logoAlt: "AutoBeat.in Logo",
+  favicon: "/favicon.png",
   founded: 2026,
   locale: "en_IN",
   country: "India",
   social: {
     twitter: "https://twitter.com/autobeat",
-    facebook: "https://facebook.com/autobeat.in",
-    instagram: "https://instagram.com/autobeat.in",
+    facebook: "https://facebook.com/profile.php?id=61591717713966",
+    instagram: "https://instagram.com/autobeatindia/",
     youtube: "https://youtube.com/autobeat",
     rss: "/rss",
   },

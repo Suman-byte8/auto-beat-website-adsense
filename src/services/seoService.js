@@ -47,6 +47,10 @@ export function generatePageMeta(options = {}) {
 // ==================== JSON-LD Schema Generators ====================
 
 export function generateOrganizationSchema() {
+  const faviconUrl = siteConfig.favicon?.startsWith("http")
+    ? siteConfig.favicon
+    : `${siteConfig.url}${siteConfig.favicon}`;
+
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -54,7 +58,7 @@ export function generateOrganizationSchema() {
     url: siteConfig.url,
     logo: {
       "@type": "ImageObject",
-      url: `${siteConfig.url}/favicon.png`,
+      url: faviconUrl,
       width: 200,
       height: 200,
     },
@@ -118,7 +122,9 @@ export function generateArticleSchema(post, options = {}) {
       name: siteConfig.name,
       logo: {
         "@type": "ImageObject",
-        url: `${siteConfig.url}/favicon.png`,
+        url: siteConfig.favicon?.startsWith("http")
+          ? siteConfig.favicon
+          : `${siteConfig.url}${siteConfig.favicon}`,
       },
     },
     mainEntityOfPage: {
