@@ -977,6 +977,23 @@ const vehicleReviewsPosts = [
   relatedPosts: ["post-506", "post-510", "post-512"],
   featured: false,
 }
+,
+  {
+    id: "post-521",
+    slug: "nissan-tekton-5-things-we-learnt-drive-review-2026",
+    title: "5 Things We Learnt After Driving The Nissan Tekton",
+    excerpt:
+      "Nissan is betting big on the Tekton to revive its Indian SUV lineup. Built on the new Renault Duster platform, we get behind the wheel to see if it lives up to the hype.",
+    content: `<p>SUVs aren't typically the segment people associate with Nissan in India. The brand has had a handful of SUV offerings over the years — the X-Trail, Terrano, and even the Kicks — but most have faded from memory.</p><p>That said, Nissan is now working to breathe new life into its Indian operations, and with SUVs arguably being the most crucial segment in the market today, the brand is placing its bets on the Rs 10 lakh to Rs 20 lakh bracket — exactly where the Tekton aims to compete. Built on the new Renault Duster platform, this SUV promises quite a bit on paper. So does it actually deliver? Here's what we found out.</p><h2>Classy Styling</h2><p>One of the standout aspects of the Tekton is its Patrol-inspired design, which takes a more restrained and refined approach compared to the muscular, rugged styling of its platform cousin. That said, it still carries plenty of SUV toughness — think large C-shaped skid plates up front, tall roof rails, and big LED headlamps. The Tekton manages to strike a balance between looking purposeful and feeling sophisticated.</p><h2>Doesn't Feel Basic</h2><p>Unlike some previous Nissan offerings that felt every bit as "economy" as their price tags suggested, the Tekton doesn't skimp on features. It comes loaded with a slick Google-based 10.1-inch touchscreen infotainment system, a sharp 10.25-inch digital driver's display, powered and ventilated front seats, a panoramic sunroof, and dual-zone climate control. Well-priced? Yes. Basic-feeling? Not even close.</p><h2>Not For The Chauffeur-Driven</h2><p>Nissan clearly wants owners in the driver's seat, and the Tekton reflects that intent. The rear seat is usable but falls short on outright comfort — the backrest offers decent support but sits at an angle that never feels quite settled. Rear space is respectable but not class-leading, with rivals like the Sierra, Seltos, and Creta offering more room in the back.</p><h2>Super Safe SUV</h2><p>Safety is one area where the Tekton doesn't leave much to worry about. A 5-star Bharat NCAP rating instills confidence, backed by 6 airbags, a 360-degree camera, front and rear parking sensors, electronic stability control, all-wheel disc brakes, and a well-calibrated Level 2 ADAS suite. On the safety front, the Tekton has you well covered.</p><h2>Some Polishing Required</h2><p>Overall, driving the Tekton is a genuinely enjoyable experience. The powertrains feel punchy, the cabin has a premium touch, features are plentiful, and there's a generously sized boot for luggage. That said, it isn't quite flawless — a grainy camera feed and some scratchy cabin plastics take away slightly from the otherwise upmarket feel Nissan is going for.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-23",
+    category: "cars-reviews",
+    featuredImage: "https://stimg.cardekho.com/images/cms/carnewsimages/editorimages/6a60aef733797.jpg",
+    featuredImageAlt: "Nissan Tekton SUV drive review",
+    tags: ["Nissan", "Tekton", "SUV", "First Drive", "India"],
+    relatedPosts: ["post-501", "post-503", "post-507"],
+    featured: false,
+  },
 ];
 
 export default vehicleReviewsPosts;
