@@ -142,13 +142,13 @@ const bikesNewsPosts = [
   <p>This limited-edition motorcycle is the outcome of a partnership with Rough Crafts Motorcycles, a well-regarded custom bike builder based out of Taiwan. Its design draws from the Royal Enfield Caliber Royale custom build, which first made an appearance at Motoverse 2025. The collaboration brings Rough Crafts' signature custom design approach into a factory-produced Royal Enfield model, giving buyers a genuinely unique proposition straight off the production line.</p>
 
   <h2>Global Allocation And Numbering</h2>
-  <p>Scarcity is the biggest appeal of the Shotgun 650 Rough Crafts for collectors and enthusiasts. Out of the 100 units earmarked for global production, India gets an allocation of 25 units. Adding to its exclusivity, every motorcycle will carry its own individual number, marking its place within the limited production run. This restricted volume, combined with unique numbering, positions the bike more as a collector's item than a regular production variant.</p>
+  <p>Scarcity is the biggest appeal of the Shotgun 650 Rough Crafts for collectors and enthusiasts. Out of the 100 units earmarked for global production, India gets an allocation of 25 units. Adding to its exclusivity, every motorcycle will carry its own individual number, marking its place within the limited production run.</p>
 
   <h2>Price And Booking Timeline</h2>
-  <p>The Royal Enfield Shotgun 650 Rough Crafts carries a price tag of Rs 5.75 lakh (ex-showroom) — a premium of Rs 1.74 lakh over the standard Shotgun 650. Buying one involves a two-step process: interested customers first need to register for a booking slot, which is open currently, followed by the formal booking window opening on July 30. The eventual on-road price will work out higher. Royal Enfield hasn't yet revealed specifics on what custom components or performance tweaks set this version apart from the standard Shotgun 650.</p>
+  <p>The Royal Enfield Shotgun 650 Rough Crafts carries a price tag of Rs 5.75 lakh (ex-showroom) — a premium of Rs 1.74 lakh over the standard Shotgun 650. Interested customers first need to register for a booking slot, with the formal booking window opening on July 30.</p>
 
   <h2>Custom Build Credentials</h2>
-  <p>Rough Crafts Motorcycles lends its reputation from the global custom motorcycle scene to this project. The Taiwan-based outfit is known for its bold, often aggressive design language on custom builds. This partnership gives Royal Enfield a motorcycle backed by an established custom builder's pedigree, appealing to buyers who value bespoke styling and rarity in their machines.</p>`,
+  <p>Rough Crafts Motorcycles lends its reputation from the global custom motorcycle scene to this project. The Taiwan-based outfit is known for its bold, often aggressive design language on custom builds.</p>`,
     author: DEFAULT_AUTHOR,
     date: "2026-07-21",
     category: "bikes-news",

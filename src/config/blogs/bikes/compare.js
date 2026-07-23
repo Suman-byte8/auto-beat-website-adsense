@@ -1,7 +1,14 @@
 import { DEFAULT_AUTHOR } from "../../author";
-// Bikes Compare Posts
+import comparisonsPosts from "../reviews/comparisons.js";
 
-const bikesComparePosts = [
+// Bikes Compare Posts
+// Combines standalone bike comparisons with bikes-compare posts from the
+// shared comparisons file (which also contains cars-compare posts).
+const bikesCompareFromReviews = comparisonsPosts.filter(
+  (post) => post.category === "bikes-compare"
+);
+
+const bikesCompareStandalone = [
   {
     id: "post-540",
     slug: "royal-enfield-meteor-350-vs-honda-cb350-comparison-2026",
@@ -150,5 +157,7 @@ const bikesComparePosts = [
     featured: false,
   },
 ];
+
+const bikesComparePosts = [...bikesCompareFromReviews, ...bikesCompareStandalone];
 
 export default bikesComparePosts;

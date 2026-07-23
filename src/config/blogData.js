@@ -1,37 +1,48 @@
-import carNewsPosts from "./blogs/news/car-news.js";
-import bikeNewsPosts from "./blogs/news/bike-news.js";
-import evCarsPosts from "./blogs/news/ev-news.js";
-import motorsportPosts from "./blogs/news/motorsport.js";
-import carsReviewsPosts from "./blogs/reviews/vehicle-reviews.js";
-import carsComparePosts from "./blogs/reviews/comparisons.js";
-import buyingGuidePosts from "./blogs/guides/buying-guides.js";
-import accessoriesPosts from "./blogs/guides/accessories.js";
-import carsPricesPosts from "./blogs/cars/prices.js";
-import bikesNewsPosts from "./blogs/bikes/news.js";
-import bikesReviewsPosts from "./blogs/bikes/reviews.js";
-import bikesPricesPosts from "./blogs/bikes/prices.js";
-import bikesComparePosts from "./blogs/bikes/compare.js";
-import evBikesPosts from "./blogs/ev/bikes.js";
-import insurancePosts from "./blogs/insurance/index.js";
-import regionalPosts from "./blogs/regional/index.js";
+// ─── Cars ──────────────────────────────────────────────────────────────────
+import carNewsPosts    from "./blogs/cars/news.js";       // Cars > News
+import carsReviewsPosts from "./blogs/cars/reviews.js";   // Cars > Reviews  (cars-only)
+import carsPricesPosts from "./blogs/cars/prices.js";     // Cars > Prices
+import carsComparePosts from "./blogs/cars/compare.js";   // Cars > Compare  (cars-only)
+
+// ─── Bikes ─────────────────────────────────────────────────────────────────
+import bikesNewsPosts   from "./blogs/bikes/news.js";     // Bikes > News    (legacy + news/bike-news merged in blogData)
+import bikeNewsPosts    from "./blogs/news/bike-news.js"; // Bikes > News    (recent bike news)
+import bikesReviewsPosts from "./blogs/bikes/reviews.js"; // Bikes > Reviews
+import bikesPricesPosts from "./blogs/bikes/prices.js";   // Bikes > Prices
+import bikesComparePosts from "./blogs/bikes/compare.js"; // Bikes > Compare (bikes-only, merges comparisons.js)
+
+// ─── EV ────────────────────────────────────────────────────────────────────
+import evCarsPosts  from "./blogs/ev/cars.js";            // EV > EV Cars
+import evBikesPosts from "./blogs/ev/bikes.js";           // EV > EV Bikes
+
+// ─── Standalone nav items ──────────────────────────────────────────────────
+import buyingGuidePosts from "./blogs/guides/buying-guides.js"; // Buying Guide
+import insurancePosts   from "./blogs/insurance/index.js";      // Insurance
+import accessoriesPosts from "./blogs/guides/accessories.js";   // Accessories
+import regionalPosts    from "./blogs/regional/index.js";       // Regional
+import motorsportPosts  from "./blogs/motorsport/index.js";     // Motorsport (under Cars)
 
 const blogPosts = [
+  // Cars
   ...carNewsPosts,
-  ...bikeNewsPosts,
-  ...evCarsPosts,
-  ...motorsportPosts,
   ...carsReviewsPosts,
-  ...carsComparePosts,
-  ...buyingGuidePosts,
-  ...accessoriesPosts,
   ...carsPricesPosts,
-  ...bikesNewsPosts,
+  ...carsComparePosts,
+  // Bikes
+  ...bikeNewsPosts,    // recent bike news (news/bike-news.js)
+  ...bikesNewsPosts,   // legacy bike news (bikes/news.js)
   ...bikesReviewsPosts,
   ...bikesPricesPosts,
   ...bikesComparePosts,
+  // EV
+  ...evCarsPosts,
   ...evBikesPosts,
+  // Standalone
+  ...buyingGuidePosts,
   ...insurancePosts,
+  ...accessoriesPosts,
   ...regionalPosts,
+  ...motorsportPosts,
 ];
 
 function sortPostsByDate(posts) {
