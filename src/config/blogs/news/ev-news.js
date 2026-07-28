@@ -1176,6 +1176,46 @@ const evNewsPosts = [
     relatedPosts: ["post-301", "post-314", "post-320"],
     featured: true,
   },
+  {
+    id: "post-525",
+    slug: "budget-vs-premium-evs-mahindra-tata-2026",
+    title: "Budget EVs vs Premium EVs: Why Spending More Might Be Worth It",
+    excerpt:
+      "Budget EVs like the Tata Tiago, Punch and Nexon cover the basics well, but stepping up to premium options like Mahindra's BE 6, XEV 9e and XEV 9S unlocks meaningful upgrades in range, performance, safety and space.",
+    content: `<p>For a lot of Indian buyers, going electric is simply about avoiding petrol bills on a daily city commute — and in 2026, there's no shortage of budget-friendly options to fit that need. Cars like the MG Comet EV, Tata Tiago EV, Punch EV, and Nexon EV exist exactly for this purpose. But if you're torn between keeping your budget tight or stretching it into premium territory, here's a closer look at why the extra spend might genuinely be worth it.</p>
+  <p>In the premium segment, Mahindra's BE 6, XEV 9e, and XEV 9S stand out as offerings that go well beyond what budget-oriented EVs bring to the table. Let's break down why.</p>
+
+  <h2>The Budget EV Options</h2>
+  <p>Tata currently covers the entry-level EV space under Rs 15 lakh. The Tiago EV, with its Battery-as-a-Service option, starts at Rs 4.69 lakh, or Rs 6.99 lakh without the subscription model, going up to around Rs 9.99 lakh for the top variant, with a claimed range of up to 285 km. The Punch EV sits a step above, priced from Rs 6.49 lakh (BaaS) or Rs 9.69 lakh outright, going up to Rs 12.59 lakh, with the larger battery offering a claimed range past 450 km. The Nexon EV, Tata's top-seller in this space, falls in the Rs 12 lakh to Rs 18 lakh range.</p>
+  <p>MG also plays in the affordable EV space with the Comet EV and select Windsor EV variants.</p>
+
+  <h2>Where The Extra Spend Starts Paying Off</h2>
+  <p>Once you move up to Mahindra's BE 6 (Rs 18.90-26.90 lakh), XEV 9e (Rs 21.90-30.50 lakh), or the seven-seat XEV 9S (Rs 20.65-30.70 lakh), the improvements aren't just incremental — they're substantial. Here's how the two segments compare:</p>
+
+  <h3>Range And Real-World Usability</h3>
+  <p>The Nexon EV typically delivers real-world range in the 300-375 km range. Mahindra's 79 kWh battery packs push claimed figures to 682 km (BE 6) and 656 km (XEV 9e), which realistically works out to 450-500 km+ in everyday use.</p>
+  <p>That extra 150-200 km makes a real difference on long highway drives, turning them from something you plan around charging stops into a genuinely stress-free experience. For anyone who travels between cities often, this alone is a strong reason to spend more. Even within city driving, you'd end up charging noticeably less frequently.</p>
+
+  <h3>Performance In A Different League</h3>
+  <p>The Tiago EV and Punch EV are designed for smooth, unhurried city driving rather than outright speed. Even the Nexon EV, while reasonably quick off the line, isn't chasing performance numbers. The BE 6 and XEV 9e, on the other hand, do 0-100 km/h in around 6.7 seconds. Both Mahindra EVs also produce nearly double the power output, making overtakes and sustained high speeds considerably easier.</p>
+
+  <h3>Safety Matters</h3>
+  <p>The Nexon EV's Level 2 ADAS, built around a single-camera system, is a solid inclusion for its segment. Mahindra takes this several steps further with a 5-radar, vision-based Level 2+ ADAS setup capable of identifying pedestrians, animals, and different vehicle types, along with a driver monitoring system that tracks fatigue. Beyond the more advanced ADAS, the Mahindra EVs also come with an additional airbag, and their larger size and higher kerb weight add further to their safety profile.</p>
+
+  <h3>A Lot More Features</h3>
+  <p>Mahindra's EVs are significantly better equipped. Highlights include triple-screen setups spanning over 43 inches on the XEV 9e and 9S, augmented-reality HUDs, and 16-speaker Harman Kardon sound systems. You also get memory seats, multi-colour ambient lighting, multiple wireless phone chargers, and auto-park assist — features rarely seen at this price point and typically reserved for far more expensive cars.</p>
+
+  <h3>Extra Space And Practicality</h3>
+  <p>For families who prioritise interior space, the Mahindra XEV 9e and XEV 9S don't ask for any compromises. Both offer a genuinely comfortable second row, while the XEV 9S adds a usable third row on top. This added sense of space and comfort further justifies the price premium these EVs command.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-27",
+    category: "ev-cars",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a6467db4ed75.jpg?tr=w-930",
+    featuredImageAlt: "Mahindra BE 6 and XEV 9e premium electric SUVs",
+    tags: ["Mahindra", "Tata", "Electric Vehicles", "EV Comparison", "India"],
+    relatedPosts: [],
+    featured: false,
+  }
 ];
 
 export default evNewsPosts;

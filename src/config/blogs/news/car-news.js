@@ -1082,6 +1082,92 @@ const carNewsPosts = [
   relatedPosts: ["post-301", "post-302", "post-304"],
   featured: true,
 },
+  {
+    id: "post-523",
+    slug: "hyundai-india-ceo-shah-rukh-khan-new-campaign-2026",
+    title: "Hyundai India CEO Shares Spotlight With Shah Rukh Khan In New Campaign",
+    excerpt:
+      "Hyundai's newest ad film blends humour and celebrity power, bringing MD & CEO Tarun Garg on screen alongside longtime brand ambassador Shah Rukh Khan.",
+    content: `<p>Shah Rukh Khan has been closely tied to Hyundai in India for nearly three decades. But the brand's latest campaign brings in a new face alongside him: Tarun Garg, MD & CEO of Hyundai Motor India.</p><p>The film begins with Khan pulling up in his Hyundai Creta, only for company officials to take the car away, telling him it no longer has approval. Puzzled, he calls up Garg, who casually mentions that Hyundai is going through a "change in leadership." Momentarily, Khan assumes he's being replaced as brand ambassador.</p><p>What follows is a series of light-hearted exchanges as the misunderstanding plays out. Garg reassures him with the line "Main hoon na" — a nod to Khan's 2004 film of the same name — to which Khan responds, "Haan, lekin main bhi toh hoon na."</p><p>The twist comes in the next scene, when a Hyundai team member arrives with the brand's new all-electric SUV and hands the keys to Khan, saying, "This is your new car." It turns out the "change" being referred to was Hyundai's evolving product lineup, not its decades-long partnership with the actor.</p><p>The film wraps up with Garg welcoming Khan back, as the actor remarks, "The last 30 years were great," to which Garg replies, "The next 30 years will be epic."</p><p>While celebrity endorsements have always been a staple of automotive marketing, CEOs have traditionally stayed off-camera. This campaign flips that norm by putting Hyundai's top executive front and centre — not simply as a corporate spokesperson, but as an active character within the story itself.</p><p>This move reflects a wider shift across industries, where business leaders are increasingly stepping into the spotlight as part of brand storytelling. Companies like boAt have regularly featured co-founder Aman Gupta in their campaigns, and Lenskart has done similarly with Peyush Bansal. Founders at digital-first brands such as Mamaearth and Zomato have also taken on more public-facing roles, helping humanise their companies beyond conventional advertising.</p><p>For established legacy companies, though, this kind of executive visibility remains fairly rare — especially within the automotive sector, where marketing has traditionally centred around vehicle performance, technology, and celebrity endorsers rather than the people running the company.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-23",
+    category: "cars-news",
+    featuredImage: "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/afaqs/media/media_files/2026/07/22/hyundai-2026-07-22-14-51-31.png",
+    featuredImageAlt: "Hyundai India CEO Tarun Garg with Shah Rukh Khan campaign",
+    tags: ["Hyundai", "Shah Rukh Khan", "Marketing", "Tarun Garg", "India"],
+    relatedPosts: ["post-103", "post-109", "post-113"],
+    featured: false,
+  },
+  {
+    id: "post-113",
+    slug: "range-rover-gt-prototype-revealed-electric-coupe-suv",
+    title: "Range Rover GT Prototype Revealed: An All-Electric Range Rover Coupe SUV",
+    excerpt:
+      "Range Rover has pulled the covers off its GT prototype — an all-new electric coupe SUV that will sit above the Velar, sharing its underpinnings with the upcoming Jaguar Type 01.",
+    content: `<p>Range Rover has confirmed the arrival of a brand-new, fifth model in its SUV lineup. Given the direction JLR is steering toward, this new electric SUV offers a preview of what's ahead for the group. The upcoming <strong>Range Rover GT</strong> will be an all-electric SUV positioned above the current Range Rover Velar.</p><h2>Exterior</h2><p>Range Rover has shared prototype images that give a sense of what the finished GT could look like. The front end resembles a larger sibling of the Range Rover Evoque, which is essentially what it is set to be. Slim headlamps stretching toward the fenders lend the front a sleek, fast-looking profile. Being an EV, there's no traditional grille up front — instead, the lower bumper features an electronically operated flap that regulates airflow for battery cooling. The bumper also incorporates aggressively styled air curtains on either side, channeling air around the wheels for improved aerodynamic efficiency.</p><p>In profile, the GT echoes the Velar's silhouette but sits notably lower, with a sharper coupe-like treatment toward the rear quarter. Despite looking compact next to the Velar, it's actually positioned above it and will showcase JLR's newer design language. Subtle touches include trim running from the fender through to the front doors — a signature Range Rover styling cue. Large alloy wheels, likely 20 inches or bigger, add a sporty edge that suits the coupe SUV's proportions.</p><p>Rear-end images haven't been released yet, but what's visible suggests a minimalist tail design with slim, compact tail lamps that take cues from the Range Rover Sport. The raked rear glass and rounded tail section are also likely aerodynamic considerations.</p><h2>Interior</h2><p>While the cabin shown is clearly far from production-ready, the standout element is the emphasis on simplicity in layout and design. A compact horizontal driver's display cuts down on distraction and reduces reliance on a heads-up display. Front AC vents are neatly concealed within a multi-layered dashboard, while a cloth-like dashboard finish also helps hide the sound system's speakers for a more unified look.</p><p>Metal, jewellery-like detailing on the doors adds a touch of luxury to the cabin. The floating touchscreen infotainment unit and centre console give the interior a futuristic feel that complements the rest of the design.</p><p>The standout feature, though, is a full-length panoramic glass roof that runs from the front of the cabin all the way back to the rear headrests. A centre console positioned between the rear seats hints that the GT could be configured as a 4-seater. Even in its early prototype state, the design gives a clear sense of the direction Range Rover is taking with the GT.</p><h2>What Will The GT Be?</h2><p>The Range Rover GT will be built on JLR's EMA platform, which also forms the basis for the upcoming Jaguar Type 01. As the fifth model in the Range Rover family, it will slot between the Velar and the Range Rover Sport. It's expected to launch first as a pure EV, with a hybrid version potentially following later depending on market demand.</p><h2>Expected Launch, Price And Rivals</h2><p>The Range Rover GT is expected to make its global debut by early next year. Range Rover hasn't confirmed an India launch yet, but it could realistically arrive in the country by the end of next year. Given that the India-UK FTA doesn't cover EVs, pricing in India is expected to start around Rs 1.5 crore (ex-showroom).</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-22",
+    category: "cars-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-23-2026-11_53_03-AM.png",
+    featuredImageAlt: "Range Rover GT electric coupe SUV prototype",
+    tags: ["Range Rover", "GT", "Electric SUV", "Prototype", "JLR"],
+    relatedPosts: ["post-303", "post-516", "post-112"],
+    featured: false,
+  },
+  {
+    id: "post-526",
+    slug: "2026-maruti-brezza-prices-full-variant-list",
+    title: "Maruti Brezza Prices Start At Rs 7.40 Lakh: Full Variant-Wise Pricing",
+    excerpt:
+      "The 2026 Maruti Brezza's dealer-sourced price list is out, starting at Rs 7.40 lakh. Here's a complete breakdown of variant-wise pricing, features, and powertrain options.",
+    content: `<p>Pricing details for the new <strong>Maruti Brezza</strong> have surfaced, with the range starting at Rs 7.40 lakh. Maruti hasn't officially released variant-wise pricing yet, even two days post-launch, but several dealers have already shared price lists. Here's everything you need to know.</p>
+
+  <h2>Variants And Price</h2>
+  <p>The Brezza is offered across 4 variants — LXi, VXi, ZXi, and ZXi Plus — each with different engine and transmission combinations:</p>
+  <table>
+    <tr><th>Variant</th><th>NA Petrol (MT)</th><th>NA Petrol (AT)</th><th>NA Petrol + CNG (MT)</th><th>Turbo-Petrol (MT)</th></tr>
+    <tr><td>LXI</td><td>Rs 8.30 lakh</td><td>-</td><td>Rs 9.30 lakh</td><td>Rs 7.40 lakh</td></tr>
+    <tr><td>VXI</td><td>Rs 9.26 lakh</td><td>Rs 10.70 lakh</td><td>Rs 10 lakh</td><td>Rs 8.55 lakh</td></tr>
+    <tr><td>ZXI</td><td>Rs 10.50 lakh / Rs 10.65 lakh (DT)</td><td>Rs 11.85 lakh / Rs 12 lakh (DT)</td><td>Rs 11.50 lakh / Rs 11.65 lakh (DT)</td><td>Rs 9.85 lakh / Rs 9.99 lakh (DT)</td></tr>
+    <tr><td>ZXI+</td><td>-</td><td>Rs 13.55 lakh</td><td>-</td><td>Rs 11.16 lakh / Rs 11.31 lakh (DT)</td></tr>
+  </table>
+  <p><em>All prices are ex-showroom, pan-India, sourced from Delhi-NCR dealers. MT: Manual Transmission, AT: Torque Converter Automatic, DT: Dual-Tone with black roof.</em></p>
+
+  <h2>Maruti Suzuki Brezza: Overview</h2>
+  <p>The 2026 facelift brings meaningful updates to the Brezza, helping it keep pace with tech-loaded rivals and safety-conscious buyers.</p>
+  <p>Up front, the Brezza gets a refreshed look with a sharper bumper design and a sleeker trim badge denoting the variant and engine. The fog lamps now sit within a triangular housing with a subtle aero vent.</p>
+  <p>The side profile remains largely familiar, with updates limited to new door cladding design and modern alloy wheels. The boxy overall stance continues to give it an SUV-like presence while remaining practical for families in terms of height and ergonomics.</p>
+  <p>At the rear, changes are minor as well — a subtly revised bumper cladding design and new "turbo" badging on the tailgate.</p>
+
+  <h2>Interior</h2>
+  <p>The cabin has received a similar refresh to the exterior. The overall layout stays unchanged, but colours and materials have been updated. The dashboard now features a satin copper-finished panel bordered by piano black inserts. Higher variants get a larger 10.1-inch touchscreen infotainment unit and a new climate control panel with a volume knob — both borrowed from the Victoris.</p>
+  <p>Build quality inside feels solid, further elevated by the addition of ambient lighting. Seats come in brown and black semi-leatherette with fabric upholstery, with the door trim following the same colour scheme. Space, ergonomics, and storage practicality are all competent, though taller occupants might find things a touch tight.</p>
+  <p>The Brezza is available in 5 colours: Arctic White, Sizzling Red, Magma Grey, Pearl Bluish Black, and Splendid Silver. The Red, White, and Beige shades can also be had with a dual-tone finish.</p>
+
+  <h2>Features And Safety</h2>
+  <p>The 2026 Brezza comes loaded with a 10.1-inch touchscreen infotainment system with wireless Android Auto and Apple CarPlay, ventilated front seats, a PM 2.5 cabin air filter, a 6-speaker Arkamys sound system, automatic climate control, a single-pane sunroof, a heads-up display, wireless charging, and connected car features.</p>
+  <p>On the safety front, it gets 6 airbags, ABS with EBD, a 360-degree camera, select Level-1 ADAS features including rear cross-traffic alert, blind spot warning, and safe exit warning, front parking sensors, and a tyre pressure monitoring system. The Brezza has also secured a 5-star Bharat NCAP crash test rating.</p>
+
+  <h2>Powertrains</h2>
+  <p>Two engine options are on offer: a 1-litre turbo-petrol paired exclusively with a 6-speed manual gearbox, and a 1.5-litre naturally aspirated petrol engine that also comes with a CNG option. Similar to the Victoris, the CNG tanks are mounted underbody. The 1.5-litre engine is available with either a 6-speed manual or a 6-speed automatic, with the automatic reserved for non-CNG variants.</p>
+  <table>
+    <tr><th>Engine</th><th>1.5L NA Petrol (Mild-Hybrid)</th><th>1.5L NA Petrol + CNG</th><th>1.0L Turbo-Petrol (Mild-Hybrid)</th></tr>
+    <tr><td>Transmission</td><td>6-speed MT / 6-speed AT</td><td>6-speed MT</td><td>6-speed MT</td></tr>
+    <tr><td>Power</td><td>103 PS</td><td>88 PS</td><td>110 PS</td></tr>
+    <tr><td>Torque</td><td>139 Nm</td><td>121.5 Nm</td><td>170 Nm</td></tr>
+  </table>
+
+  <h2>Rivals</h2>
+  <p>The Maruti Suzuki Brezza competes against a crowded field that includes the Tata Nexon, Skoda Kylaq, Hyundai Venue, Maruti Fronx, Kia Sonet and Syros, Toyota Urban Cruiser Taisor, Mahindra XUV 3XO, Renault Kiger, and Nissan Magnite.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-26",
+    category: "cars-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a638aeb5a66d.png?tr=w-930",
+    featuredImageAlt: "2026 Maruti Suzuki Brezza pricing and variants",
+    tags: ["Maruti Suzuki", "Brezza", "Pricing", "Variants", "India"],
+    relatedPosts: [],
+    featured: false,
+  }
 ];
 
 export default carNewsPosts;

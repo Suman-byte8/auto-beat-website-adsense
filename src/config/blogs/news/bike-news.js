@@ -993,7 +993,96 @@ const bikeNewsPosts = [
   tags: ["ZXMoto", "820RR-R", "Sportbike", "China", "World Supersport"],
   relatedPosts: ["post-204", "post-213", "post-216"],
   featured: false,
-}
+},
+  {
+    id: "post-524",
+    slug: "2026-kawasaki-ninja-250-launched-japan-new-colours",
+    title: "2026 Kawasaki Ninja 250 Launched In Japan With New Colours",
+    excerpt:
+      "Kawasaki has refreshed the Ninja 250 in Japan with new colour schemes and graphics, while the mechanical package stays unchanged. The India-spec Ninja 300, meanwhile, continues without updates.",
+    content: `<p>Kawasaki has rolled out the 2026 <strong>Ninja 250</strong> in Japan with new colour options and updated graphics. These changes are purely visual, with the motorcycle's mechanical setup carrying over as-is.</p>
+
+  <p>The refreshed model gets bolder dual-tone paint schemes, new graphics, and revised detailing that give the fully-faired sportbike a more aggressive stance. Alongside Kawasaki's signature Lime Green KRT-inspired livery, the Ninja 250 now also comes in darker metallic shades paired with contrasting graphics for an even sportier look.</p>
+
+  <h2>No Changes Under The Fairing</h2>
+  <p>Mechanically, nothing has changed. The Ninja 250 continues to run on a 249cc liquid-cooled parallel-twin engine producing 39 PS at 12,500rpm and 23.5 Nm at 10,000rpm, paired with a 6-speed gearbox and a standard assist and slipper clutch. Aside from the new paint options, Kawasaki hasn't touched the chassis, suspension, brakes, or feature list.</p>
+
+  <h2>What About India?</h2>
+  <p>While the Ninja 250 is sold in several international markets, India continues to get the larger Kawasaki Ninja 300 instead. It runs a 296cc liquid-cooled parallel-twin engine that matches the 250's 39 PS output but delivers slightly more torque at 26.1 Nm, mated to a 6-speed gearbox with an assist and slipper clutch.</p>
+  <p>In India, the Ninja 300 is currently priced at Rs 3,17,000 (ex-showroom, Delhi).</p>
+  <p>That said, the motorcycle has been overdue for a meaningful update for quite some time. While Kawasaki has periodically introduced new colour options over the years, the Ninja 300's design, features, and overall package have largely stayed the same. With rivals like the Yamaha R3, Aprilia RS 457, and KTM RC 390 offering more modern equipment, the ageing Ninja 300 is starting to feel a bit dated.</p>
+  <p>Kawasaki India hasn't announced any updates yet, but going by the fresh colour treatment seen in Japan, it's plausible that similar paint options could eventually trickle down to the India-spec Ninja 300 as well.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-27",
+    category: "bikes-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a66e5c00cbfd.png?tr=w-930",
+    featuredImageAlt: "2026 Kawasaki Ninja 250 new colours Japan",
+    tags: ["Kawasaki", "Ninja 250", "Ninja 300", "Japan", "New Colours"],
+    relatedPosts: [],
+    featured: false,
+  },
+  {
+    id: "post-527",
+    slug: "next-gen-bmw-s1000rr-spied-testing-nurburgring",
+    title: "Upcoming BMW S 1000 RR Spotted Testing Overseas",
+    excerpt:
+      "A heavily camouflaged next-gen BMW S 1000 RR has been spied testing at the Nürburgring Nordschleife, showing radical new aerodynamics, a reworked chassis, and modernised rider controls.",
+    content: `<p>Spy shots from Germany's Nürburgring Nordschleife reveal a completely overhauled <strong>BMW S 1000 RR</strong> undergoing high-speed testing. The prototype marks a dramatic shift from the current model, sporting more aggressive aerodynamics, a revised chassis, and updated rider controls — pointing toward a major evolution for BMW's flagship superbike.</p>
+
+  <h2>Nürburgring Testing Confirmed</h2>
+  <p>The heavily disguised test mule confirms BMW is deep into developing the next-generation S 1000 RR. Spotted on the demanding German circuit, the most obvious changes are a completely redesigned front fairing and a new, largely enclosed swingarm. The bodywork is noticeably more extensive than on the current bike, which makes 207PS and 112.53 Nm. These structural and aerodynamic changes point toward a ground-up redesign rather than a routine yearly refresh.</p>
+
+  <h2>From Concept To Production</h2>
+  <p>The front bodywork on the prototype closely mirrors the BMW Concept RR, first unveiled back in May 2025. The test bike features a dual-winglet setup on each side of the fairing, complete with vertical end plates reminiscent of those on the M1000R super-naked. These larger, more intricate aero wings are aimed at boosting downforce and stability, effectively bringing race-level aerodynamic tech to a production superbike.</p>
+
+  <h2>Chassis And Hardware Upgrades</h2>
+  <p>Beyond the bodywork, several hardware changes stand out. The swingarm is now nearly fully enclosed, with much smaller cutouts compared to the outgoing design. Frame changes are also evident, with the front engine mount appearing reworked to sit lower and further back. A completely redesigned seat unit hints at subframe changes as well. The prototype runs high-spec Brembo Hypure brakes, a shift away from the Nissin-built, BMW-branded units typically used. Carbon fibre is used extensively for the front and rear mudguards, air intake, and heel plates, reinforcing a focus on weight savings — a philosophy also seen on the 2027 M 1000 RR, which used 30% thinner frame walls to shave off 1.3kg.</p>
+
+  <h2>Interior And Control Changes</h2>
+  <p>The cockpit has also been significantly modernised. The test bike features a new, larger TFT display offering more screen real estate than the current setup. In a departure from BMW's usual design language, the new switchgear skips the brand's signature jog wheel controller. This points to a broader rethink of the rider interface, likely shifting controls to a layout that's easier to access during aggressive riding. BMW has not yet made any official statement regarding the next-generation S 1000 RR's specifications or expected launch timeline.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-28",
+    category: "bikes-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/07/1785231200720-019fa810-9327-76b3-b039-e5fadb6467c9-scaled.png",
+    featuredImageAlt: "Next-gen BMW S 1000 RR spied testing at Nürburgring",
+    tags: ["BMW", "S 1000 RR", "Spy Shots", "Superbike", "Nürburgring"],
+    relatedPosts: [],
+    featured: false,
+  },
+  {
+    id: "post-528",
+    slug: "honda-10-two-wheelers-showcase-made-in-india-2026",
+    title: "Honda Showcases 10 Two-Wheelers, All Set To Be Made In India",
+    excerpt:
+      "Honda has unveiled 10 two-wheelers spanning multiple segments — from the adventure-styled ADV 160 and off-road CRF300L to the all-new CB500 — with all models set to be manufactured locally in India.",
+    content: `<p>Honda has pulled the covers off <strong>10 two-wheelers</strong> spanning a range of segments — including the adventure-styled ADV 160, the off-road-focused CRF300L, and the brand-new 500cc single-cylinder CB500. The standout part: every one of these motorcycles and scooters will be manufactured in India. Here's a closer look at what Honda has lined up.</p>
+
+  <h2>Rebel 300 E-Clutch</h2>
+  <p>The Rebel 300 E-Clutch holds the title of Honda's smallest cruiser sold globally. It runs a 286cc liquid-cooled single-cylinder engine producing 30 PS and 27.5 Nm, paired with a 6-speed gearbox featuring E-Clutch technology. It comes with a low 690mm seat height, relaxed ergonomics, a slipper clutch, and full LED lighting, and will be offered in both standard and E-Clutch variants.</p>
+
+  <h2>XR300 Rally</h2>
+  <p>The XR300 Rally is the rally-focused counterpart to the XR300L, sharing the same 293.5cc air-cooled engine. It adds long-travel suspension, rally-styled bodywork, and touring-oriented ergonomics, making it a better fit for extended off-road adventures.</p>
+
+  <h2>ADV 160</h2>
+  <p>The ADV 160 is Honda's adventure-styled maxi scooter, powered by a 157cc liquid-cooled engine putting out 16.3 PS and 14.9 Nm. It features a 14-inch front wheel, single-channel ABS, 27 litres of underseat storage, and a TFT display with Bluetooth connectivity. Honda has also confirmed E85 flex-fuel compatibility for this model.</p>
+
+  <h2>QC3</h2>
+  <p>The QC3 is Honda's newest family-oriented electric scooter, equipped with a 3 kWh battery pack offering a claimed range of 145 km under Indian Driving Conditions (IDC). It can charge from 0-80% in 2 hours 40 minutes. Other highlights include 32 litres of underseat storage, a 5-inch TFT display, and a Smart Key system.</p>
+
+  <h2>CB500</h2>
+  <p>Among the biggest reveals is the all-new CB500, powered by a 500cc air-cooled single-cylinder engine with an oil cooler, producing 27 PS and 43.3 Nm through a 5-speed gearbox. It rides on tubeless spoke wheels and is expected to go up against the Harley-Davidson X440. The CB500 will be offered in three variants — Alloy, Spoke Tubeless, and Spoke Tubeless with graphics.</p>
+
+  <h2>Rebel 500 E-Clutch</h2>
+  <p>The Rebel 500 E-Clutch is Honda's middleweight cruiser aimed at relaxed touring and everyday riding. It's powered by a 471cc liquid-cooled parallel-twin engine producing 46 PS and 43.3 Nm, paired with a 6-speed gearbox featuring E-Clutch. Like the Rebel 300, it also gets a 690mm seat height and laid-back riding ergonomics.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-07-28",
+    category: "bikes-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-28-2026-03_38_40-PM.png",
+    featuredImageAlt: "Honda 10 two-wheelers showcase India",
+    tags: ["Honda", "CB500", "Rebel 300", "ADV 160", "Made In India"],
+    relatedPosts: [],
+    featured: false,
+  }
 ]
 
 export default bikeNewsPosts;
