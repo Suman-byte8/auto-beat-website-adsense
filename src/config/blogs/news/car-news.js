@@ -1167,6 +1167,50 @@ const carNewsPosts = [
     tags: ["Maruti Suzuki", "Brezza", "Pricing", "Variants", "India"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-529",
+    slug: "2026-toyota-hilux-launched-india-price-specs",
+    title: "2026 Toyota Hilux Launched In India At Rs 31.99 Lakh",
+    excerpt:
+      "Toyota has launched the ninth-generation Hilux in India starting at Rs 31.99 lakh, bringing a redesigned exterior and cabin, added tech, and a new 4x2 automatic variant, while retaining its proven 2.8-litre diesel engine.",
+    content: `<p>Toyota has launched the ninth-generation <strong>Hilux</strong> in India, starting at Rs 31.99 lakh (ex-showroom). The new pickup gets a redesigned exterior and cabin along with additional technology and features, while continuing to use the IMV body-on-frame platform and Double Cab body style from the outgoing model. Bookings are now open, with deliveries set to begin in the second week of August.</p>
+
+  <ul>
+    <li>Bold 'TOYOTA' lettering, LED lighting, and 17-inch alloy wheels</li>
+    <li>12.3-inch touchscreen infotainment paired with a 360-degree camera</li>
+    <li>2.8-litre diesel engine now offered exclusively with an automatic gearbox</li>
+  </ul>
+
+  <h2>2026 Toyota Hilux Price And Rivals</h2>
+  <table>
+    <tr><th>Variant</th><th>Price (ex-showroom)</th></tr>
+    <tr><td>GX 4x2 AT</td><td>Rs 31.99 lakh</td></tr>
+    <tr><td>GX 4x4 AT</td><td>Rs 33.69 lakh</td></tr>
+    <tr><td>VX 4x4 AT</td><td>Rs 36.69 lakh</td></tr>
+  </table>
+
+  <p>The 2026 Hilux is offered in three variants, priced between Rs 31.99 lakh and Rs 36.69 lakh (ex-showroom). The entry-level GX 4x2 AT starts things off at Rs 31.99 lakh, while the GX 4x4 AT sits in the middle at Rs 33.69 lakh. The range-topping VX 4x4 AT is priced at Rs 36.69 lakh. Notably, this is the first time Toyota has offered the Hilux with a 4x2 automatic configuration in India, aimed at making the lineup more accessible. The new Hilux continues to rival the Isuzu V-Cross in the lifestyle pickup space, while its 4x4 variants also draw interest from buyers cross-shopping premium off-road SUVs like the Toyota Fortuner, Jeep Meridian, and MG Gloster — though the Hilux trades third-row seating and an enclosed boot for an open cargo bed and greater load-carrying flexibility.</p>
+
+  <p>Compared to the outgoing Hilux, priced between Rs 28.52 lakh and Rs 36 lakh (ex-showroom), the entry price has gone up by Rs 3.47 lakh, while the top-spec variant costs just Rs 69,000 more. Despite being an all-new generation, Toyota has kept the increase at the top end fairly modest.</p>
+
+  <h2>Engine, Mileage And Drivetrain</h2>
+  <p>Mechanically, the Hilux carries forward its familiar 2.8-litre 4-cylinder turbo-diesel engine, producing 204PS (201 bhp) and 500Nm of torque. Unlike the outgoing model, which offered a manual option, the new Hilux is available exclusively with a 6-speed torque converter automatic gearbox across all variants. Depending on the trim, buyers can choose between 4x2 and 4x4 configurations. ARAI-claimed fuel efficiency stands at approximately 13 kmpl. The rugged ladder-frame chassis has been retained, preserving the Hilux's reputation for durability, strong towing capability, and serious off-road ability.</p>
+
+  <h2>Dimensions</h2>
+  <p>The new Hilux measures 5,320mm in length, 1,855mm in width, and 1,815mm in height, riding on a 3,085mm wheelbase. Ground clearance comes in at roughly 219-224mm, giving it enough clearance to tackle rocks, ruts, and uneven terrain without trouble.</p>
+
+  <h2>Features And Safety</h2>
+  <p>Inside, the cabin gets a significant upgrade with dual 12.3-inch displays — a touchscreen infotainment unit with wireless Apple CarPlay and Android Auto, and a fully digital driver's display. Other highlights include a 360-degree camera with gradient readout, dual-zone climate control, a wireless charging pad, Type-C charging ports, push-button start/stop, powered and ventilated front seats with lumbar support, a rear centre armrest, terrain and drive modes, and connected car tech with over-the-air update support.</p>
+  <p>On the safety side, the Hilux comes equipped with 7 airbags, vehicle stability control, hill assist, front and rear parking sensors, ISOFIX child seat anchors, and an electronic parking brake. Toyota has also added a Level 2 ADAS suite for the first time, including features like Intelligent Adaptive Cruise Control and Lane Tracing Assist.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-01",
+    category: "cars-news",
+    featuredImage: "https://asset.autocarindia.com/static/editor/images/20260728_194803_8bccec27.jpg",
+    featuredImageAlt: "2026 Toyota Hilux pickup truck India launch",
+    tags: ["Toyota", "Hilux", "Pickup Truck", "Launch", "India"],
+    relatedPosts: [],
+    featured: false,
   }
 ];
 

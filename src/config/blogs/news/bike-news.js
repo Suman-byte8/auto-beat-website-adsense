@@ -1082,6 +1082,75 @@ const bikeNewsPosts = [
     tags: ["Honda", "CB500", "Rebel 300", "ADV 160", "Made In India"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-530",
+    slug: "honda-multi-pathway-strategy-qc3-cb500-interview-2026",
+    title: "Honda's Multi-Pathway Approach: Insights On The QC3 And CB500",
+    excerpt:
+      "In conversation with Honda India's Director of Sales & Marketing Mutsuo Usui, we dig into the thinking behind the new QC3 electric scooter and the retro-styled CB500 roadster.",
+    content: `<p>Honda has built a strong legacy in the Indian two-wheeler market over almost two decades now. Models like the Activa, Unicorn, and Shine have earned a near cult-like following, while performance offerings like the CBR150R and CBR250R are still fondly remembered by enthusiasts. Not content to coast on past success, Honda India recently unveiled a wave of upcoming bikes and scooters — from the long-awaited Rebel range to the family-focused QC3 electric scooter. Among these reveals was also the CB500, a retro-roadster that caught many by surprise.</p>
+
+  <p>Of everything shown, the QC3 and CB500 stood out the most. One is an electric scooter, the other a retro-styled roadster — together, they suggest Honda is serious about the future of two-wheeler mobility while staying firmly rooted in its heritage.</p>
+
+  <p>At the unveiling event, we got the opportunity to speak with Mr Mutsuo Usui, Director of Sales & Marketing at Honda Motorcycle and Scooter India, who shared some insight into the brand's overall strategy.</p>
+
+  <h2>On The QC3 And Honda's Electric Strategy</h2>
+  <p>Asked about the thinking behind the new QC3, Mr Usui explained that Honda's approach is built around covering every possible option — electric, petrol, and flex-fuel — and that this same philosophy extends into electrification itself, spanning smaller 1 kWh batteries, swappable options, and fixed-battery setups, since the brand wants a product ready for every use case.</p>
+
+  <p>It's evident that Honda has taken a three-pronged approach to electric two-wheelers in India. First came the QC1, a sub-Rs 1 lakh e-scooter, followed by the Activa E with its battery-swapping convenience. The new QC3 rounds this out with a more "conventional e-scooter" approach — a family-oriented scooter built around a reasonably sized battery, quick-ish charging, and an everyday-usable claimed range of 145km, alongside the features you'd typically expect. With the QC3, Honda appears to be tying up the loose ends left by its first two electric scooters.</p>
+
+  <h2>On The Honda CB500's Positioning</h2>
+  <p>Turning to the Honda CB500, it's a retro-roadster that carves out its own space — sitting somewhere between the Royal Enfield Classic 350, Bullet 350, and the BSA Gold Star 650, powered by a thumping single-cylinder engine. On the reasoning behind the engine choice, Mr Usui noted that a single-cylinder setup was considered from the start, since a 500cc single-cylinder, high-torque engine suits India's daily low-speed commuting well and makes low-speed riding genuinely enjoyable thanks to the strong pulse it generates.</p>
+
+  <p>Royal Enfield left this niche open after discontinuing the Classic 500, and Honda now looks to step into that space at its own pace — a move we're hoping pays off for them. For now, the CB500 doesn't really have a direct rival. The Gold Star 650 comes closest, but has positioned itself as a clearly premium offering. While we don't expect the CB500 to be priced too aggressively, a well-judged price point could make it genuinely appealing to retro-bike enthusiasts, riding on Honda's brand pull.</p>
+
+  <h2>The Common Thread: Pricing</h2>
+  <p>At the end of the day, both the QC3 and CB500 will likely live or die by their pricing — something Honda understands well. As the maker of India's best-selling scooter, Honda sits among the handful of OEMs that truly grasp the importance of value-for-money for Indian buyers.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-01",
+    category: "bikes-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/08/6a6c7ec432bf6.avif",
+    featuredImageAlt: "Honda QC3 and CB500 unveiling event India",
+    tags: ["Honda", "QC3", "CB500", "Interview", "India"],
+    relatedPosts: [],
+    featured: false,
+  },
+  {
+    id: "post-531",
+    slug: "e20-petrol-bs3-vehicles-safety-clarification-2026",
+    title: "E20 Petrol And Older BS-III Vehicles: What Owners Need To Know",
+    excerpt:
+      "The government has confirmed E20 petrol is safe for older BS-III vehicles, though some rubber components may need replacement and fuel efficiency could dip by 1-6% or more.",
+    content: `<p><strong>Quick Read</strong></p>
+  <ul>
+    <li>BS-III petrol vehicles (built 2005-2016) are cleared for E20 use but may need new rubber parts</li>
+    <li>Official studies by agencies like SIAM and ARAI report no widespread engine failures due to E20</li>
+    <li>A fuel efficiency drop of 1-6% is officially stated, though some tests show drops over 10%</li>
+    <li>Necessary part replacements can be carried out during routine vehicle servicing</li>
+  </ul>
+
+  <p>Since E20 petrol became the standard fuel across the country from April 2025, owners of older vehicles have voiced genuine concerns around compatibility and running costs. The government has now weighed in on these worries, clarifying that while the fuel is largely safe for most engines, some preventive maintenance is recommended for older models. This comes after India hit its 20% ethanol blending target in 2025, well ahead of the original 2030 deadline.</p>
+
+  <h2>Official Government Clearance</h2>
+  <p>Union Road Transport and Highways Minister Nitin Gadkari has confirmed that E20 petrol is safe for use in older vehicles, a position backed by research from the Indian Oil Corporation (IOC), Indian Institute of Petroleum (IIP), the Society of Indian Automobile Manufacturers (SIAM), and the Automotive Research Association of India (ARAI). SIAM has stated that there have been no widespread reports of engine failures or major breakdowns directly linked to E20 fuel use in older vehicles.</p>
+
+  <h2>Rubber Components And Gaskets</h2>
+  <p>The main concern for older vehicles centres around certain fuel-system materials. The government has noted that BS-III compliant petrol vehicles manufactured between April 2005 and 2016 may require replacement of some rubber components and gaskets. This is because E20 petrol, containing 20 percent ethanol, acts as a stronger solvent than regular petrol and can also absorb moisture — which, over time, can degrade older rubber parts not designed for E20 compatibility. The Ministry has clarified that these replacements can be handled during routine servicing and don't require any major engine modifications.</p>
+
+  <h2>Fuel Efficiency And Real-World Costs</h2>
+  <p>A dip in fuel efficiency is an expected side effect of the switch to E20 petrol. The Ministry of Petroleum has indicated owners can expect a mileage reduction of roughly 1-6 percent, depending on the vehicle. That said, some independent tests have recorded efficiency drops exceeding 10 percent in certain older cars and two-wheelers. For everyday owners, this essentially means higher running costs and more frequent refuelling. All petrol vehicles manufactured from 2023 onward are built to be fully E20-compatible straight from the factory.</p>
+
+  <h2>What BS-III Owners Should Do Now</h2>
+  <p>Owners of affected vehicles — including two-wheelers from Hero, Honda, TVS, Yamaha, and Royal Enfield — are advised to be proactive. The government recommends informing your authorised service centre that your vehicle is running on E20 fuel, allowing technicians to specifically check fuel lines, seals, and gaskets for signs of swelling or cracking during scheduled servicing. Some manufacturers, like Bajaj Auto, have stated that all their two-wheelers, including KTM models, built over the past 10 years are already E20-compliant. Even so, checking in with a service professional remains the sensible course of action for models that aren't confirmed as E20-ready.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-01",
+    category: "bikes-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/08/ChatGPT-Image-Aug-1-2026-04_25_11-PM.png",
+    featuredImageAlt: "E20 petrol compatibility older BS-III vehicles India",
+    tags: ["E20 Petrol", "BS-III", "Fuel Efficiency", "Ethanol Blending", "India"],
+    relatedPosts: [],
+    featured: false,
   }
 ]
 
