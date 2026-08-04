@@ -3,7 +3,7 @@ import JsonLd from "../components/JsonLd";
 import BlogCard from "../components/BlogCard";
 import { AdGroup } from "../components/AdUnit";
 import { homepageAdLayout } from "../config/adsConfig";
-import { getFeaturedPosts, getRecentPosts, categoryNames } from "../config/blogData";
+import { getRecentPosts, categoryNames } from "../config/blogData";
 import {
   generateOrganizationSchema,
   generateWebsiteSchema,
@@ -11,7 +11,7 @@ import {
 import { Link } from "react-router-dom";
 
 export default function HomePage() {
-  const featuredPosts = getFeaturedPosts(3);
+  const featuredPosts = getRecentPosts(null, 3);
   const recentPosts = getRecentPosts(null, 8);
 
   const organizationSchema = generateOrganizationSchema();
