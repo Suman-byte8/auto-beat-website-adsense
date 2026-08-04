@@ -1151,6 +1151,32 @@ const bikeNewsPosts = [
     tags: ["E20 Petrol", "BS-III", "Fuel Efficiency", "Ethanol Blending", "India"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-532",
+    slug: "bajaj-pulsar-n160-4v-spotted-august-launch-2026",
+    title: "Bajaj Pulsar N160 4V Spotted Ahead Of August 12 Launch",
+    excerpt:
+      "Bajaj is kicking off the Pulsar's 25th anniversary celebrations with a 4-valve update to the popular N160, spotted testing ahead of its expected August 12 launch.",
+    content: `<p>Bajaj is gearing up to mark 25 years of the <strong>Pulsar</strong>, India's most iconic performance motorcycling brand. While recent sightings of the next-gen Pulsar 125 have already made the rounds online, Bajaj looks set to lead the anniversary celebrations with a 4-valve update to the popular Pulsar N160 first.</p>
+
+  <h2>The Obvious Hints</h2>
+  <p>A thinly-veiled teaser from Bajaj offers plenty of clues confirming that the motorcycle arriving in about a week's time is indeed the N160 4V, not the updated classic 125. The wheels, wider tyres, and belly pan are strong giveaways. The headlight cluster also aligns more closely with the N series design language, featuring a projector beam flanked by twin LED DRLs. Another detail worth noting is the pillion footrest hangers, which are mounted to the subframe rather than integrated as a single piece with the rider's footrests.</p>
+  <p>More tellingly, the engine casing looks noticeably different from the outgoing version. Even the underbelly exhaust routing — another clear giveaway — now starts from the centre rather than slightly offset to the left, as on the current bike. The chassis between the two versions also differs. These observations have since been reinforced by the latest camouflaged spy image circulating online, further suggesting the Pulsar N160 4V is set to launch ahead of the other models in the lineup.</p>
+
+  <h2>What Else Could Be New?</h2>
+  <p>Beyond the performance gains expected from the new 4-valve cylinder head, Bajaj also appears to be using this update as an opportunity to refresh the Pulsar's feature list. A new instrument cluster — very likely a TFT unit — is expected to make its way onto the bike, along with smartphone connectivity and selectable ABS modes for added versatility.</p>
+
+  <h2>When Are The Classic Pulsars Incoming?</h2>
+  <p>Dispatch of the next-gen Pulsar 125 has already begun, so its official launch should follow by the end of the month. Around the same time, Bajaj is expected to roll out similar updates to the Pulsar 150, meaning both models could launch together as part of the brand's ongoing anniversary celebrations.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-04",
+    category: "bikes-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a716af531325.png?tr=w-930",
+    featuredImageAlt: "Bajaj Pulsar N160 4V spotted testing",
+    tags: ["Bajaj", "Pulsar N160", "4V", "Spy Shots", "Anniversary"],
+    relatedPosts: [],
+    featured: false,
   }
 ]
 

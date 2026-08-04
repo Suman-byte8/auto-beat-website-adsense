@@ -1211,6 +1211,57 @@ const carNewsPosts = [
     tags: ["Toyota", "Hilux", "Pickup Truck", "Launch", "India"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-533",
+    slug: "bmw-7-series-i7-facelift-pre-bookings-open-2026",
+    title: "BMW 7 Series And i7 Facelift Pre-Bookings Open In India",
+    excerpt:
+      "BMW India has opened pre-bookings for the facelifted 7 Series and i7, bringing a redesigned illuminated grille, upgraded interiors, and more power across both the ICE and electric versions.",
+    content: `<p><strong>Quick Highlights</strong></p>
+  <ul>
+    <li>Pre-bookings for the facelifted 7 Series and i7 are open now, both at authorised dealerships and on BMW India's website</li>
+    <li>Up front, there's a redesigned illuminated kidney grille and a new split headlamp design</li>
+    <li>Inside, you get a new 17.9-inch central touchscreen plus a 14.6-inch screen for the front passenger</li>
+    <li>Power is up across the board too — the petrol 740i now makes 400 PS, and the electric i7 gets a bigger 112.4 kWh battery</li>
+  </ul>
+
+  <p>BMW India has opened pre-bookings for the facelifted <strong>7 Series</strong> and its all-electric twin, the <strong>i7</strong>, bringing updated styling, a refreshed cabin, and more powerful drivetrains across the range.</p>
+
+  <p>This mid-cycle update arrives just over three months after the car's global unveiling and touches nearly every aspect of the flagship sedan — exterior design, interior tech, and powertrains — spanning both the petrol/diesel and electric versions.</p>
+
+  <h2>Exterior</h2>
+  <p>The facelifted 7 Series and i7 now sport a cleaner, more cohesive design language. The most noticeable change sits up front, where a redesigned, illuminated kidney grille — which BMW is calling the "Iconic Glow" — commands most of the attention. Flanking it are new split headlamps featuring slim, minimalist crystal units, with thin daytime running lights positioned just above.</p>
+  <p>Both front and rear bumpers have been reworked as well. The flush door handles carry over from the outgoing model, but there's now an embossed '7' badge on the B-pillar that only becomes visible when both doors on that side are open.</p>
+  <p>At the rear, the tail-lamps have been slimmed down and now extend further into the boot lid, while both cars ride on new alloy wheel designs.</p>
+
+  <h2>Interior</h2>
+  <p>Inside, the focus is on packing in more technology without losing the sense of luxury the 7 Series is known for. A large 17.9-inch touchscreen takes centre stage on the dashboard, sitting alongside a dedicated 14.6-inch display for the front passenger. The driver, meanwhile, now gets key information projected directly onto the windscreen instead of a traditional cluster. In the rear, the 31.3-inch 8K Theatre Screen for rear passengers continues unchanged. BMW's positioning is that the cabin blends premium materials with a digital-first experience for everyone on board, not just the driver.</p>
+
+  <h2>Features And Safety</h2>
+  <p>All of this tech runs on BMW's latest Operating System X, which supports over-the-air updates. The car also borrows some technology from the Neue Klasse platform, aimed at improving communication between the car, driver, and passengers. That said, which specific safety features will make it to India-spec models hasn't been confirmed yet.</p>
+
+  <h2>Powertrains</h2>
+  <p>While the overall powertrain lineup remains unchanged, both the petrol and diesel versions of the 7 Series get a power bump, and the i7 now uses a larger 112.5 kWh battery pack paired with a dual-motor setup. Here's a closer look at the specifications:</p>
+
+  <table>
+    <tr><th>Specification</th><th>7 Series (Petrol)</th><th>7 Series (Diesel)</th><th>i7 (Electric)</th></tr>
+    <tr><td>Engine/Battery</td><td>3.0-litre twin-turbo petrol</td><td>3.0-litre twin-turbo diesel</td><td>112.5 kWh, dual-motor</td></tr>
+    <tr><td>Transmission</td><td>8-speed torque converter automatic</td><td>8-speed torque converter automatic</td><td>8-speed torque converter automatic</td></tr>
+    <tr><td>Power</td><td>400 PS</td><td>313 PS</td><td>455-544 PS</td></tr>
+    <tr><td>Torque</td><td>580 Nm</td><td>660 Nm</td><td>673-745 Nm</td></tr>
+  </table>
+
+  <h2>Expected Launch Date And Price</h2>
+  <p>Both the refreshed 7 Series and i7 are open for booking right now, either online or at a dealership. There's no confirmed launch date yet, but it shouldn't be far off given it's already been over three months since the car's global reveal. For context, the current 7 Series starts at Rs 1.85 crore and the i7 at Rs 2.10 crore (ex-showroom); expect a modest price increase once the updated versions officially launch.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-04",
+    category: "cars-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a707b85058d5.jpg?tr=w-930",
+    featuredImageAlt: "BMW 7 Series and i7 facelift",
+    tags: ["BMW", "7 Series", "i7", "Pre-Bookings", "Facelift"],
+    relatedPosts: [],
+    featured: false,
   }
 ];
 
