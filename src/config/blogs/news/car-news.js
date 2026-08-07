@@ -1262,6 +1262,140 @@ const carNewsPosts = [
     tags: ["BMW", "7 Series", "i7", "Pre-Bookings", "Facelift"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-536",
+    slug: "2026-tata-nexon-camo-edition-launched-price-features",
+    title: "2026 Tata Nexon Camo Edition Launched: Does It Get Sweeter For The Urban Jungle?",
+    excerpt:
+      "Tata has launched the Nexon Camo Edition starting at Rs 9.99 lakh, offering new colours, Camo badging, and a few feature upgrades over the standard Creative and Fearless trims.",
+    content: `<p>Tata has rolled out yet another special edition of the Nexon, this time called the <strong>Camo Edition</strong>. Prices start at Rs 9.99 lakh (ex-showroom) and it's offered only in the Creative and Fearless trims. Here's a closer look at what this edition brings for the price.</p>
+
+  <h2>2026 Tata Nexon Camo Edition: Price And Variants</h2>
+  <p>The Nexon Camo Edition is priced from Rs 10 lakh onwards. Here's the detailed variant-wise breakdown:</p>
+
+  <table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>1.2L Turbo-Petrol MT</th>
+        <th>1.2L Turbo-Petrol AMT</th>
+        <th>1.2L Turbo-Petrol DCA</th>
+        <th>1.2L Turbo-Petrol + CNG MT</th>
+        <th>1.5L Diesel MT</th>
+        <th>1.5L Diesel AMT</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Creative Camo</td>
+        <td>Rs 9.99 lakh</td>
+        <td>Rs 11.09 lakh</td>
+        <td>Rs 11.59 lakh</td>
+        <td>Rs 11.39 lakh</td>
+        <td>Rs 11.54 lakh</td>
+        <td>Rs 12.14 lakh</td>
+      </tr>
+      <tr>
+        <td>Creative Plus S Camo</td>
+        <td>Rs 10.64 lakh</td>
+        <td>Rs 11.34 lakh</td>
+        <td>-</td>
+        <td>Rs 11.69 lakh</td>
+        <td>Rs 11.79 lakh</td>
+        <td>Rs 12.44 lakh</td>
+      </tr>
+      <tr>
+        <td>Creative Plus PS Camo</td>
+        <td>Rs 11.64 lakh</td>
+        <td>-</td>
+        <td>Rs 12.79 lakh</td>
+        <td>Rs 12.59 lakh</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>Fearless Plus PS Camo</td>
+        <td>Rs 12.59 lakh</td>
+        <td>-</td>
+        <td>-</td>
+        <td>Rs 13.54 lakh</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <td>Fearless Plus A PS Camo</td>
+        <td>-</td>
+        <td>-</td>
+        <td>Rs 13.94 lakh</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+    </tbody>
+  </table>
+  <p><em>All prices are ex-showroom, pan-India.</em></p>
+
+  <h2>2026 Tata Nexon Camo Edition: Design</h2>
+  <p>The Nexon Camo Edition retains the same overall shape and design as the regular Nexon, with the main additions being two new colours — Munnar Mist and Coorg Cloud — along with Camo badging on the front fenders.</p>
+  <p>The familiar round, bulbous front end continues to give the Nexon an imposing SUV stance, further accentuated by slim LED DRLs and a large air dam below. LED headlamps and fog lamps sit at the outer edges of the bumper for a wider look, with an air curtain positioned below the headlamps to aid aerodynamic efficiency.</p>
+  <p>In profile, the Nexon sticks to its soft, flowy design language, distinct from most compact SUV rivals — a crossover-style silhouette that flows seamlessly from front to rear. A roof spoiler, shark fin antenna, and dual-tone 16-inch alloy wheels round off a premium, purposeful look.</p>
+  <p>At the back, the connected LED tail lamp with its X-shaped design remains instantly recognisable. The bootlid houses the Tata logo centrally, with Nexon branding placed just below. The bumper integrates reverse lamps and reflectors at the corners, while the number plate and parking sensors sit centrally. A neatly integrated faux silver skid plate finishes off the rear design.</p>
+
+  <h2>2026 Tata Nexon Camo Edition: Interior</h2>
+  <p>The cabin is nearly identical to the standard Nexon, save for Camo branding on the front headrests. A black-and-grey colour scheme lends the interior a clean, minimalist feel. The low-set dashboard is dominated by a floating touchscreen infotainment unit, while the driver gets a two-spoke steering wheel with an illuminated Tata logo.</p>
+  <p>Overall fit and finish, while not segment-best, feels reasonably solid, with leatherette finishing on common touchpoints and gloss black accents adding a touch of premium-ness. Interior space is largely satisfactory, though storage on the centre console remains a weak point — manual variants now get a cup holder, but it's really only practical for keys, coins, or a parking ticket rather than anything larger like a water bottle.</p>
+
+  <h2>2026 Tata Nexon Camo Edition: Features And Safety</h2>
+  <p>The Camo Edition gets a few notable feature upgrades, including a larger 12.30-inch touchscreen infotainment system with Android Auto and Apple CarPlay. The 360-degree camera now doubles as a dashcam with auto-record functionality — capable of detecting an incident and automatically saving the 2 minutes before and 3 minutes after it occurs, making footage easy to retrieve later. The system comes with 1GB of built-in storage, expandable via a USB drive up to 256GB.</p>
+  <p>Other features include a 10.25-inch digital driver's display, wireless charging, a panoramic sunroof, keyless entry with push-button start, a 9-speaker JBL sound system, ventilated seats, and connected car technology.</p>
+  <p>Safety equipment covers ABS with EBD, a 360-degree camera, front and rear parking sensors, 6 airbags, a tyre pressure monitoring system, ISOFIX child seat mounts, and rain-sensing wipers.</p>
+
+  <h2>2026 Tata Nexon Camo Edition: Powertrain Options</h2>
+  <p>Three engine choices are on offer — a 1.2-litre turbo-petrol, the same engine with a CNG option, and a 1.5-litre diesel. The CNG variant is available exclusively with a manual gearbox. Here's the powertrain breakdown:</p>
+
+  <table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Engine</th>
+        <th>1.2L Turbo-Petrol</th>
+        <th>1.2L Turbo-Petrol + CNG</th>
+        <th>1.5L Diesel</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Power</td>
+        <td>120 PS</td>
+        <td>100 PS</td>
+        <td>115 PS</td>
+      </tr>
+      <tr>
+        <td>Torque</td>
+        <td>170 Nm</td>
+        <td>170 Nm</td>
+        <td>260 Nm</td>
+      </tr>
+      <tr>
+        <td>Transmission</td>
+        <td>5MT, 6MT, 6AMT, 7DCA</td>
+        <td>6MT</td>
+        <td>6MT, 6AMT</td>
+      </tr>
+    </tbody>
+  </table>
+  <p><em>MT: Manual Transmission, AMT: Automated Manual Transmission, DCA: Dual-Clutch Automatic</em></p>
+
+  <h2>2026 Tata Nexon Camo Edition: Price And Rivals</h2>
+  <p>The Tata Nexon Camo Edition is priced from Rs 10 lakh (ex-showroom) onwards, largely in line with the regular Nexon's Creative and Fearless trims. It continues to compete against the Hyundai Venue, Skoda Kylaq, Maruti Brezza and Fronx, Kia Sonet and Syros, and the Mahindra XUV3XO.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-07",
+    category: "cars-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a74422f65915.jpg?tr=w-930",
+    featuredImageAlt: "2026 Tata Nexon Camo Edition",
+    tags: ["Tata", "Nexon", "Camo Edition", "New Launch", "India"],
+    relatedPosts: [],
+    featured: false,
   }
 ];
 

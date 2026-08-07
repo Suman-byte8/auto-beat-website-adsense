@@ -1177,6 +1177,153 @@ const bikeNewsPosts = [
     tags: ["Bajaj", "Pulsar N160", "4V", "Spy Shots", "Anniversary"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-535",
+    slug: "e3-trion-electric-scooter-launched-165km-range-2026",
+    title: "E3 Trion Electric Scooter Launched: Has A Range Of 165km",
+    excerpt:
+      "Bangalore-based EV maker E3 has launched the Trion electric scooter starting at Rs 99,999, offering a claimed range of up to 165km along with AI-based features and cruise control.",
+    content: `<p>The <strong>E3 Trion</strong> electric scooter has been launched in India, starting at Rs 99,999 (ex-showroom). E3 is a new Bangalore-based EV manufacturer, and here's everything worth knowing about its debut e-scooter.</p>
+
+  <h2>Price And Variants</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>Price (ex-showroom)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Trion C1</td>
+        <td>Rs 99,999</td>
+      </tr>
+      <tr>
+        <td>Trion C1X</td>
+        <td>Rs 1,09,999</td>
+      </tr>
+      <tr>
+        <td>Trion C2</td>
+        <td>Rs 1,19,999</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Design</h2>
+  <p>The E3 Trion carries a futuristic look aimed at family buyers. Up front, twin LED projector headlights add to its visual appeal, complemented by a short windscreen with a horizontal phone mount tucked behind it. The seat runs long, paired with either a pillion grab rail or a backrest depending on the variant chosen.</p>
+  <p>The scooter is offered in six colour options: Solar Red, Misty Green, Graphite Grey, Nova Blue, Teal Blue, and Luna White.</p>
+
+  <h2>Battery And Range</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>Battery Capacity</th>
+        <th>Range (IDC)</th>
+        <th>Charging Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Trion C1</td>
+        <td>2.3 kWh (Removable)</td>
+        <td>108 km</td>
+        <td>0-80% in 2 hours 30 minutes</td>
+      </tr>
+      <tr>
+        <td>Trion C1X</td>
+        <td>3 kWh (Fixed)</td>
+        <td>165 km</td>
+        <td>0-80% in 3 hours 30 minutes</td>
+      </tr>
+      <tr>
+        <td>Trion C2</td>
+        <td>3 kWh (Fixed)</td>
+        <td>128 km</td>
+        <td>0-80% in 3 hours 30 minutes</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>The base C1 variant comes with a removable battery pack, while the C1X and C2 use fixed battery packs. Interestingly, the mid-spec C1X claims the highest IDC range in the lineup, with the other two variants trailing behind. The C1 and C1X are equipped with a 500W/750W charger, while the C2 gets a 750W unit.</p>
+
+  <h2>Motor And Performance</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Variant</th>
+        <th>Peak Power</th>
+        <th>Motor Torque</th>
+        <th>Top Speed</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Trion C1</td>
+        <td>2.5 kW</td>
+        <td>120 Nm</td>
+        <td>67 kmph</td>
+      </tr>
+      <tr>
+        <td>Trion C1X</td>
+        <td>2.5 kW</td>
+        <td>120 Nm</td>
+        <td>67 kmph</td>
+      </tr>
+      <tr>
+        <td>Trion C2</td>
+        <td>3.5 kW</td>
+        <td>145 Nm</td>
+        <td>82 kmph</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>The C1 and C1X share a smaller motor with a lower top speed, while the C2 steps up to a bigger motor and the highest top speed in the range. Riding modes also differ — the C1 and C1X offer Eco and Power modes, while the C2 adds a Sport mode for extra performance.</p>
+
+  <h2>Features</h2>
+  <p>Every variant gets a 5-inch LCD console paired with full LED lighting. The scooter comes with cruise control, hill hold assist, and a walk assist mode, along with AI-based functions like vehicle health scanning, a smart trip planner with charger locator, and charging insights. Additional features include dashcam support, geo-fencing, live vehicle data tracking, remote battery monitoring, and SOS assistance. Buyers also get an extended warranty option of up to 8 years or 1 lakh km.</p>
+
+  <h2>Underpinnings</h2>
+  <p>The Trion rides on 14-inch wheels with a telescopic fork up front, while braking is handled by drum brakes at both ends. On the practicality side, it offers 52 litres of combined storage across underseat space, the glove box, and floorboard area.</p>
+
+  <h2>Booking Details</h2>
+  <p>Pre-bookings for the E3 Trion are now open in Bangalore via the company's official website, with deliveries expected to begin in September in Bangalore, followed by a rollout to other cities soon after.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-07",
+    category: "bikes-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a746eef604a2.png?tr=w-930",
+    featuredImageAlt: "E3 Trion electric scooter launch India",
+    tags: ["E3", "Trion", "Electric Scooter", "New Launch", "India"],
+    relatedPosts: [],
+    featured: false,
+  },
+  {
+    id: "post-537",
+    slug: "royal-enfield-himalayan-440-launch-soon-2026",
+    title: "Royal Enfield Himalayan 440 Launch Soon?",
+    excerpt:
+      "Royal Enfield is expected to launch the Himalayan 440 soon, a more affordable, old-school alternative to the Himalayan 450, built on the Scram 440's platform with an added 6th gear.",
+    content: `<p>Royal Enfield could soon launch the <strong>Himalayan 440</strong>, a motorcycle expected to be based on the Scram 440 and positioned as a more affordable alternative to the Himalayan 450. Here's everything we know so far.</p>
+
+  <h2>The Return Of The Legend</h2>
+  <p>The Himalayan 440 is expected to launch in India around September 2026, slotting in below the existing Himalayan 450 in Royal Enfield's adventure touring lineup.</p>
+
+  <h2>Old-School With A Modern Twist</h2>
+  <p>Power is expected to come from the same 443cc air- and oil-cooled single-cylinder engine found on the Scram 440, likely producing an identical 25.4 PS and 34 Nm. It should be paired with a 6-speed gearbox — the extra gear over the older 411's 5-speed unit should help address its previous shortcomings on the highway.</p>
+  <p>Similar to the older Himalayan, this new model is expected to retain a telescopic fork and monoshock setup, along with the familiar spoke wheel combination of a 21-inch front and 17-inch rear. On the safety front, expect a similar package to the previous-gen bike — disc brakes at both ends with dual-channel ABS, switchable at the rear.</p>
+  <p>As for styling, the older Himalayan's rugged, utilitarian design was widely loved, and Royal Enfield is expected to carry that same character forward into this new model. Fans will also be hoping the brand brings back the same beloved instrument console from the 411.</p>
+
+  <h2>Why Is It Coming Back?</h2>
+  <p>The upcoming Himalayan 440 is essentially aimed at riders who want an old-school adventure bike built around a long-stroke thumper — something the Himalayan 450 doesn't quite offer. Many owners of the 411 have expressed that the Himalayan 450 feels less engaging in comparison, with too much electronic intervention for their liking. The Himalayan 440 looks to serve exactly this crowd — people wanting a classic riding experience combined with modern-day reliability and the added convenience of a 6th gear for highway cruising.</p>
+  <p>With an expected price tag of around Rs 2.5 lakh (ex-showroom), the Himalayan 440 should slot neatly between the Scram 440 and the Himalayan 450, making it an appealing choice for riders after a capable yet affordable adventure tourer without breaking the bank.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-07",
+    category: "bikes-news",
+    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a742b2c55487.png?tr=w-930",
+    featuredImageAlt: "Royal Enfield Himalayan 440 upcoming launch",
+    tags: ["Royal Enfield", "Himalayan 440", "Upcoming", "Adventure Bike", "India"],
+    relatedPosts: [],
+    featured: false,
   }
 ]
 
