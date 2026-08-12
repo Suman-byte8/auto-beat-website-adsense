@@ -1396,6 +1396,53 @@ const carNewsPosts = [
     tags: ["Tata", "Nexon", "Camo Edition", "New Launch", "India"],
     relatedPosts: [],
     featured: false,
+  },
+  {
+    id: "post-538",
+    slug: "mahindra-scorpio-n-pickup-teased-2026",
+    title: "Mahindra Scorpio N Pickup Teased: Modern Styling, More Tech, New Interior?",
+    excerpt: "Mahindra has teased the Scorpio N Pickup ahead of its Independence Day unveiling on August 14, revealing a more futuristic front end and a completely redesigned cabin over the regular Scorpio N.",
+    content: `<p>Just two days before its official unveil, Mahindra has released a fresh teaser for the <strong>Scorpio N Pickup</strong>, following up on the concept it first showcased back in 2023. With Mahindra's annual Independence Day event fast approaching, this marks the second teaser leading up to the reveal scheduled for August 14. The teaser confirms the pickup's unveiling will take place on the same day as the event. Here's what we can piece together from the latest visuals.</p>
+
+<h2>What Can Be Seen</h2>
+
+<h3>Exterior</h3>
+<p>Right away, it's clear the pickup won't simply borrow the regular Scorpio N's styling. The front end leans into a more futuristic look, featuring L-shaped LED DRLs and a stylish LED headlamp cluster. The lower bumper houses vertically stacked fog lamps, adding to the overlanding-ready appeal. While the overall shape of the front end retains some resemblance to the Scorpio N, Mahindra appears to be pushing for more visual separation between the two than initially expected.</p>
+<p>In profile, the pickup takes on a typical boxy silhouette associated with the segment, while still carrying a recognisable front-half design inherited from the Scorpio N.</p>
+<p>At the rear, the tail section strikes a boxy yet refined look, thanks to bold LED tail lamps and prominent Mahindra branding on the tailgate.</p>
+
+<h3>Interior</h3>
+<p>Inside, the Scorpio N Pickup also breaks away from its SUV sibling. The cabin gets a noticeably more modern treatment, headlined by a large vertical touchscreen that dominates the dashboard. A completely redesigned climate control panel sits just below it. The driver faces a floating digital display, likely the familiar 10.25-inch unit carried over from existing Mahindra models. Perhaps the biggest talking point, though, is the all-new steering wheel design — modern, sharp-edged, and in line with the vehicle's overall character. While the teaser doesn't reveal the rest of the cabin, expect a black-themed, leatherette-finished interior with a premium feel and reasonably good space for a family, given its dual-cab pickup layout.</p>
+
+<h2>What To Expect</h2>
+<p>Based on the regular Scorpio N, expect a similar features list — keyless entry with push-button start, dual-zone climate control, ventilated front seats, a 6-way powered driver's seat, cruise control, multiple drive modes, a wireless charger, connected car tech, a single-pane sunroof, and a Sony sound system.</p>
+<p>On safety, expect 6 airbags, ABS with EBD, Level-2 ADAS, traction control, a 540-degree camera, front and rear parking sensors, a tyre pressure monitoring system, and rain-sensing wipers. Worth noting: the Scorpio N has already scored a 5-star rating in Global NCAP crash tests, and the pickup could reasonably be expected to match this in Bharat NCAP testing as well.</p>
+
+<h2>Powertrain</h2>
+<p>The Scorpio N Pickup is expected to carry over the same engine choices as the regular Scorpio N — a 2-litre turbo-petrol and a 2.2-litre diesel — along with the option of a 4WD drivetrain for those planning to venture off the beaten path. Here's a look at the powertrain specifications currently available on the Scorpio N:</p>
+<table border="1" cellpadding="6" cellspacing="0">
+  <thead>
+    <tr><th>Engine</th><th>2.0L mStallion Turbo-Petrol</th><th>2.2L mHawk Diesel</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Power</td><td>203 PS</td><td>Up to 175 PS</td></tr>
+    <tr><td>Torque</td><td>Up to 380 Nm</td><td>Up to 400 Nm</td></tr>
+    <tr><td>Transmission</td><td>6-speed MT / 6-speed AT</td><td>6-speed MT / 6-speed AT</td></tr>
+    <tr><td>Drivetrain</td><td>RWD</td><td>RWD / 4WD</td></tr>
+  </tbody>
+</table>
+<p><em>MT: Manual Transmission, AT: Automatic Transmission (torque converter), RWD: Rear-Wheel Drive, 4WD: Four-Wheel Drive</em></p>
+
+<h2>Expected Price And Launch</h2>
+<p>The Scorpio N Pickup is expected to launch with prices starting around Rs 20 lakh onwards, putting it up against the Isuzu V-Cross and the Toyota Hilux — currently the only mass-market pickup trucks available in India.</p>`,
+    author: DEFAULT_AUTHOR,
+    date: "2026-08-12",
+    category: "cars-news",
+    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/08/scorpio_n.png",
+    featuredImageAlt: "Mahindra Scorpio N Pickup teased ahead of unveil",
+    tags: ["Mahindra", "Scorpio N", "Pickup", "Teaser", "India"],
+    relatedPosts: [],
+    featured: false,
   }
 ];
 

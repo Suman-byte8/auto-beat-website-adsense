@@ -158,6 +158,33 @@ const bikesNewsPosts = [
     relatedPosts: [],
     featured: false,
   },
+  
+  {
+  id: "post-539",
+  slug: "bajaj-pulsar-150-tft-console-25th-anniversary-2026",
+  title: "Bajaj Pulsar 150 To Get A TFT Console & More: OG Pulsar Celebrates Its 25th Anniversary",
+  excerpt:
+    "Sources indicate a new Bajaj Pulsar 150 variant with a TFT console is on the way as part of the Pulsar brand's 25th anniversary celebrations, alongside a reworked engine.",
+  content: `<p>A new variant of the <strong>Bajaj Pulsar 150</strong> is expected to launch soon with a TFT console, according to our sources. This update arrives as part of the ongoing 25th anniversary celebrations for the Pulsar brand, and it isn't just the console that's set to change — several other substantial updates are reportedly on the way too.</p>
+
+  <h2>A Brand New Console</h2>
+  <p>The Pulsar 150 is expected to get a 5-inch TFT console, the same unit found on the newer Bajaj Pulsar N160 SS. That said, it may not carry over every feature from the N160 SS — smartphone connectivity is likely to include turn-by-turn navigation rather than full Google Maps mirroring, and Wi-Fi support could be left out as well.</p>
+  <p>There also appears to be a lower-spec variant in the works, featuring an LCD screen and a single-piece seat, which was recently spotted at a dealership ahead of launch.</p>
+
+  <h2>An Updated Engine</h2>
+  <p>The new Pulsar 150 is expected to switch to an air- and oil-cooled 150cc engine, moving away from the current air-cooled-only setup. This points to some meaningful internal changes that could translate into a performance bump, though final details remain unconfirmed until the official launch.</p>
+
+  <h2>Expected Price And Launch</h2>
+  <p>The 2026 Bajaj Pulsar 150 could be priced around Rs 1.15 lakh (ex-showroom), with a launch expected soon. Once out, it will go up against rivals like the TVS Apache RTR 160 2V, Honda Unicorn, and Hero Xtreme 160R.</p>`,
+  author: DEFAULT_AUTHOR,
+  date: "2026-08-12",
+  category: "bikes-news",
+  featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a7bfb14c79f7.png?tr=w-930",
+  featuredImageAlt: "Bajaj Pulsar 150 TFT console 25th anniversary",
+  tags: ["Bajaj", "Pulsar 150", "TFT Console", "Anniversary", "Upcoming"],
+  relatedPosts: [],
+  featured: false,
+}
 ];
 
 export default bikesNewsPosts;
