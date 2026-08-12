@@ -193,6 +193,12 @@ export default function Footer() {
               >
                 Advertise
               </Link>
+              <Link
+                to="/editorial-policy"
+                className="text-sm text-gray-500 transition-colors hover:text-gray-400"
+              >
+                Editorial Policy
+              </Link>
             </div>
           </div>
         </div>

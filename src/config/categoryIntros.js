@@ -62,6 +62,10 @@ const categoryIntros = {
     intro: "India's automotive market varies significantly by state — EV subsidies, road tax rates, registration costs, and even popular vehicle preferences differ widely across regions.",
     detail: "Our regional coverage tracks state government EV incentives, local launches, city-specific road regulations, and market trends that matter to buyers in specific parts of the country.",
   },
+  "motorsport": {
+    intro: "AutoBeat.in covers the world of motorsport with a focus on what matters to Indian fans — Formula 1, MotoGP, WRC, and domestic Indian championships including the Indian National Rally Championship and Formula 4 India.",
+    detail: "Our motorsport coverage includes race reports, driver profiles, technical analysis, and updates on Indian drivers and teams competing on the global stage. We connect motorsport developments back to technology and trends that eventually reach production cars and bikes.",
+  },
 };
 
 export default categoryIntros;

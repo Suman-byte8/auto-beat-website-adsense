@@ -4,6 +4,7 @@ import JsonLd from "../components/JsonLd";
 import { AdGroup } from "../components/AdUnit";
 import { articleAdLayout } from "../config/adsConfig";
 import { getPostBySlug, categoryNames, categoryParents } from "../config/blogData";
+import { calculateReadingTime, formatReadingTime } from "../utils/readingTime";
 import {
   generateArticleSchema,
   generateBreadcrumbSchema,
@@ -45,6 +46,19 @@ export default function BlogPostPage() {
     month: "long",
     day: "numeric",
   });
+
+  const hasLastUpdated =
+    post.dateModified && post.dateModified !== post.date;
+
+  const formattedLastUpdated = hasLastUpdated
+    ? new Date(post.dateModified).toLocaleDateString("en-US", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      })
+    : null;
+
+  const readingTime = formatReadingTime(calculateReadingTime(post.content));
 
   const categoryLabel =
     categoryNames[post.category] || post.category;
@@ -195,12 +209,30 @@ export default function BlogPostPage() {
               <h1 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                 {post.title}
               </h1>
-              <div className="mt-4 flex items-center gap-4 text-sm text-gray-500">
+              <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-gray-500">
                 <span className="font-medium text-gray-700">
                   {post.author.name}
                 </span>
                 <span className="h-1 w-1 rounded-full bg-gray-300" />
                 <time dateTime={post.date}>{formattedDate}</time>
+                {hasLastUpdated && (
+                  <>
+                    <span className="h-1 w-1 rounded-full bg-gray-300" />
+                    <span className="flex items-center gap-1 text-green-700">
+                      <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                      </svg>
+                      Updated <time dateTime={post.dateModified}>{formattedLastUpdated}</time>
+                    </span>
+                  </>
+                )}
+                <span className="h-1 w-1 rounded-full bg-gray-300" />
+                <span className="flex items-center gap-1 text-gray-500">
+                  <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  {readingTime}
+                </span>
               </div>
             </header>
 
@@ -298,6 +330,18 @@ export default function BlogPostPage() {
                 <div>
                   <dt className="font-medium text-gray-700">Published</dt>
                   <dd className="text-gray-600">{formattedDate}</dd>
+                </div>
+                {hasLastUpdated && (
+                  <div>
+                    <dt className="font-medium text-gray-700">Last Updated</dt>
+                    <dd className="text-gray-600">
+                      <time dateTime={post.dateModified}>{formattedLastUpdated}</time>
+                    </dd>
+                  </div>
+                )}
+                <div>
+                  <dt className="font-medium text-gray-700">Reading Time</dt>
+                  <dd className="text-gray-600">{readingTime}</dd>
                 </div>
                 <div>
                   <dt className="font-medium text-gray-700">Author</dt>

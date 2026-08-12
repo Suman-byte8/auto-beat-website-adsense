@@ -15,6 +15,7 @@ import {
   generateBreadcrumbSchema,
 } from "../services/seoService";
 import navigationConfig from "../config/navigationConfig";
+import categoryIntros from "../config/categoryIntros";
 
 // Map URL path (without leading slash) to category slug
 const pathToCategoryMap = {
@@ -32,6 +33,7 @@ const pathToCategoryMap = {
   "insurance": "insurance",
   "accessories": "accessories",
   "regional": "regional",
+  "motorsport": "motorsport",
 };
 
 export default function BlogListPage() {
@@ -56,6 +58,9 @@ export default function BlogListPage() {
 
   // Get SEO metadata for this category
   const categoryMeta = getCategoryMetadata(currentCategory);
+
+  // Get category intro text if available
+  const categoryIntro = categoryIntros[currentCategory] || null;
 
   // Breadcrumbs
   const breadcrumbs = [{ label: "Home", path: "/" }];
@@ -117,11 +122,28 @@ export default function BlogListPage() {
         <div className="grid gap-8 lg:grid-cols-4">
           {/* Main Content */}
           <div className="lg:col-span-3">
+            {/* Category Header with Intro Block */}
             <div className="mb-8">
               <h1 className="text-3xl font-bold text-gray-900">
                 {categoryLabel}
               </h1>
-              <p className="mt-2 text-gray-600">
+
+              {/* Category Intro Block — improves content quality signals for AdSense */}
+              {categoryIntro && (
+                <div className="mt-4 rounded-xl border border-blue-100 bg-blue-50 p-5">
+                  <p className="text-base leading-relaxed text-gray-800 font-medium">
+                    {categoryIntro.intro}
+                  </p>
+                  {categoryIntro.detail && (
+                    <p className="mt-2 text-sm leading-relaxed text-gray-600">
+                      {categoryIntro.detail}
+                    </p>
+                  )}
+                </div>
+              )}
+
+              {/* Article count — placed after intro */}
+              <p className="mt-4 text-sm text-gray-500">
                 {total} {total === 1 ? "article" : "articles"} found
               </p>
             </div>

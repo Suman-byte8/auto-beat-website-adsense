@@ -1,9 +1,9 @@
 import { useState } from "react";
-import authorAvatar from "../assets/autobeat_logo.png";
+import { Link } from "react-router-dom";
 import noImage from "../assets/no-image.png";
 
 export default function AuthorBio({ author }) {
-  const [imgSrc, setImgSrc] = useState(authorAvatar);
+  const [imgSrc, setImgSrc] = useState(author.avatar || noImage);
 
   return (
     <div
@@ -24,7 +24,16 @@ export default function AuthorBio({ author }) {
         <p className="text-xs font-semibold uppercase tracking-wider text-blue-600">
           Written by
         </p>
-        <p className="mt-0.5 text-sm font-bold text-gray-900">{author.name}</p>
+        {author.url ? (
+          <Link
+            to={author.url}
+            className="mt-0.5 text-sm font-bold text-gray-900 hover:text-blue-600 transition-colors"
+          >
+            {author.name}
+          </Link>
+        ) : (
+          <p className="mt-0.5 text-sm font-bold text-gray-900">{author.name}</p>
+        )}
         {author.role && (
           <p className="text-xs text-gray-500">{author.role}</p>
         )}

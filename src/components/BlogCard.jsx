@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import LazyImage from "./LazyImage";
 import { categoryNames } from "../config/blogData";
+import { calculateReadingTime, formatReadingTime } from "../utils/readingTime";
 
 export default function BlogCard({ post, variant = "default" }) {
   const formattedDate = new Date(post.date).toLocaleDateString("en-US", {
@@ -8,6 +9,8 @@ export default function BlogCard({ post, variant = "default" }) {
     month: "long",
     day: "numeric",
   });
+
+  const readingTime = formatReadingTime(calculateReadingTime(post.content));
 
   const categoryLabel =
     categoryNames[post.category] ||
@@ -93,7 +96,11 @@ export default function BlogCard({ post, variant = "default" }) {
           <span className="text-xs font-medium text-gray-500">
             {post.author.name}
           </span>
-          <span className="text-xs text-gray-400">{formattedDate}</span>
+          <div className="flex items-center gap-2">
+            <span className="text-xs text-gray-400">{readingTime}</span>
+            <span className="text-gray-300">·</span>
+            <span className="text-xs text-gray-400">{formattedDate}</span>
+          </div>
         </div>
       </div>
     </article>

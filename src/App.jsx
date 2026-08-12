@@ -16,6 +16,7 @@ const TermsOfServicePage = lazy(() => import("./pages/TermsOfServicePage"));
 const AdvertisePage = lazy(() => import("./pages/AdvertisePage"));
 const DisclaimerPage = lazy(() => import("./pages/DisclaimerPage"));
 const CookiePolicyPage = lazy(() => import("./pages/CookiePolicyPage"));
+const EditorialPolicyPage = lazy(() => import("./pages/EditorialPolicyPage"));
 const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 
 function PageLoader() {
@@ -64,6 +65,7 @@ export default function App() {
               <Route path="/insurance" element={<BlogListPage />} />
               <Route path="/accessories" element={<BlogListPage />} />
               <Route path="/regional" element={<BlogListPage />} />
+              <Route path="/motorsport" element={<BlogListPage />} />
               {/* Blog post */}
               <Route path="/post/:slug" element={<BlogPostPage />} />
               {/* Static pages */}
@@ -76,6 +78,7 @@ export default function App() {
               <Route path="/terms-of-service" element={<TermsOfServicePage />} />
               <Route path="/disclaimer" element={<DisclaimerPage />} />
               <Route path="/cookie-policy" element={<CookiePolicyPage />} />
+              <Route path="/editorial-policy" element={<EditorialPolicyPage />} />
               {/* 404 — catch-all */}
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
