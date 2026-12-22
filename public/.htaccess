@@ -9,14 +9,22 @@ RewriteRule ^index\.html$ - [L]
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# Section hubs share their name with a folder (/cars is cars.html, /cars/news is
+# cars/news.html), so /cars/ must redirect to /cars rather than open the folder
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)/$ /$1 [L,R=301]
+
 # Remove trailing slashes
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)/$ /$1 [L,R=301]
 
-# Handle React Router — send all requests to index.html
+# Serve prerendered pages: /cars/news -> /cars/news.html, /post/<slug> -> /post/<slug>.html
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . /index.html [L]
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ /$1.html [L]
+
+# Anything else is a genuine 404 (prerendered page, noindex) — no soft-404s
+ErrorDocument 404 /404.html
 
 # ─── Security Headers ─────────────────────────────────────────────────────────
 <IfModule mod_headers.c>

@@ -15,3 +15,5 @@ thumb
 sketch
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#react
+# Server bundle used only for build-time prerendering
+dist-server

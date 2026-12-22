@@ -1,87 +1,39 @@
+// Header navigation, derived from taxonomy.js so menus never drift from routes.
+import { sections, categoriesOfSection, categoryById } from "./taxonomy";
+
+const toChild = (c) => ({ id: c.id, label: c.navLabel, path: c.path, description: c.description });
+
+// Categories with their own top-level link are left out of the section menus.
+const topLevel = new Set(["motorsport", "buying-guide"]);
+
 const navigationConfig = [
-  {
-    id: "home",
-    label: "Home",
-    path: "/",
-    hasDropdown: false,
-    children: [],
-  },
-  {
-    id: "cars",
-    label: "Cars",
-    path: "/cars/news",
+  // Cars, Bikes, EV: each opens a menu of its categories plus the hub page
+  ...sections.map((s) => ({
+    id: s.id,
+    label: s.label,
+    path: s.path,
     hasDropdown: true,
-    children: [
-      { id: "cars-news", label: "News", path: "/cars/news", description: "Latest car news and launches" },
-      { id: "cars-reviews", label: "Reviews", path: "/cars/reviews", description: "First drives and ownership reviews" },
-      { id: "cars-prices", label: "Prices", path: "/cars/prices", description: "Price updates and variants" },
-      { id: "cars-compare", label: "Compare", path: "/cars/compare", description: "Head-to-head comparisons" },
-    ],
-  },
+    tagline: s.tagline,
+    children: categoriesOfSection(s.id).filter((c) => !topLevel.has(c.id)).map(toChild),
+  })),
+  { id: "motorsport", label: "Motorsport", path: "/motorsport", hasDropdown: false, children: [] },
+  { id: "buying-guide", label: "Buying Guide", path: "/buying-guide", hasDropdown: false, children: [] },
   {
-    id: "bikes",
-    label: "Bikes",
-    path: "/bikes/news",
-    hasDropdown: true,
-    children: [
-      { id: "bikes-news", label: "News", path: "/bikes/news", description: "Latest bike news and launches" },
-      { id: "bikes-reviews", label: "Reviews", path: "/bikes/reviews", description: "Bike first drives and reviews" },
-      { id: "bikes-prices", label: "Prices", path: "/bikes/prices", description: "Bike price updates" },
-      { id: "bikes-compare", label: "Compare", path: "/bikes/compare", description: "Bike head-to-head comparisons" },
-    ],
-  },
-  {
-    id: "ev",
-    label: "EV",
-    path: "/ev/cars",
-    hasDropdown: true,
-    children: [
-      { id: "ev-cars", label: "EV Cars", path: "/ev/cars", description: "Electric car news and reviews" },
-      { id: "ev-bikes", label: "EV Bikes", path: "/ev/bikes", description: "Electric bike news and reviews" },
-    ],
-  },
-  {
-    id: "buying-guide",
-    label: "Buying Guide",
-    path: "/buying-guide",
-    hasDropdown: false,
-    children: [],
-  },
-  {
-    id: "insurance",
-    label: "Insurance",
+    id: "more",
+    label: "More",
     path: "/insurance",
-    hasDropdown: false,
-    children: [],
+    hasDropdown: true,
+    tagline: "Ownership, gear and news from your state.",
+    children: ["insurance", "accessories", "regional"].map((id) => toChild(categoryById[id])),
   },
-  {
-    id: "accessories",
-    label: "Accessories",
-    path: "/accessories",
-    hasDropdown: false,
-    children: [],
-  },
-  {
-    id: "regional",
-    label: "Regional",
-    path: "/regional",
-    hasDropdown: false,
-    children: [],
-  },
-  {
-    id: "about",
-    label: "About",
-    path: "/about",
-    hasDropdown: false,
-    children: [],
-  },
-  {
-    id: "contact",
-    label: "Contact",
-    path: "/contact",
-    hasDropdown: false,
-    children: [],
-  },
+];
+
+// Small links in the header's top bar and the mobile menu.
+export const utilityLinks = [
+  { label: "About", path: "/about" },
+  { label: "Write for Us", path: "/write-for-us" },
+  { label: "Advertise", path: "/advertise" },
+  { label: "Contact", path: "/contact" },
 ];
 
 export default navigationConfig;

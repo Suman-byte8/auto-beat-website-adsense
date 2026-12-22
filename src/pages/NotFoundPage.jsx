@@ -1,90 +1,53 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "../components/Helmet";
-
-const popularLinks = [
-  { label: "Car News", path: "/cars/news" },
-  { label: "Bike News", path: "/bikes/news" },
-  { label: "EV Cars", path: "/ev/cars" },
-  { label: "Buying Guide", path: "/buying-guide" },
-  { label: "Car Reviews", path: "/cars/reviews" },
-  { label: "Motorsport", path: "/cars/news" },
-];
+import { getRecentPosts } from "../config/blogData";
+import { categories } from "../config/taxonomy";
+import BlogCard from "../components/BlogCard";
 
 export default function NotFoundPage() {
+  const latest = getRecentPosts(null, 3);
+
   return (
     <>
       <Helmet
-        title="Page Not Found (404) - AutoBeat.in"
+        title="Page Not Found (404)"
         description="The page you are looking for could not be found. Browse our latest automotive news, reviews, and buying guides."
         noindex={true}
       />
-      <main
-        className="mx-auto flex min-h-[70vh] max-w-4xl flex-col items-center justify-center px-4 py-20 text-center sm:px-6 lg:px-8"
-        aria-label="Page not found"
-      >
-        {/* 404 Visual */}
-        <div className="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-blue-50">
-          <svg
-            className="h-12 w-12 text-blue-400"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={1.5}
-              d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-            />
-          </svg>
-        </div>
-
-        <p className="text-sm font-semibold uppercase tracking-widest text-blue-600">
-          Error 404
-        </p>
-        <h1 className="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-          Page Not Found
-        </h1>
-        <p className="mt-4 max-w-md text-base text-gray-600">
-          Sorry — we couldn't find the page you're looking for. It may have been moved, deleted,
-          or the URL might be incorrect.
-        </p>
-
-        {/* Primary CTA */}
-        <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row">
-          <Link
-            to="/"
-            className="rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
-          >
-            Go to Homepage
-          </Link>
-          <Link
-            to="/contact"
-            className="rounded-lg border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition-colors hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
-          >
-            Report a Broken Link
-          </Link>
-        </div>
-
-        {/* Popular Categories */}
-        <div className="mt-14 w-full max-w-xl">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-gray-500">
-            Browse Popular Categories
-          </h2>
-          <div className="mt-4 flex flex-wrap justify-center gap-2">
-            {popularLinks.map((link) => (
-              <Link
-                key={link.label}
-                to={link.path}
-                className="rounded-full border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm transition-colors hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700"
-              >
-                {link.label}
+      <section className="relative overflow-hidden bg-ink-950" aria-label="Page not found">
+        <div className="pointer-events-none absolute left-1/2 top-0 h-80 w-[50rem] -translate-x-1/2 rounded-full bg-brand-600/25 blur-3xl" aria-hidden />
+        <div className="relative mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32">
+          <p className="font-display text-8xl font-extrabold text-transparent [-webkit-text-stroke:2px_rgba(255,255,255,0.25)] sm:text-9xl">404</p>
+          <h1 className="mt-6 font-display text-4xl font-extrabold text-white sm:text-5xl">Wrong turn.</h1>
+          <p className="mx-auto mt-4 max-w-md text-lg text-ink-300">
+            We couldn't find that page. It may have moved, or the address may be mistyped.
+          </p>
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link to="/" className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-ink-950 transition-colors hover:bg-brand-50">
+              Go to homepage
+            </Link>
+            <Link to="/contact" className="rounded-full px-6 py-3 text-sm font-semibold text-white ring-1 ring-white/20 transition-colors hover:bg-white/10">
+              Report a broken link
+            </Link>
+          </div>
+          <div className="mt-12 flex flex-wrap justify-center gap-2">
+            {categories.slice(0, 8).map((c) => (
+              <Link key={c.id} to={c.path} className="rounded-full bg-white/5 px-4 py-2 text-sm font-medium text-white/80 ring-1 ring-white/10 transition-colors hover:bg-white/10 hover:text-white">
+                {c.label}
               </Link>
             ))}
           </div>
         </div>
-      </main>
+      </section>
+
+      {latest.length > 0 && (
+        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+          <h2 className="mb-8 font-display text-2xl font-extrabold text-ink-950">Latest stories</h2>
+          <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {latest.map((post) => <BlogCard key={post.slug} post={post} showExcerpt={false} />)}
+          </div>
+        </section>
+      )}
     </>
   );
 }

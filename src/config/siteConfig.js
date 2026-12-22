@@ -10,6 +10,8 @@ const siteConfig = {
   logo: autobeatLogo,
   logoAlt: "AutoBeat.in Logo",
   favicon: "/favicon.png",
+  // Common image for every post that has no photo of its own (public/images/)
+  defaultPostImage: "/images/placeholder.jpg",
   founded: 2026,
   locale: "en_IN",
   country: "India",

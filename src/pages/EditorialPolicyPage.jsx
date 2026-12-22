@@ -10,14 +10,14 @@ export default function EditorialPolicyPage() {
         keywords="editorial policy, content standards, autobeat, automotive journalism, India"
       />
 
-      <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold tracking-tight text-gray-900">
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <h1 className="text-4xl font-bold tracking-tight text-ink-900">
           Editorial Policy
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-gray-600">
+        <p className="mt-4 text-lg leading-relaxed text-ink-600">
           At {siteConfig.name}, we are committed to producing accurate, independent, and genuinely useful automotive content for Indian readers. This page explains how we operate, how content is produced, and how we maintain editorial integrity.
         </p>
-        <p className="mt-2 text-sm text-gray-500">
+        <p className="mt-2 text-sm text-ink-500">
           Last reviewed: June 2026
         </p>
 
@@ -87,7 +87,7 @@ export default function EditorialPolicyPage() {
           <h2>Correction Policy</h2>
           <p>
             We correct factual errors promptly when identified. If you believe an article contains incorrect information, please contact us at{" "}
-            <a href={`mailto:${siteConfig.contact.email}`} className="text-blue-600 hover:text-blue-700">
+            <a href={`mailto:${siteConfig.contact.email}`} className="text-brand-600 hover:text-brand-700">
               {siteConfig.contact.email}
             </a>{" "}
             with the article URL and the specific information you believe is incorrect. We will investigate within 48 hours and update the article if warranted, noting the correction at the base of the article.
@@ -109,11 +109,11 @@ export default function EditorialPolicyPage() {
             For editorial enquiries, corrections, press releases, or advertising proposals, please contact us:
           </p>
           <ul>
-            <li><strong>Email:</strong> <a href={`mailto:${siteConfig.contact.email}`} className="text-blue-600 hover:text-blue-700">{siteConfig.contact.email}</a></li>
+            <li><strong>Email:</strong> <a href={`mailto:${siteConfig.contact.email}`} className="text-brand-600 hover:text-brand-700">{siteConfig.contact.email}</a></li>
             <li><strong>Address:</strong> {siteConfig.contact.address}</li>
           </ul>
         </div>
-      </main>
+      </div>
     </>
   );
 }

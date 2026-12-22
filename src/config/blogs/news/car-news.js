@@ -38,8 +38,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "cars-news",
-    featuredImage:
-      "https://automobilehive.com/wp-content/uploads/2024/09/image-of-Tata-Curvv-EV-1-1024x576.jpg",
+    featuredImage: "/images/posts/tata-curvv-ev-max-range-variant-launched-may-2026.webp",
     featuredImageAlt: "Tata Curvv EV Max Range in Pristine White",
     tags: [
       "Tata Motors",
@@ -92,8 +91,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "cars-news",
-    featuredImage:
-      "https://i.pinimg.com/736x/a5/53/8e/a5538e67a88a09d27f00e099784ec896.jpg",
+    featuredImage: "/images/posts/mahindra-xev-9e-bookings-surge-first-deliveries-june-2026.webp",
     featuredImageAlt: "Mahindra XEV 9e in Everest White",
     tags: [
       "Mahindra",
@@ -149,8 +147,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "cars-news",
-    featuredImage:
-      "https://i.pinimg.com/736x/6a/be/8b/6abe8b13809cb443dc41a94ececa2087.jpg",
+    featuredImage: "/images/posts/hyundai-creta-facelift-2026-adas-level-2-standard.webp",
     featuredImageAlt: "2026 Hyundai Creta facelift in Titan Grey",
     tags: ["Hyundai", "Creta", "ADAS", "Safety", "2026 Facelift", "India"],
     relatedPosts: ["post-102", "post-104", "post-109"],
@@ -205,8 +202,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "cars-news",
-    featuredImage:
-      "https://i.pinimg.com/736x/46/2b/ae/462bae256804e50df32e618a77ccf17b.jpg",
+    featuredImage: "/images/posts/maruti-grand-vitara-strong-hybrid-price-cut-may-2026.webp",
     featuredImageAlt:
       "Maruti Suzuki Grand Vitara Strong Hybrid in Arctic White",
     tags: [
@@ -267,8 +263,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "cars-news",
-    featuredImage:
-      "https://i.pinimg.com/736x/71/6c/06/716c0691fbcb685182be9cc7ec558e83.jpg",
+    featuredImage: "/images/posts/mg-motor-india-battery-as-a-service-comet-ev.webp",
     featuredImageAlt: "MG Comet EV in Aurora Blue",
     tags: [
       "MG Motor",
@@ -330,8 +325,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "cars-news",
-    featuredImage:
-      "https://i.pinimg.com/1200x/4c/b6/c9/4cb6c9af21c1d7be87f2df807cbdbb3a.jpg",
+    featuredImage: "/images/posts/honda-elevate-ehev-mild-hybrid-testing-pune-launch-q3-2026.webp",
     featuredImageAlt: "Honda Elevate spy shot in camouflage",
     tags: [
       "Honda",
@@ -399,8 +393,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "cars-news",
-    featuredImage:
-      "https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80",
+    featuredImage: "/images/posts/global-ncap-5-star-rating-tata-nexon-facelift-2026.webp",
     featuredImageAlt: "Tata Nexon facelift in Daytona Grey during crash test",
     tags: [
       "Tata Motors",
@@ -460,8 +453,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "cars-news",
-    featuredImage:
-      "https://i.pinimg.com/736x/a8/13/64/a81364702934c37747515442588d52f4.jpg",
+    featuredImage: "/images/posts/toyota-hyryder-strong-hybrid-1-lakh-sales-milestone-india.webp",
     featuredImageAlt: "Toyota Hyryder Strong Hybrid in Enticed Red",
     tags: [
       "Toyota",
@@ -537,8 +529,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "cars-news",
-    featuredImage:
-      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80",
+    featuredImage: "/images/posts/kia-carens-facelift-2026-1-5l-turbo-petrol-engine-launch.webp",
     featuredImageAlt: "Kia Carens facelift 2026 in Gravity Grey",
     tags: ["Kia", "Carens", "Facelift", "Turbo-Petrol", "MPV", "India 2026"],
     relatedPosts: ["post-103", "post-108", "post-116"],
@@ -609,8 +600,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "cars-news",
-    featuredImage:
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+    featuredImage: "/images/posts/skoda-kushaq-adventure-edition-limited-run-1000-units.webp",
     featuredImageAlt: "Skoda Kushaq Adventure Edition in Matte Carbon Steel",
     tags: [
       "Skoda",
@@ -696,8 +686,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-01",
     category: "cars-news",
-    featuredImage:
-      "https://content.carlelo.com/media/brands/news/cover/MarutiBrezzaFacelifttoGetBiggerBootSpaceWithNewCNGSetup.webp",
+    featuredImage: "/images/posts/july-2026-car-launches-maruti-brezza-renault-kwid-nissan-tekton-mg-suv.webp",
     featuredImageAlt:
       "Upcoming car launches in India including Maruti Brezza, Renault Kwid, Nissan Tekton and MG SUV",
     tags: [
@@ -814,8 +803,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-01",
     category: "cars-news",
-    featuredImage:
-      "https://imgd.aeplcdn.com/1920x1080/n/cw/ec/139467/sierra-ev-exterior-right-front-three-quarter.jpeg?isig=0&q=80&q=80",
+    featuredImage: "/images/posts/tata-sierra-ev-2026-india-launch-range-features-price.webp",
     featuredImageAlt: "Tata Sierra EV 2026 electric SUV",
     tags: [
       "Tata Motors",
@@ -873,8 +861,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-15",
     category: "cars-news",
-    featuredImage:
-      "https://socialbuzzmedia.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-15-2026-11_53_04-AM.png",
+    featuredImage: "/images/posts/tata-sierra-ev-colour-options-variant-wise-2026.webp",
     featuredImageAlt: "Tata Sierra EV colour options lineup",
     tags: ["Tata", "Sierra EV", "Colour Options", "Electric SUV", "India"],
     relatedPosts: ["post-112"],
@@ -908,7 +895,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-17",
     category: "cars-news",
-    featuredImage: "https://gaadiwaadi.com/wp-content/uploads/2026/07/Volkswagen-ID.-Cross-EV-1260x720.jpg",
+    featuredImage: "/images/posts/volkswagen-id-cross-compact-suv-global-debut-2026.webp",
     featuredImageAlt: "Volkswagen ID. Cross compact electric SUV",
     tags: ["Volkswagen", "ID. Cross", "Electric SUV", "MEB+", "Global"],
     relatedPosts: ["post-102"],
@@ -937,15 +924,15 @@ const carNewsPosts = [
     <p>Once launched, Hyundai's new compact EV will go up against the Tata Nexon EV, Tata Punch EV, Mahindra XUV 3XO EV, and the Kia Syros EV.</p>`,
     author: DEFAULT_AUTHOR,
     date: "2026-07-17",
-    category: "ev-news",
-    featuredImage: "https://gaadiwaadi.com/wp-content/uploads/2026/04/upcoming-hyundai-compact-ev-rendered-india-1260x720.jpg",
+    category: "ev-cars",
+    featuredImage: "/images/posts/hyundai-compact-electric-suv-spied-launch-2027.webp",
     featuredImageAlt: "Hyundai compact electric SUV spied testing",
     tags: ["Hyundai", "Compact EV", "Spy Shots", "Electric SUV", "India"],
     relatedPosts: ["post-102"],
     featured: false,
   },
   {
-  id: "post-302",
+  id: "post-1305",
   slug: "maruti-suzuki-invicto-zeta-plus-hybrid-eight-seat-price-hike-2026",
   title: "Maruti Suzuki Invicto Zeta+ Hybrid 8-Seater Gets ₹25,000 Price Increase",
   excerpt:
@@ -988,8 +975,7 @@ const carNewsPosts = [
   author: DEFAULT_AUTHOR,
   date: "2026-07-15",
   category: "cars-news",
-  featuredImage:
-    "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1200&q=80",
+  featuredImage: "/images/posts/maruti-suzuki-invicto-zeta-plus-hybrid-eight-seat-price-hike-2026.webp",
   featuredImageAlt:
     "Maruti Suzuki Invicto Zeta+ Hybrid 8-seater premium MPV",
   tags: [
@@ -1004,7 +990,7 @@ const carNewsPosts = [
   featured: false,
 },
 {
-  id: "post-303",
+  id: "post-1306",
   slug: "software-ai-transforming-automotive-industry-india-future-2026",
   title: "How Software and AI Are Reshaping the Automotive Industry and Driving India's Future",
   excerpt:
@@ -1065,8 +1051,7 @@ const carNewsPosts = [
   author: DEFAULT_AUTHOR,
   date: "2026-07-15",
   category: "cars-news",
-  featuredImage:
-    "https://data.embeddedcomputing.com/uploads/resize/1256/756/external/data.embeddedcomputing.com/uploads/articles/primary_images/1682548060.jpg",
+  featuredImage: "/images/posts/software-ai-transforming-automotive-industry-india-future-2026.webp",
   featuredImageAlt:
     "Software-defined vehicle with AI-powered automotive technology visualization",
   tags: [
@@ -1092,7 +1077,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-23",
     category: "cars-news",
-    featuredImage: "https://img-cdn.publive.online/fit-in/1280x960/filters:format(webp)/afaqs/media/media_files/2026/07/22/hyundai-2026-07-22-14-51-31.png",
+    featuredImage: "/images/posts/hyundai-india-ceo-shah-rukh-khan-new-campaign-2026.webp",
     featuredImageAlt: "Hyundai India CEO Tarun Garg with Shah Rukh Khan campaign",
     tags: ["Hyundai", "Shah Rukh Khan", "Marketing", "Tarun Garg", "India"],
     relatedPosts: ["post-103", "post-109", "post-113"],
@@ -1108,7 +1093,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-22",
     category: "cars-news",
-    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/07/ChatGPT-Image-Jul-23-2026-11_53_03-AM.png",
+    featuredImage: "/images/posts/range-rover-gt-prototype-revealed-electric-coupe-suv.webp",
     featuredImageAlt: "Range Rover GT electric coupe SUV prototype",
     tags: ["Range Rover", "GT", "Electric SUV", "Prototype", "JLR"],
     relatedPosts: ["post-303", "post-516", "post-112"],
@@ -1162,7 +1147,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-26",
     category: "cars-news",
-    featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a638aeb5a66d.png?tr=w-930",
+    featuredImage: "/images/posts/2026-maruti-brezza-prices-full-variant-list.webp",
     featuredImageAlt: "2026 Maruti Suzuki Brezza pricing and variants",
     tags: ["Maruti Suzuki", "Brezza", "Pricing", "Variants", "India"],
     relatedPosts: [],
@@ -1206,7 +1191,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-08-01",
     category: "cars-news",
-    featuredImage: "https://asset.autocarindia.com/static/editor/images/20260728_194803_8bccec27.jpg",
+    featuredImage: "/images/posts/2026-toyota-hilux-launched-india-price-specs.webp",
     featuredImageAlt: "2026 Toyota Hilux pickup truck India launch",
     tags: ["Toyota", "Hilux", "Pickup Truck", "Launch", "India"],
     relatedPosts: [],
@@ -1257,7 +1242,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-08-04",
     category: "cars-news",
-    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a707b85058d5.jpg?tr=w-930",
+    featuredImage: "/images/posts/bmw-7-series-i7-facelift-pre-bookings-open-2026.webp",
     featuredImageAlt: "BMW 7 Series and i7 facelift",
     tags: ["BMW", "7 Series", "i7", "Pre-Bookings", "Facelift"],
     relatedPosts: [],
@@ -1391,7 +1376,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-08-07",
     category: "cars-news",
-    featuredImage: "https://media.zigcdn.com/media/content/2026/Aug/6a74422f65915.jpg?tr=w-930",
+    featuredImage: "/images/posts/2026-tata-nexon-camo-edition-launched-price-features.webp",
     featuredImageAlt: "2026 Tata Nexon Camo Edition",
     tags: ["Tata", "Nexon", "Camo Edition", "New Launch", "India"],
     relatedPosts: [],
@@ -1438,7 +1423,7 @@ const carNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-08-12",
     category: "cars-news",
-    featuredImage: "https://socialbuzzmedia.in/wp-content/uploads/2026/08/scorpio_n.png",
+    featuredImage: "/images/posts/mahindra-scorpio-n-pickup-teased-2026.webp",
     featuredImageAlt: "Mahindra Scorpio N Pickup teased ahead of unveil",
     tags: ["Mahindra", "Scorpio N", "Pickup", "Teaser", "India"],
     relatedPosts: [],

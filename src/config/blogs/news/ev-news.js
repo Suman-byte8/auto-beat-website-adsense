@@ -51,8 +51,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "ev-cars",
-    featuredImage:
-      "https://www.v3cars.com/media/model-imgs/1705644797-02-punch-ev-front-quater-exterior.webp",
+    featuredImage: "/images/posts/tata-punch-ev-facelift-2026-long-range-variant-launch.webp",
     featuredImageAlt: "Tata Punch EV Long Range in Pristine White",
     tags: [
       "Tata Motors",
@@ -122,8 +121,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "ev-cars",
-    featuredImage:
-      "https://media.zigcdn.com/media/content/2024/Nov/674760a5a20be.png?tr=w-930",
+    featuredImage: "/images/posts/mahindra-be6e-electric-suv-india-launch-june-2026.webp",
     featuredImageAlt: "Mahindra BE.6e in Everest White",
     tags: [
       "Mahindra",
@@ -186,8 +184,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "ev-cars",
-    featuredImage:
-      "https://tse4.mm.bing.net/th/id/OIP.btDtEQpzTaI7Y0pvjFy_KgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featuredImage: "/images/posts/hyundai-ioniq-5-india-price-reduction-may-2026.webp",
     featuredImageAlt: "Hyundai Ioniq 5 in Digital Teal Pearl",
     tags: [
       "Hyundai",
@@ -248,8 +245,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "ev-cars",
-    featuredImage:
-      "https://d2v1gjawtegg5z.cloudfront.net/uploads/files/000/769/416/original/kia_EV9_2024_asset-carousel-1.jpg?1707669965",
+    featuredImage: "/images/posts/kia-ev9-india-bookings-open-september-2026-deliveries.webp",
     featuredImageAlt: "Kia EV9 in Gravity Blue",
     tags: [
       "Kia",
@@ -320,7 +316,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "ev-cars",
-    featuredImage: "https://i.ytimg.com/vi/AahB5QziWQw/maxresdefault.jpg",
+    featuredImage: "/images/posts/byd-seal-u-dmi-plug-in-hybrid-india-launch-q4-2026.webp",
     featuredImageAlt: "BYD Seal U DM-i in Atlantis Grey",
     tags: [
       "BYD",
@@ -390,8 +386,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "ev-cars",
-    featuredImage:
-      "https://www.autohit.co.uk/wp-content/uploads/2025/10/Mercedes-EQA-2026.webp",
+    featuredImage: "/images/posts/mercedes-eqa-facelift-2026-india-launch-extended-range.webp",
     featuredImageAlt: "Mercedes-Benz EQA facelift in High-Tech Silver",
     tags: [
       "Mercedes-Benz",
@@ -460,8 +455,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "ev-cars",
-    featuredImage:
-      "https://ev-database.org/img/auto/BMW_iX1_2022/BMW_iX1_2022-15@2x.jpg",
+    featuredImage: "/images/posts/bmw-ix1-xdrive30-range-update-2026-india.webp",
     featuredImageAlt: "BMW iX1 xDrive30 in Storm Bay Metallic",
     tags: ["BMW", "iX1", "OTA Update", "Range Boost", "Electric SUV", "India"],
     relatedPosts: ["post-306", "post-308", "post-314"],
@@ -524,8 +518,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "ev-cars",
-    featuredImage:
-      "https://tse1.mm.bing.net/th?q=2026%20Audi%20Q4%20Sportback%20e-tron%20SUV%20Colors",
+    featuredImage: "/images/posts/audi-q4-sportback-e-tron-india-launch-july-2026.webp",
     featuredImageAlt: "Audi Q4 Sportback e-tron in Glacier White Metallic",
     tags: [
       "Audi",
@@ -595,8 +588,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "ev-cars",
-    featuredImage:
-      "https://imgd.aeplcdn.com/370x208/n/c9jt8hb_1873662.jpg?q=80",
+    featuredImage: "/images/posts/volvo-ex30-india-bookings-open-deliveries-august-2026.webp",
     featuredImageAlt: "Volvo EX30 in Crystal White Metallic",
     tags: [
       "Volvo",
@@ -678,8 +670,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "ev-cars",
-    featuredImage:
-      "https://th.bing.com/th/id/OIP.TS_Tc1wIq9569SFnwsyW4AHaEo?w=276&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
+    featuredImage: "/images/posts/nissan-ariya-india-testing-confirmed-2027-launch.webp",
     featuredImageAlt: "Nissan Ariya prototype in camouflage testing in India",
     tags: [
       "Nissan",
@@ -765,8 +756,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-18",
     category: "ev-cars",
-    featuredImage:
-      "https://cdn.motor1.com/images/mgl/W8YE1q/s3/skoda-elroq-sportline-2025-in-race-blau-metallic.jpg",
+    featuredImage: "/images/posts/skoda-elroq-electric-suv-india-plans-2027.webp",
     featuredImageAlt: "Skoda Elroq concept in Race Blue",
     tags: [
       "Skoda",
@@ -849,8 +839,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-17",
     category: "ev-cars",
-    featuredImage:
-      "https://images-bonnier.imgix.net/files/bil/production/VW-ID.4-GTX-test-anmeldelse-pris-raekkevidde-opladning-Bil-Magasinet-elbil-familiebil-garanti7.jpeg?auto=format",
+    featuredImage: "/images/posts/volkswagen-id4-gtx-performance-ev-india-consideration.webp",
     featuredImageAlt: "Volkswagen ID.4 GTX in Moonstone Grey",
     tags: [
       "Volkswagen",
@@ -919,8 +908,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-16",
     category: "ev-cars",
-    featuredImage:
-      "https://www.atherenergy.lk/ather-asset/images/450-dashboard-x-d.webp",
+    featuredImage: "/images/posts/ather-450x-gen4-software-update-2026-new-features.webp",
     featuredImageAlt:
       "Ather 450X Gen4 touchscreen displaying new ride mode interface",
     tags: [
@@ -1001,8 +989,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-15",
     category: "ev-bikes",
-    featuredImage:
-      "https://english.cdn.zeenews.com/sites/default/files/2021/12/30/1000901-ola-charger.jpg",
+    featuredImage: "/images/posts/ola-electric-hypercharger-network-expansion-2026.webp",
     featuredImageAlt:
       "Ola Electric Hypercharger station with multiple vehicles charging",
     tags: [
@@ -1079,8 +1066,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-14",
     category: "ev-cars",
-    featuredImage:
-      "https://tse4.mm.bing.net/th/id/OIP.4Rj3WOjh5gWkm2s9oNfIKQHaEO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featuredImage: "/images/posts/india-ev-sales-milestone-2-million-units-may-2026.webp",
     featuredImageAlt:
       "Collage of Indian EVs: two-wheelers, cars, and three-wheelers",
     tags: [
@@ -1163,8 +1149,7 @@ const evNewsPosts = [
     author: "AutoTech Insights",
     date: "2026-06-08",
     category: "ev-cars",
-    featuredImage:
-      "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=1000",
+    featuredImage: "/images/posts/india-electric-car-market-2026-analysis-range-safety-pricing.webp",
     featuredImageAlt: "Electric vehicle charging at a modern station",
     tags: [
       "Electric Vehicles",
@@ -1210,7 +1195,7 @@ const evNewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-27",
     category: "ev-cars",
-    featuredImage: "https://media.zigcdn.com/media/content/2026/Jul/6a6467db4ed75.jpg?tr=w-930",
+    featuredImage: "/images/posts/budget-vs-premium-evs-mahindra-tata-2026.webp",
     featuredImageAlt: "Mahindra BE 6 and XEV 9e premium electric SUVs",
     tags: ["Mahindra", "Tata", "Electric Vehicles", "EV Comparison", "India"],
     relatedPosts: [],

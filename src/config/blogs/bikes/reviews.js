@@ -3,7 +3,7 @@ import { DEFAULT_AUTHOR } from "../../author";
 
 const bikesReviewsPosts = [
   {
-    id: "post-520",
+    id: "post-1302",
     slug: "royal-enfield-hunter-350-long-term-review-2026",
     title: "Royal Enfield Hunter 350 Long-Term Review: 15,000 km Later — Is It Still Worth It?",
     excerpt:
@@ -34,14 +34,14 @@ const bikesReviewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-05",
     category: "bikes-reviews",
-    featuredImage: "https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=800&q=80",
+    featuredImage: "/images/posts/royal-enfield-hunter-350-long-term-review-2026.webp",
     featuredImageAlt: "Royal Enfield Hunter 350 on a mountain road",
     tags: ["Royal Enfield", "Hunter 350", "Long Term Review", "Ownership", "India 2026"],
     relatedPosts: [],
     featured: true,
   },
   {
-    id: "post-521",
+    id: "post-1303",
     slug: "yamaha-r15m-v4-first-ride-review-2026",
     title: "Yamaha R15M V4 First Ride Review: The Best Sub-₹2 Lakh Track-Focused Sportsbike?",
     excerpt:
@@ -82,7 +82,7 @@ const bikesReviewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-04-12",
     category: "bikes-reviews",
-    featuredImage: "https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=800&q=80",
+    featuredImage: "/images/posts/yamaha-r15m-v4-first-ride-review-2026.webp",
     featuredImageAlt: "Yamaha R15M V4 on a racetrack leaning into a corner",
     tags: ["Yamaha", "R15M", "Sportsbike", "First Ride", "Track Review", "India 2026"],
     relatedPosts: [],
@@ -128,14 +128,14 @@ const bikesReviewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-03-28",
     category: "bikes-reviews",
-    featuredImage: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80",
+    featuredImage: "/images/posts/honda-cb350-rs-review-highway-tourer-2026.webp",
     featuredImageAlt: "Honda CB350 RS on a winding mountain highway",
     tags: ["Honda", "CB350 RS", "Highway Tourer", "Bike Review", "350cc", "India 2026"],
     relatedPosts: [],
     featured: false,
   },
   {
-    id: "post-301",
+    id: "post-1304",
     slug: "ather-450x-overtone-series-new-colours-2027-india",
     title: "Ather 450X Overtone Series Debuts with Three New Colour Options and Faster Charging",
     excerpt:
@@ -174,8 +174,7 @@ const bikesReviewsPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-07-08",
     category: "bikes-news",
-    featuredImage:
-      "https://autonexa.com/wp-content/uploads/2020/07/42409_Ather_electric_450-2018-008.jpg",
+    featuredImage: "/images/posts/ather-450x-overtone-series-new-colours-2027-india.webp",
     featuredImageAlt:
       "2027 Ather 450X Overtone Series electric scooter in new colour options",
     tags: ["Ather", "Ather 450X", "Electric Scooter", "Overtone Series", "EV News", "2027"],

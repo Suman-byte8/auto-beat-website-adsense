@@ -1,10 +1,14 @@
+import { useMemo, useRef, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { Helmet } from "../components/Helmet";
 import JsonLd from "../components/JsonLd";
 import { AdGroup } from "../components/AdUnit";
 import { articleAdLayout } from "../config/adsConfig";
-import { getPostBySlug, categoryNames, categoryParents } from "../config/blogData";
+import { getPostBySlug, getRecentPosts } from "../config/blogData";
+import { getCategory, getSection } from "../config/taxonomy";
 import { calculateReadingTime, formatReadingTime } from "../utils/readingTime";
+import { formatDate } from "../utils/format";
+import { prepareArticle } from "../utils/article";
 import {
   generateArticleSchema,
   generateBreadcrumbSchema,
@@ -14,111 +18,57 @@ import {
 import AuthorBio from "../components/AuthorBio";
 import RelatedPosts from "../components/RelatedPosts";
 import LazyImage from "../components/LazyImage";
-import MuiTableRenderer from "../components/MuiTableRenderer";
-import XIcon from '@mui/icons-material/X';
-import FacebookIcon from '@mui/icons-material/Facebook';
-import WhatsAppIcon from '@mui/icons-material/WhatsApp';
-import EmailIcon from '@mui/icons-material/Email';
+import ArticleBody from "../components/ArticleBody";
+import Breadcrumbs from "../components/Breadcrumbs";
+import ShareButtons from "../components/ShareButtons";
+import ReadingProgress from "../components/ReadingProgress";
+import TableOfContents from "../components/TableOfContents";
+import BlogCard, { CategoryLabel } from "../components/BlogCard";
+import { ClockIcon, RefreshIcon } from "../components/Icons";
+import imageCredits from "../config/imageCredits.json";
+import noImage from "../assets/no-image.png";
+import NotFoundPage from "./NotFoundPage";
+
+function Avatar({ author }) {
+  const [src, setSrc] = useState(author.avatar || noImage);
+  return (
+    <img src={src} alt="" onError={() => setSrc(noImage)} className="h-11 w-11 shrink-0 rounded-full bg-ink-100 object-cover ring-2 ring-white shadow" loading="lazy" />
+  );
+}
 
 export default function BlogPostPage() {
   const { slug } = useParams();
   const post = getPostBySlug(slug || "");
+  const articleRef = useRef(null);
+  const prepared = useMemo(() => prepareArticle(post?.content || ""), [post]);
 
-  if (!post) {
-    return (
-      <main className="mx-auto max-w-4xl px-4 py-20 text-center sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-gray-900">Post Not Found</h1>
-        <p className="mt-4 text-gray-600">
-          The article you're looking for doesn't exist or has been moved.
-        </p>
-        <Link
-          to="/"
-          className="mt-6 inline-block rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-700 transition-colors"
-        >
-          Back to Home
-        </Link>
-      </main>
-    );
-  }
+  if (!post) return <NotFoundPage />;
 
-  const formattedDate = new Date(post.date).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
-
-  const hasLastUpdated =
-    post.dateModified && post.dateModified !== post.date;
-
-  const formattedLastUpdated = hasLastUpdated
-    ? new Date(post.dateModified).toLocaleDateString("en-US", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      })
-    : null;
-
+  const formattedDate = formatDate(post.date, "long");
+  const hasLastUpdated = post.dateModified && post.dateModified !== post.date;
+  const formattedLastUpdated = hasLastUpdated ? formatDate(post.dateModified, "long") : null;
   const readingTime = formatReadingTime(calculateReadingTime(post.content));
+  const imageCredit = imageCredits[post.slug];
 
-  const categoryLabel =
-    categoryNames[post.category] || post.category;
-  const parentCategory = categoryParents[post.category];
+  const category = getCategory(post.category);
+  const section = getSection(category?.section);
 
-  // Map category IDs to their valid URL paths
-  const categoryToPaths = {
-    "cars-news": "/cars/news",
-    "cars-reviews": "/cars/reviews",
-    "cars-prices": "/cars/prices",
-    "cars-compare": "/cars/compare",
-    "bikes-news": "/bikes/news",
-    "bikes-reviews": "/bikes/reviews",
-    "bikes-prices": "/bikes/prices",
-    "bikes-compare": "/bikes/compare",
-    "ev-cars": "/ev/cars",
-    "ev-bikes": "/ev/bikes",
-    "buying-guide": "/buying-guide",
-    "insurance": "/insurance",
-    "accessories": "/accessories",
-    "regional": "/regional",
-    "motorsport": "/cars/news",
-  };
-
-  const parentCategoryPaths = {
-    cars: "/cars/news",
-    bikes: "/bikes/news",
-    ev: "/ev/cars",
-  };
-
-  const breadcrumbs = [
-    { label: "Home", path: "/" },
-  ];
-  if (parentCategory) {
-    breadcrumbs.push({
-      label: parentCategory.charAt(0).toUpperCase() + parentCategory.slice(1),
-      path: parentCategoryPaths[parentCategory] || `/${parentCategory}`,
-    });
-  }
-  breadcrumbs.push({
-    label: categoryLabel,
-    path: categoryToPaths[post.category] || `/${post.category}`,
-  });
+  const breadcrumbs = [{ label: "Home", path: "/" }];
+  if (section) breadcrumbs.push({ label: section.label, path: section.path });
+  breadcrumbs.push({ label: category?.label || post.category, path: category?.path || "/" });
   breadcrumbs.push({ label: post.title, path: "" });
 
-  // Generate structured data schemas
   const articleSchema = generateArticleSchema(post, {
     isNewsArticle: post.category.includes("news"),
     isReview: post.category.includes("review"),
   });
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
 
-  // Split content at paragraph markers to insert ads
-  const paragraphs = post.content.split(/(?<=<\/p>)/g);
+  // Split content at paragraph markers to insert ads (same positions as before the redesign)
+  const paragraphs = prepared.html.split(/(?<=<\/p>)/g);
   const chunks = [];
-
   paragraphs.forEach((para, index) => {
     chunks.push({ type: "content", content: para });
-
-    // Insert ads at strategic positions
     if (index === 1) {
       // After first paragraph: Medium Rectangle
       chunks.push({ type: "ad", adId: articleAdLayout[2] });
@@ -129,274 +79,168 @@ export default function BlogPostPage() {
     }
   });
 
-  const shareUrl = window.location.href;
-  const shareTitle = post.title;
+  const shareUrl = getFullUrl(`/post/${post.slug}`);
+  const latest = getRecentPosts(post.slug, 4);
 
   return (
     <>
       <Helmet
         title={post.title}
         description={post.excerpt}
-        ogImage={post.featuredImage}
+        ogImage={post.featuredImage?.startsWith("/") ? getFullUrl(post.featuredImage) : post.featuredImage}
         ogType="article"
         author={post.author.name}
         publishedDate={formatDateForSchema(post.date)}
         modifiedDate={formatDateForSchema(post.dateModified || post.date)}
         keywords={post.tags.slice(0, 5).join(", ")}
       />
-
       <JsonLd schemas={[articleSchema, breadcrumbSchema]} />
+      <ReadingProgress targetRef={articleRef} />
 
-      {/* Ad: Top Banner (desktop) + Mobile Banner */}
-      <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">
-        <AdGroup adIds={[articleAdLayout[0], articleAdLayout[1]]} />
-      </div>
+      <article ref={articleRef} className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-10 lg:px-8">
+        <Breadcrumbs items={breadcrumbs} />
 
-      <article className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        {/* Breadcrumbs */}
-        <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-gray-500">
-          {breadcrumbs.map((crumb, i) => (
-            <span key={crumb.label} className="flex items-center gap-2">
-              {i > 0 && (
-                <svg
-                  className="h-4 w-4 flex-shrink-0 text-gray-400"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M9 5l7 7-7 7"
-                  />
-                </svg>
-              )}
-              {crumb.path ? (
-                <Link
-                  to={crumb.path}
-                  className="transition-colors hover:text-blue-600"
-                >
-                  {crumb.label}
-                </Link>
-              ) : (
-                <span className="font-medium text-gray-900 line-clamp-1">
-                  {crumb.label}
-                </span>
-              )}
-            </span>
-          ))}
-        </nav>
+        {/* Article header */}
+        <header className="mt-8 max-w-4xl">
+          <CategoryLabel category={post.category} link />
+          <h1 className="mt-4 font-display text-[2rem] font-extrabold leading-[1.1] text-ink-950 text-balance sm:text-5xl lg:text-[3.4rem]">
+            {post.title}
+          </h1>
+          {post.excerpt && <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-600 sm:text-xl">{post.excerpt}</p>}
 
-        <div className="grid gap-8 lg:grid-cols-4">
-          {/* Main Article */}
-          <div className="lg:col-span-3">
-            {/* Article Header */}
-            <header className="mb-8">
-              <div className="flex flex-wrap items-center gap-2 mb-3">
-                <span className="rounded-full bg-blue-600 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
-                  {categoryLabel}
-                </span>
-                {post.tags.slice(0, 3).map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-600"
-                  >
-                    {tag}
-                  </span>
-                ))}
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-5 border-y border-ink-100 py-5">
+            <div className="flex items-center gap-3">
+              <Avatar author={post.author} />
+              <div className="text-sm">
+                <p className="font-semibold text-ink-950">
+                  By{" "}
+                  {post.author.url ? (
+                    <Link to={post.author.url} className="hover:text-brand-700">{post.author.name}</Link>
+                  ) : (
+                    post.author.name
+                  )}
+                </p>
+                <p className="mt-0.5 flex flex-wrap items-center gap-x-2 text-ink-500">
+                  <time dateTime={post.date}>{formattedDate}</time>
+                  <span aria-hidden>·</span>
+                  <span className="inline-flex items-center gap-1"><ClockIcon className="h-3.5 w-3.5" />{readingTime}</span>
+                  {hasLastUpdated && (
+                    <>
+                      <span aria-hidden>·</span>
+                      <span className="inline-flex items-center gap-1 text-emerald-700">
+                        <RefreshIcon className="h-3.5 w-3.5" />
+                        Updated <time dateTime={post.dateModified}>{formattedLastUpdated}</time>
+                      </span>
+                    </>
+                  )}
+                </p>
               </div>
-              <h1 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                {post.title}
-              </h1>
-              <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-gray-500">
-                <span className="font-medium text-gray-700">
-                  {post.author.name}
-                </span>
-                <span className="h-1 w-1 rounded-full bg-gray-300" />
-                <time dateTime={post.date}>{formattedDate}</time>
-                {hasLastUpdated && (
-                  <>
-                    <span className="h-1 w-1 rounded-full bg-gray-300" />
-                    <span className="flex items-center gap-1 text-green-700">
-                      <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-                      </svg>
-                      Updated <time dateTime={post.dateModified}>{formattedLastUpdated}</time>
-                    </span>
-                  </>
-                )}
-                <span className="h-1 w-1 rounded-full bg-gray-300" />
-                <span className="flex items-center gap-1 text-gray-500">
-                  <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                  {readingTime}
-                </span>
-              </div>
-            </header>
-
-            {/* Featured Image */}
-            <div className="mb-8 overflow-hidden rounded-xl">
-              <LazyImage
-                src={post.featuredImage}
-                alt={post.featuredImageAlt}
-                className="aspect-[16/9] w-full"
-              />
             </div>
+            <ShareButtons url={shareUrl} title={post.title} />
+          </div>
+        </header>
 
-            {/* Article Content with Embedded Ads */}
-            <div className="prose prose-lg max-w-none">
+        {/* Featured image (with licence attribution for Wikimedia Commons photos) */}
+        <figure className="mt-8">
+          <LazyImage
+            src={post.featuredImage}
+            alt={post.featuredImageAlt}
+            className="aspect-[16/9] w-full rounded-2xl shadow-xl shadow-ink-950/10"
+            eager
+          />
+          {imageCredit && (
+            <figcaption className="mt-3 text-xs text-ink-500">
+              {imageCredit.caption ? `${imageCredit.caption}. Photo: ` : "Representative photo: "}
+              <a href={imageCredit.page} target="_blank" rel="noopener noreferrer" className="underline decoration-ink-200 underline-offset-2 hover:text-brand-700">
+                {imageCredit.author}
+              </a>{" "}
+              / Wikimedia Commons,{" "}
+              {imageCredit.licenseUrl ? (
+                <a href={imageCredit.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline decoration-ink-200 underline-offset-2 hover:text-brand-700">
+                  {imageCredit.license}
+                </a>
+              ) : (
+                imageCredit.license
+              )}
+            </figcaption>
+          )}
+        </figure>
+
+        <div className="mt-12 grid gap-12 lg:grid-cols-12">
+          {/* Body */}
+          <div className="min-w-0 lg:col-span-8">
+            <TableOfContents headings={prepared.headings} collapsible className="mb-10 lg:hidden" />
+
+            <div className="prose article-body max-w-[46rem]">
               {chunks.map((chunk, i) => {
                 if (chunk.type === "ad") {
-                  if (chunk.adId === "mid-content-group") {
-                    return (
-                      <div key={`ad-${i}`} className="my-8 not-prose">
-                        <AdGroup
-                          adIds={[
-                            articleAdLayout[3],
-                            articleAdLayout[4],
-                            articleAdLayout[5],
-                          ]}
-                        />
-                      </div>
-                    );
-                  }
+                  const ids = chunk.adId === "mid-content-group"
+                    ? [articleAdLayout[3], articleAdLayout[4], articleAdLayout[5]]
+                    : [chunk.adId];
                   return (
-                    <div key={`ad-${i}`} className="my-8 not-prose">
-                      <AdGroup adIds={[chunk.adId]} />
+                    <div key={`ad-${i}`} className="not-prose my-10 font-sans">
+                      <AdGroup adIds={ids} />
                     </div>
                   );
                 }
                 return (
-                  <div key={`content-${i}`} className="prose-table-container overflow-x-auto">
-                    <MuiTableRenderer htmlContent={chunk.content || ""} />
+                  <div key={`content-${i}`}>
+                    <ArticleBody html={chunk.content} />
                   </div>
                 );
               })}
             </div>
 
-            {/* Tags */}
-            <div className="mt-8 flex flex-wrap items-center gap-2 border-t border-gray-200 pt-6">
-              {post.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border border-gray-300 px-3 py-1 text-xs font-medium text-gray-600"
-                >
-                  #{tag}
-                </span>
-              ))}
+            {/* Tags + share */}
+            <div className="mt-12 flex flex-col gap-6 border-t border-ink-100 pt-8 sm:flex-row sm:items-start sm:justify-between">
+              {post.tags.length > 0 && (
+                <ul className="flex flex-wrap gap-2" aria-label="Tags">
+                  {post.tags.map((tag) => (
+                    <li key={tag} className="rounded-full bg-ink-50 px-3 py-1 text-xs font-semibold text-ink-600 ring-1 ring-ink-100">
+                      #{tag}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <ShareButtons url={shareUrl} title={post.title} className="shrink-0" />
             </div>
 
-            {/* Author Bio */}
-            <div className="mt-8">
+            <div className="mt-10">
               <AuthorBio author={post.author} />
             </div>
 
             {/* Ad: Before Footer */}
-            <div className="my-8">
+            <div className="my-12">
               <AdGroup adIds={[articleAdLayout[7]]} />
             </div>
-
-            {/* Related Posts */}
-            <RelatedPosts post={post} />
           </div>
 
           {/* Sidebar */}
-          <aside className="space-y-6">
-            {/* Ad: Rectangle */}
-            <AdGroup adIds={[articleAdLayout[2]]} />
-
+          <aside className="lg:col-span-4">
             {/* Ad: Skyscraper (desktop) */}
             <AdGroup adIds={[articleAdLayout[6]]} />
 
-            {/* Article Info Widget */}
-            <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-              <h3 className="mb-3 text-sm font-semibold uppercase tracking-wider text-gray-500">
-                Article Info
-              </h3>
-              <dl className="space-y-3 text-sm">
-                <div>
-                  <dt className="font-medium text-gray-700">Category</dt>
-                  <dd>
-                    <Link
-                      to={`/category/${post.category}`}
-                      className="text-blue-600 hover:text-blue-700"
-                    >
-                      {categoryLabel}
-                    </Link>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="font-medium text-gray-700">Published</dt>
-                  <dd className="text-gray-600">{formattedDate}</dd>
-                </div>
-                {hasLastUpdated && (
-                  <div>
-                    <dt className="font-medium text-gray-700">Last Updated</dt>
-                    <dd className="text-gray-600">
-                      <time dateTime={post.dateModified}>{formattedLastUpdated}</time>
-                    </dd>
+            <div className="space-y-10 lg:sticky lg:top-28 lg:mt-10">
+              <TableOfContents headings={prepared.headings} className="hidden lg:block" />
+
+              {latest.length > 0 && (
+                <div className="hidden lg:block">
+                  <p className="mb-5 border-b border-ink-100 pb-3 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-ink-400">Latest on AutoBeat</p>
+                  <div className="space-y-5">
+                    {latest.map((p) => (
+                      <BlogCard key={p.slug} post={p} variant="compact" />
+                    ))}
                   </div>
-                )}
-                <div>
-                  <dt className="font-medium text-gray-700">Reading Time</dt>
-                  <dd className="text-gray-600">{readingTime}</dd>
                 </div>
-                <div>
-                  <dt className="font-medium text-gray-700">Author</dt>
-                  <dd className="text-gray-600">{post.author.name}</dd>
-                </div>
-              </dl>
+              )}
             </div>
-
-            {/* Share Widget */}
-            <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-              <h3 className="mb-4 text-xs font-bold uppercase tracking-widest text-gray-400">
-                Share This Post
-              </h3>
-              <div className="flex flex-wrap gap-3">
-                {/* X (formerly Twitter) */}
-                <button
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-black text-white transition-all hover:scale-110 hover:shadow-lg"
-                  aria-label="Share on X"
-                  onClick={() => window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareTitle)}`, '_blank')}
-                >
-                  <XIcon fontSize="small" />
-                </button>
-
-                {/* Facebook */}
-                <button
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1877F2] text-white transition-all hover:scale-110 hover:shadow-lg"
-                  aria-label="Share on Facebook"
-                  onClick={() => window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`, '_blank')}
-                >
-                  <FacebookIcon fontSize="small" />
-                </button>
-
-                {/* WhatsApp */}
-                <button
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-[#25D366] text-white transition-all hover:scale-110 hover:shadow-lg"
-                  aria-label="Share on WhatsApp"
-                  onClick={() => window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(shareTitle + " " + shareUrl)}`, '_blank')}
-                >
-                  <WhatsAppIcon fontSize="small" />
-                </button>
-
-                {/* Email */}
-                <button
-                  className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-500 text-white transition-all hover:scale-110 hover:shadow-lg hover:bg-gray-600"
-                  aria-label="Share via Email"
-                  onClick={() => window.location.href = `mailto:?subject=${encodeURIComponent(shareTitle)}&body=${encodeURIComponent("Check out this article: " + shareUrl)}`}
-                >
-                  <EmailIcon fontSize="small" />
-                </button>
-              </div>
-            </div>
-            
           </aside>
         </div>
       </article>
+
+      <div className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+        <RelatedPosts post={post} />
+      </div>
     </>
   );
 }

@@ -105,9 +105,7 @@ export function generateArticleSchema(post, options = {}) {
     description: post.excerpt,
     image: {
       "@type": "ImageObject",
-      url: post.featuredImage,
-      width: 1200,
-      height: 630,
+      url: post.featuredImage.startsWith("/") ? getFullUrl(post.featuredImage) : post.featuredImage,
       alt: post.featuredImageAlt,
     },
     datePublished: post.date,
