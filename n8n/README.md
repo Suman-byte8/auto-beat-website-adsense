@@ -67,7 +67,7 @@ node's note also says which one it needs.
 All settings are in the **Config** node.
 
 - `openaiModel`: set this to a chat model your OpenAI account can use.
-  The default is `gpt-5-mini`.
+  The default is `gpt-6.1-terra` (OpenAI retired `gpt-5-mini` on 11 Dec 2026).
 - `claudeModel` (`claude-opus-5-5`) and `claudeEffort` (`medium`): the writer
   model and how much it thinks. `high` gives better articles but runs slower
   and costs more.
