@@ -1,6 +1,97 @@
 @import "tailwindcss";
 
-/* Ad Unit Styles - Prevent layout shift */
+/* ─── Design tokens ──────────────────────────────────────────────────────────
+   brand = the electric blue of the AutoBeat logo
+   ink   = the deep navy of the logo, used for dark surfaces and headings     */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-200: #bcdbff;
+  --color-brand-300: #8ec5ff;
+  --color-brand-400: #59a5fb;
+  --color-brand-500: #3385f6;
+  --color-brand-600: #1d68eb;
+  --color-brand-700: #1653d8;
+  --color-brand-800: #1844af;
+  --color-brand-900: #1a3d8a;
+  --color-brand-950: #152754;
+
+  --color-ink-50: #f5f7fb;
+  --color-ink-100: #e8ecf4;
+  --color-ink-200: #cdd5e4;
+  --color-ink-300: #a3b0c8;
+  --color-ink-400: #7182a3;
+  --color-ink-500: #4f6086;
+  --color-ink-600: #3a4a6e;
+  --color-ink-700: #2a3858;
+  --color-ink-800: #182340;
+  --color-ink-900: #0f172e;
+  --color-ink-950: #080d1c;
+
+  --animate-marquee: marquee 60s linear infinite;
+  --animate-fade-in: fade-in 0.2s ease-out both;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink-900;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+
+  ::selection {
+    @apply bg-brand-100 text-ink-950;
+  }
+
+  /* Headings targeted by the table of contents should clear the sticky header */
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* Better focus styles */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-brand-500;
+}
+
+/* Skip link: hidden until focused by keyboard users */
+.skip-nav {
+  @apply sr-only;
+}
+.skip-nav:focus {
+  @apply not-sr-only fixed left-4 top-4 z-[100] rounded-lg bg-ink-950 px-4 py-2 text-sm font-semibold text-white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-marquee { animation: none; }
+}
+
+/* ─── Ad Unit Styles - Prevent layout shift ─────────────────────────────── */
 .ad-unit {
   min-height: 0;
   transition: opacity 0.2s ease-in-out;
@@ -27,68 +118,108 @@
   }
 }
 
-/* Prose styles for article content */
+/* ─── Long-form text (static pages + articles) ──────────────────────────── */
+.prose {
+  @apply text-ink-700;
+}
+
 .prose h2 {
-  @apply mt-8 mb-4 text-2xl font-bold text-gray-900;
+  @apply mt-12 mb-4 text-2xl font-bold text-ink-950 sm:text-[1.7rem] sm:leading-tight;
 }
 
 .prose h3 {
-  @apply mt-6 mb-3 text-xl font-semibold text-gray-900;
+  @apply mt-8 mb-3 text-xl font-semibold text-ink-950;
+}
+
+.prose h4 {
+  @apply mt-6 mb-2 text-lg font-semibold text-ink-950;
 }
 
 .prose p {
-  @apply mb-4 leading-relaxed text-gray-700;
+  @apply mb-5 leading-relaxed;
+}
+
+.prose a {
+  @apply font-medium text-brand-700 underline decoration-brand-300 decoration-2 underline-offset-4 transition-colors hover:text-brand-800 hover:decoration-brand-600;
 }
 
 .prose ul,
 .prose ol {
-  @apply mb-4 pl-6;
+  @apply mb-6 space-y-2 pl-6;
 }
 
 .prose ul {
-  @apply list-disc;
+  @apply list-disc marker:text-brand-500;
 }
 
 .prose ol {
-  @apply list-decimal;
+  @apply list-decimal marker:font-semibold marker:text-ink-400;
 }
 
 .prose li {
-  @apply mb-1;
+  @apply pl-1 leading-relaxed;
 }
 
 .prose strong {
-  @apply font-semibold text-gray-900;
+  @apply font-semibold text-ink-950;
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
+.prose blockquote {
+  @apply my-8 border-l-4 border-brand-500 pl-5 text-lg italic text-ink-800;
 }
 
-/* Better focus styles */
-*:focus-visible {
-  @apply outline-2 outline-offset-2 outline-blue-500;
+.prose hr {
+  @apply my-10 border-ink-100;
 }
 
-/* Line clamp utility */
-.line-clamp-1 {
-  display: -webkit-box;
-  -webkit-line-clamp: 1;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.prose img {
+  @apply my-8 rounded-xl;
 }
 
-.line-clamp-2 {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.prose .table-wrap {
+  @apply my-8 overflow-x-auto rounded-xl border border-ink-100 shadow-sm;
 }
 
-.line-clamp-3 {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.prose table {
+  @apply w-full border-collapse font-sans text-sm;
+}
+
+.prose thead {
+  @apply bg-ink-950 text-left text-white;
+}
+
+.prose th {
+  @apply px-4 py-3 font-semibold whitespace-nowrap;
+}
+
+.prose td {
+  @apply border-t border-ink-100 px-4 py-3 align-top text-ink-700;
+}
+
+.prose tbody tr:nth-child(even) {
+  @apply bg-ink-50/70;
+}
+
+/* Article body: serif text at a comfortable reading measure */
+.article-body {
+  @apply font-serif text-[1.125rem] leading-[1.8] text-ink-800 sm:text-[1.1875rem];
+}
+
+.article-body > div:first-child > p:first-of-type {
+  @apply text-[1.2rem] text-ink-900 sm:text-[1.3rem];
+}
+
+.article-body h2,
+.article-body h3,
+.article-body h4,
+.article-body li::marker {
+  @apply font-display;
+}
+
+/* Hide scrollbars on horizontal chip / ticker rows while keeping them scrollable */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

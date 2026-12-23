@@ -11,11 +11,11 @@ export default function PrivacyPolicyPage() {
         keywords="privacy policy, data protection, user information, cookie policy"
         noindex={false}
       />
-      <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-gray-900">Privacy Policy</h1>
-        <p className="mt-2 text-sm text-gray-500">Last updated: June 1, 2026</p>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <h1 className="text-4xl font-bold text-ink-900">Privacy Policy</h1>
+        <p className="mt-2 text-sm text-ink-500">Last updated: June 1, 2026</p>
 
-        <div className="prose prose-lg mt-8 max-w-none text-gray-700">
+        <div className="prose prose-lg mt-8 max-w-none text-ink-700">
 
           <p>
             Welcome to <strong>{siteConfig.name}</strong> ("we", "our", or "us"), operated by{" "}
@@ -30,7 +30,7 @@ export default function PrivacyPolicyPage() {
             use our website.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">1. Information We Collect</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">1. Information We Collect</h2>
           <p>We may collect information about you in various ways:</p>
           <ul className="mt-3 list-disc space-y-2 pl-6">
             <li><strong>Personal Data:</strong> Name, email address, and other contact details you voluntarily provide via our contact or newsletter forms.</li>
@@ -39,7 +39,7 @@ export default function PrivacyPolicyPage() {
             <li><strong>Device Information:</strong> IP address, browser type, device type, and operating system — used for analytics and security purposes.</li>
           </ul>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">2. How We Use Your Information</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">2. How We Use Your Information</h2>
           <p>We use the information we collect to:</p>
           <ul className="mt-3 list-disc space-y-2 pl-6">
             <li>Operate, maintain, and improve our website and content quality.</li>
@@ -50,7 +50,7 @@ export default function PrivacyPolicyPage() {
             <li>Comply with applicable legal obligations.</li>
           </ul>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">3. Sharing of Information</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">3. Sharing of Information</h2>
           <p>We do not sell or rent your personal information to third parties. We may share information with:</p>
           <ul className="mt-3 list-disc space-y-2 pl-6">
             <li><strong>Service Providers:</strong> Trusted third parties who assist in operating our website (e.g., hosting providers, analytics platforms, and email service providers).</li>
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
             <li><strong>Legal Requirements:</strong> If required by law, court order, or to protect the rights and safety of {siteConfig.name} and its users.</li>
           </ul>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">4. Third-Party Advertising (Google AdSense)</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">4. Third-Party Advertising (Google AdSense)</h2>
           <p>
             We use <strong>Google AdSense</strong> to display advertisements on our website. Google AdSense uses
             cookies and web beacons to serve ads based on a user's prior visits to our website and other websites
@@ -70,7 +70,7 @@ export default function PrivacyPolicyPage() {
               href="https://www.google.com/settings/ads"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:underline"
+              className="text-brand-600 hover:underline"
             >
               Google Ads Settings
             </a>{" "}
@@ -79,7 +79,7 @@ export default function PrivacyPolicyPage() {
               href="https://optout.aboutads.info/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:underline"
+              className="text-brand-600 hover:underline"
             >
               aboutads.info
             </a>
@@ -88,7 +88,7 @@ export default function PrivacyPolicyPage() {
               href="https://tools.google.com/dlpage/gaoptout"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:underline"
+              className="text-brand-600 hover:underline"
             >
               Google Analytics Opt-out Browser Add-on
             </a>
@@ -100,7 +100,7 @@ export default function PrivacyPolicyPage() {
             users based on their visit to our website and/or other sites on the Internet.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">5. Cookies Policy</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">5. Cookies Policy</h2>
           <p>
             We use cookies and similar tracking technologies to track activity on our website and hold certain
             information. Types of cookies we use:
@@ -117,13 +117,13 @@ export default function PrivacyPolicyPage() {
           </p>
           <p className="mt-3">
             For more information about the cookies we use, please see our{" "}
-            <Link to="/cookie-policy" className="text-blue-600 hover:underline">
+            <Link to="/cookie-policy" className="text-brand-600 hover:underline">
               Cookie Policy
             </Link>
             .
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">6. Google Analytics</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">6. Google Analytics</h2>
           <p>
             We use Google Analytics (GA4) to understand how visitors engage with our website. Google Analytics
             collects anonymized data such as pages visited, time on site, and traffic sources. This data is
@@ -131,7 +131,7 @@ export default function PrivacyPolicyPage() {
             personally identify individual users.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">7. Data Retention</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">7. Data Retention</h2>
           <p>
             We retain your personal data only for as long as necessary to fulfill the purposes outlined in
             this policy, or as required by applicable law. Newsletter subscribers may unsubscribe at any
@@ -139,7 +139,7 @@ export default function PrivacyPolicyPage() {
             standard retention policies.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">8. Your Rights</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">8. Your Rights</h2>
           <p>Depending on your location, you may have the right to:</p>
           <ul className="mt-3 list-disc space-y-2 pl-6">
             <li>Access the personal data we hold about you.</li>
@@ -152,7 +152,7 @@ export default function PrivacyPolicyPage() {
             To exercise these rights, please contact us at the details provided in Section 10 below.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">9. Security</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">9. Security</h2>
           <p>
             We implement reasonable technical and organizational security measures to protect your
             information from unauthorized access, disclosure, alteration, or destruction. However, no
@@ -161,7 +161,7 @@ export default function PrivacyPolicyPage() {
             guarantee its absolute security.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">10. Contact Us</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">10. Contact Us</h2>
           <p>
             If you have questions, concerns, or requests regarding this Privacy Policy, please contact us:
           </p>
@@ -169,14 +169,14 @@ export default function PrivacyPolicyPage() {
             <li><strong>Website:</strong> {siteConfig.name} (autobeat.in)</li>
             <li>
               <strong>Email:</strong>{" "}
-              <a href={`mailto:${siteConfig.contact.email}`} className="text-blue-600 hover:underline">
+              <a href={`mailto:${siteConfig.contact.email}`} className="text-brand-600 hover:underline">
                 {siteConfig.contact.email}
               </a>
             </li>
             <li><strong>Address:</strong> {siteConfig.contact.address}</li>
           </ul>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">11. Changes to This Policy</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">11. Changes to This Policy</h2>
           <p>
             We may update this Privacy Policy from time to time to reflect changes in our practices or
             for other operational, legal, or regulatory reasons. Changes will be posted on this page with
@@ -184,7 +184,7 @@ export default function PrivacyPolicyPage() {
             use of the website after changes are posted constitutes your acceptance of the revised policy.
           </p>
         </div>
-      </main>
+      </div>
     </>
   );
 }

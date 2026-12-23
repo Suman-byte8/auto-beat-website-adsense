@@ -10,17 +10,17 @@ export default function AdvertisePage() {
         description={`Reach India's passionate automotive audience. Learn about advertising opportunities on ${siteConfig.name}.`}
         keywords="advertise, advertising opportunities, automotive marketing, sponsored content"
       />
-      <main className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
 
         {/* Hero */}
-        <div className="rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-700 px-8 py-12 text-center text-white">
+        <div className="rounded-2xl bg-gradient-to-br from-brand-600 to-indigo-700 px-8 py-12 text-center text-white">
           <h1 className="text-4xl font-bold">Advertise with {siteConfig.name}</h1>
-          <p className="mt-4 text-lg text-blue-100">
+          <p className="mt-4 text-lg text-brand-100">
             Reach India's most engaged automotive audience — car enthusiasts, bike riders, and EV early adopters.
           </p>
           <Link
             to="/contact"
-            className="mt-8 inline-block rounded-lg bg-white px-8 py-3 text-sm font-semibold text-blue-700 transition-colors hover:bg-blue-50"
+            className="mt-8 inline-block rounded-lg bg-white px-8 py-3 text-sm font-semibold text-brand-700 transition-colors hover:bg-brand-50"
           >
             Get in Touch
           </Link>
@@ -28,8 +28,8 @@ export default function AdvertisePage() {
 
         {/* Audience Stats */}
         <section className="mt-14">
-          <h2 className="text-2xl font-bold text-gray-900">Why Advertise with Us?</h2>
-          <p className="mt-3 text-gray-600">
+          <h2 className="text-2xl font-bold text-ink-900">Why Advertise with Us?</h2>
+          <p className="mt-3 text-ink-600">
             {siteConfig.name} delivers authoritative automotive content across cars, bikes, EVs, and motorsport
             to a highly targeted Indian audience actively researching their next vehicle purchase.
             Our readers are decision-ready consumers who trust our reviews and recommendations.
@@ -42,10 +42,10 @@ export default function AdvertisePage() {
             ].map((item) => (
               <div
                 key={item.label}
-                className="rounded-xl border border-gray-200 bg-white p-6 text-center shadow-sm"
+                className="rounded-xl border border-ink-200 bg-white p-6 text-center shadow-sm"
               >
-                <p className="text-4xl font-bold text-blue-600">{item.stat}</p>
-                <p className="mt-2 text-sm font-medium text-gray-600">{item.label}</p>
+                <p className="text-4xl font-bold text-brand-600">{item.stat}</p>
+                <p className="mt-2 text-sm font-medium text-ink-600">{item.label}</p>
               </div>
             ))}
           </div>
@@ -53,7 +53,7 @@ export default function AdvertisePage() {
 
         {/* Ad Formats */}
         <section className="mt-14">
-          <h2 className="text-2xl font-bold text-gray-900">Advertising Options</h2>
+          <h2 className="text-2xl font-bold text-ink-900">Advertising Options</h2>
           <div className="mt-6 grid gap-6 sm:grid-cols-2">
             {[
               {
@@ -89,13 +89,13 @@ export default function AdvertisePage() {
             ].map((option) => (
               <div
                 key={option.title}
-                className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm"
+                className="rounded-xl border border-ink-200 bg-white p-6 shadow-sm"
               >
                 <div className="flex items-start gap-4">
                   <span className="text-3xl">{option.icon}</span>
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-900">{option.title}</h3>
-                    <p className="mt-1 text-sm text-gray-600">{option.desc}</p>
+                    <h3 className="text-lg font-semibold text-ink-900">{option.title}</h3>
+                    <p className="mt-1 text-sm text-ink-600">{option.desc}</p>
                   </div>
                 </div>
               </div>
@@ -105,20 +105,20 @@ export default function AdvertisePage() {
 
         {/* Audience Demographics */}
         <section className="mt-14">
-          <h2 className="text-2xl font-bold text-gray-900">Our Audience</h2>
-          <p className="mt-3 text-gray-600">
+          <h2 className="text-2xl font-bold text-ink-900">Our Audience</h2>
+          <p className="mt-3 text-ink-600">
             Our readers are passionate, informed, and actively engaged with automotive content.
             Here's a demographic breakdown of our audience:
           </p>
-          <div className="mt-6 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <div className="mt-6 overflow-hidden rounded-xl border border-ink-200 bg-white shadow-sm">
             <table className="w-full text-sm">
-              <thead className="bg-gray-50">
+              <thead className="bg-ink-50">
                 <tr>
-                  <th className="px-6 py-3 text-left font-semibold text-gray-700">Demographic</th>
-                  <th className="px-6 py-3 text-left font-semibold text-gray-700">Breakdown</th>
+                  <th className="px-6 py-3 text-left font-semibold text-ink-700">Demographic</th>
+                  <th className="px-6 py-3 text-left font-semibold text-ink-700">Breakdown</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-gray-100">
+              <tbody className="divide-y divide-ink-100">
                 {[
                   ["Age Group", "18–35 years (68%), 35–50 years (24%)"],
                   ["Gender", "Male (78%), Female (22%)"],
@@ -127,8 +127,8 @@ export default function AdvertisePage() {
                   ["Interest", "Cars (45%), Bikes (28%), EVs (18%), Motorsport (9%)"],
                 ].map(([key, val]) => (
                   <tr key={key}>
-                    <td className="px-6 py-4 font-medium text-gray-900">{key}</td>
-                    <td className="px-6 py-4 text-gray-600">{val}</td>
+                    <td className="px-6 py-4 font-medium text-ink-900">{key}</td>
+                    <td className="px-6 py-4 text-ink-600">{val}</td>
                   </tr>
                 ))}
               </tbody>
@@ -137,9 +137,9 @@ export default function AdvertisePage() {
         </section>
 
         {/* Editorial Policy Note */}
-        <section className="mt-14 rounded-xl border border-blue-100 bg-blue-50 p-6">
-          <h2 className="text-lg font-bold text-blue-900">Our Editorial Independence Commitment</h2>
-          <p className="mt-2 text-sm text-blue-800">
+        <section className="mt-14 rounded-xl border border-brand-100 bg-brand-50 p-6">
+          <h2 className="text-lg font-bold text-brand-900">Our Editorial Independence Commitment</h2>
+          <p className="mt-2 text-sm text-brand-800">
             All advertising on {siteConfig.name} is clearly separated from editorial content.
             Sponsored articles are labeled "Sponsored Content." Our reviews and opinions are not
             influenced by advertising relationships. We maintain strict editorial independence to
@@ -149,29 +149,29 @@ export default function AdvertisePage() {
         </section>
 
         {/* CTA */}
-        <section className="mt-14 rounded-2xl bg-gray-50 px-8 py-10 text-center">
-          <h2 className="text-2xl font-bold text-gray-900">Ready to Reach Our Audience?</h2>
-          <p className="mt-3 text-gray-600">
+        <section className="mt-14 rounded-2xl bg-ink-50 px-8 py-10 text-center">
+          <h2 className="text-2xl font-bold text-ink-900">Ready to Reach Our Audience?</h2>
+          <p className="mt-3 text-ink-600">
             Contact our advertising team for a custom media kit, rate card, and campaign proposal
             tailored to your brand and budget.
           </p>
           <div className="mt-6 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
               to="/contact"
-              className="rounded-lg bg-blue-600 px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
+              className="rounded-lg bg-brand-600 px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-700"
             >
               Contact Advertising Team
             </Link>
             <a
               href={`mailto:${siteConfig.contact.email}`}
-              className="rounded-lg border border-gray-300 bg-white px-8 py-3 text-sm font-semibold text-gray-700 transition-colors hover:bg-gray-50"
+              className="rounded-lg border border-ink-300 bg-white px-8 py-3 text-sm font-semibold text-ink-700 transition-colors hover:bg-ink-50"
             >
               {siteConfig.contact.email}
             </a>
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

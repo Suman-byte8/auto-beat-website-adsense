@@ -4,6 +4,21 @@ on:
   push:
     branches:
       - main
+  # Manual "Run workflow" button in the Actions tab
+  workflow_dispatch:
+  # n8n calls POST /repos/<owner>/<repo>/dispatches {"event_type":"publish-posts"}
+  # after a successful ingest_posts run, so new posts go live straight away
+  repository_dispatch:
+    types: [publish-posts]
+  # Daily backup rebuild at 07:30 IST in case the n8n trigger did not fire
+  # (also publishes posts whose published_at was set in the future)
+  schedule:
+    - cron: "0 2 * * *"
+
+# Never run two deploys at once; a newer one waits for the running one
+concurrency:
+  group: deploy-hostinger
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
@@ -23,6 +38,10 @@ jobs:
 
       - name: Build Project
         run: npm run build
+        env:
+          # Read-only publishable key; posts are fetched at build time
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
 
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

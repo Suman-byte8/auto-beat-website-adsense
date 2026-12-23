@@ -15,3 +15,13 @@ thumb
 sketch
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#react
+# Server bundle used only for build-time prerendering
+dist-server
+
+# Local environment (Supabase URL + publishable key); see .env.example
+.env
+.env.*
+!.env.example
+
+# Posts downloaded from Supabase at build time by scripts/fetch-posts.mjs
+src/content/supabase/

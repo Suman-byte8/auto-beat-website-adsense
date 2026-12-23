@@ -73,8 +73,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-28",
     category: "buying-guide",
-    featuredImage:
-      "https://img.freepik.com/premium-photo/beautiful-young-couple-signs-documents-car-dealership-showroom_93675-92952.jpg",
+    featuredImage: "/images/posts/first-car-buying-guide-india-2026-budget-specs-safety.webp",
     featuredImageAlt: "Happy couple signing car purchase documents",
     tags: [
       "First Car",
@@ -147,8 +146,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-27",
     category: "buying-guide",
-    featuredImage:
-      "https://ampere.greaveselectricmobility.com/storage/posts/April2026/g6R94c8ucbysUjsSaS0I.webp",
+    featuredImage: "/images/posts/electric-scooter-buying-guide-india-2026-range-charging-battery.webp",
     featuredImageAlt: "Person charging electric scooter at home",
     tags: [
       "Electric Scooter",
@@ -222,8 +220,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-26",
     category: "buying-guide",
-    featuredImage:
-      "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1FTcA3.img?w=768&h=431&m=6&x=235&y=159&s=30&d=30",
+    featuredImage: "/images/posts/family-suv-buying-guide-india-2026-space-safety-comfort.webp",
     featuredImageAlt: "Family loading luggage into SUV",
     tags: ["Family SUV", "Buying Guide", "Car Safety", "Space", "India 2026"],
     relatedPosts: ["post-701", "post-702", "post-707"],
@@ -295,8 +292,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-25",
     category: "buying-guide",
-    featuredImage:
-      "https://cdn-fastly.motorcycle.com/media/2023/04/13/11486260/motorcycle-beginner-rider-training.jpg?size=720x845&nocrop=1",
+    featuredImage: "/images/posts/first-motorcycle-buying-guide-india-2026-commuter-vs-sport.webp",
     featuredImageAlt: "Beginner rider sitting on motorcycle",
     tags: [
       "First Bike",
@@ -376,8 +372,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-24",
     category: "buying-guide",
-    featuredImage:
-      "https://inspector.ae/wp-content/uploads/2025/01/2Hmd00PvQ_adljAgq9qgOw-1024x574.webp",
+    featuredImage: "/images/posts/used-car-buying-guide-india-2026-inspection-checklist.webp",
     featuredImageAlt: "Mechanic inspecting used car engine",
     tags: [
       "Used Car",
@@ -454,8 +449,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-23",
     category: "buying-guide",
-    featuredImage:
-      "https://tse4.mm.bing.net/th/id/OIP.dMvcUlSz9yqc10IRs2jurQHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featuredImage: "/images/posts/electric-car-home-charging-guide-india-2026-installation-costs.webp",
     featuredImageAlt: "EV charger installed on home wall",
     tags: [
       "EV Charging",
@@ -531,8 +525,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-22",
     category: "buying-guide",
-    featuredImage:
-      "https://static.wixstatic.com/media/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg/v1/fill/w_980,h_560,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9ce582_c95555ace3bb4a61af118c3e1a96d294~mv2.jpg",
+    featuredImage: "/images/posts/bike-accessories-essentials-guide-india-2026-safety-gear.webp",
     featuredImageAlt: "Motorcycle helmet and gloves on tank",
     tags: [
       "Bike Accessories",
@@ -613,8 +606,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-21",
     category: "buying-guide",
-    featuredImage:
-      "https://img.freepik.com/premium-photo/car-keys-insurance-documents-close-up_392895-405185.jpg",
+    featuredImage: "/images/posts/car-insurance-guide-india-2026-comprehensive-third-party.webp",
     featuredImageAlt: "Car insurance documents and keys",
     tags: ["Car Insurance", "Zero Dep", "Claims", "NCB", "India 2026"],
     relatedPosts: ["post-701", "post-705", "post-712"],
@@ -689,7 +681,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-20",
     category: "buying-guide",
-    featuredImage: "https://media.torque.com.sg/public/2019/04/21549073_m.jpg",
+    featuredImage: "/images/posts/monsoon-car-care-guide-india-2026-maintenance-tips.webp",
     featuredImageAlt: "Car driving through rain",
     tags: [
       "Monsoon Care",
@@ -777,8 +769,7 @@ const buyingGuidesPosts = [
     author: DEFAULT_AUTHOR,
     date: "2026-05-19",
     category: "buying-guide",
-    featuredImage:
-      "https://electricvehicletalks.com/wp-content/uploads/2025/03/Government-EV-Subsidies-How-to-Apply-and-Maximize-Your-Savings.webp",
+    featuredImage: "/images/posts/ev-subsidy-fame-ii-guide-india-2026-state-incentives.webp",
     featuredImageAlt: "Electric vehicle charging with subsidy icon",
     tags: [
       "EV Subsidy",
@@ -847,8 +838,7 @@ const buyingGuidesPosts = [
     author: "Technical Team",
     date: "2026-06-22",
     category: "buying-guide",
-    featuredImage:
-      "https://imgd.aeplcdn.com/1280x720/n/cw/ec/130591/fronx-exterior-right-front-three-quarter-110.jpeg?isig=0&q=80",
+    featuredImage: "/images/posts/used-maruti-suzuki-fronx-buying-guide-reliability-price-checklist.webp",
     featuredImageAlt: "Modern crossover car in a showroom",
     tags: [
       "Used Maruti Fronx",

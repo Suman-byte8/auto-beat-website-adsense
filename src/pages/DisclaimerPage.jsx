@@ -11,11 +11,11 @@ export default function DisclaimerPage() {
         keywords="disclaimer, editorial policy, affiliate disclosure, accuracy, automotive journalism"
         noindex={false}
       />
-      <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-gray-900">Disclaimer</h1>
-        <p className="mt-2 text-sm text-gray-500">Last updated: June 1, 2026</p>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <h1 className="text-4xl font-bold text-ink-900">Disclaimer</h1>
+        <p className="mt-2 text-sm text-ink-500">Last updated: June 1, 2026</p>
 
-        <div className="prose prose-lg mt-8 max-w-none text-gray-700">
+        <div className="prose prose-lg mt-8 max-w-none text-ink-700">
 
           <p>
             This disclaimer governs your use of <strong>{siteConfig.name}</strong> (autobeat.in),
@@ -24,7 +24,7 @@ export default function DisclaimerPage() {
             of this disclaimer, please do not use our website.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">1. General Information Disclaimer</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">1. General Information Disclaimer</h2>
           <p>
             The information published on {siteConfig.name} is provided for general informational
             and entertainment purposes only. While we make every effort to ensure accuracy, we make
@@ -39,7 +39,7 @@ export default function DisclaimerPage() {
             vehicle purchase or financial decision.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">2. Editorial Independence</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">2. Editorial Independence</h2>
           <p>
             {siteConfig.name} is committed to independent, unbiased automotive journalism. Our
             editorial content — including news, reviews, buying guides, and comparisons — is produced
@@ -52,7 +52,7 @@ export default function DisclaimerPage() {
             favorable review or editorial mention.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">3. Sponsored Content & Advertising</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">3. Sponsored Content & Advertising</h2>
           <p>
             {siteConfig.name} accepts advertising and may publish sponsored content. All paid
             partnerships are clearly identified using labels such as:
@@ -68,7 +68,7 @@ export default function DisclaimerPage() {
             (ASCI) guidelines and applicable disclosure requirements.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">4. Affiliate Disclosure</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">4. Affiliate Disclosure</h2>
           <p>
             {siteConfig.name} may participate in affiliate marketing programs. This means we may
             earn a commission if you click on certain links and make a purchase — at no additional
@@ -81,7 +81,7 @@ export default function DisclaimerPage() {
             include affiliate links, we will disclose this in the relevant article.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">5. Accuracy & Corrections Policy</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">5. Accuracy & Corrections Policy</h2>
           <p>
             We strive for accuracy in all our reporting. Our editorial process includes:
           </p>
@@ -92,13 +92,13 @@ export default function DisclaimerPage() {
           </ul>
           <p className="mt-3">
             If you find an error in our content, please contact us at{" "}
-            <a href={`mailto:${siteConfig.contact.email}`} className="text-blue-600 hover:underline">
+            <a href={`mailto:${siteConfig.contact.email}`} className="text-brand-600 hover:underline">
               {siteConfig.contact.email}
             </a>
             . We are committed to promptly investigating and correcting verified errors.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">6. Financial & Purchase Decisions</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">6. Financial & Purchase Decisions</h2>
           <p>
             Nothing on {siteConfig.name} constitutes financial advice, investment advice, or a
             recommendation to purchase any specific vehicle. Prices quoted are indicative only and
@@ -107,7 +107,7 @@ export default function DisclaimerPage() {
             before making purchasing decisions.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">7. Third-Party Content & Links</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">7. Third-Party Content & Links</h2>
           <p>
             Our website may include links to third-party websites or embed content from third-party
             sources (such as manufacturer websites, government portals, or video platforms).
@@ -116,7 +116,7 @@ export default function DisclaimerPage() {
             of the linked website.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">8. Motorsport & Performance Claims</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">8. Motorsport & Performance Claims</h2>
           <p>
             Performance figures (such as 0-100 km/h times, top speeds, and lap times) quoted in our
             articles are sourced from manufacturer data, independent testing agencies, or reputable
@@ -125,7 +125,7 @@ export default function DisclaimerPage() {
             performance driving on public roads.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">9. User-Generated Content</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">9. User-Generated Content</h2>
           <p>
             Comments, forum posts, and other user-generated content published on our site represent
             the views of individual users and not those of {siteConfig.name} or Social Buzz Media.
@@ -134,7 +134,7 @@ export default function DisclaimerPage() {
             community standards.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">10. Contact Us</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">10. Contact Us</h2>
           <p>
             For questions about this Disclaimer, corrections to published content, or to report
             concerns about our editorial practices, please contact:
@@ -143,30 +143,30 @@ export default function DisclaimerPage() {
             <li><strong>Website:</strong> {siteConfig.name} (autobeat.in)</li>
             <li>
               <strong>Email:</strong>{" "}
-              <a href={`mailto:${siteConfig.contact.email}`} className="text-blue-600 hover:underline">
+              <a href={`mailto:${siteConfig.contact.email}`} className="text-brand-600 hover:underline">
                 {siteConfig.contact.email}
               </a>
             </li>
             <li><strong>Address:</strong> {siteConfig.contact.address}</li>
           </ul>
 
-          <div className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">
-            <h3 className="text-lg font-bold text-gray-900">Related Policies</h3>
+          <div className="mt-10 rounded-xl border border-ink-200 bg-ink-50 p-6">
+            <h3 className="text-lg font-bold text-ink-900">Related Policies</h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
-                <Link to="/privacy-policy" className="text-blue-600 hover:underline">
+                <Link to="/privacy-policy" className="text-brand-600 hover:underline">
                   Privacy Policy
                 </Link>{" "}
                 — How we collect and use your data
               </li>
               <li>
-                <Link to="/terms-of-service" className="text-blue-600 hover:underline">
+                <Link to="/terms-of-service" className="text-brand-600 hover:underline">
                   Terms of Service
                 </Link>{" "}
                 — Rules for using our website
               </li>
               <li>
-                <Link to="/cookie-policy" className="text-blue-600 hover:underline">
+                <Link to="/cookie-policy" className="text-brand-600 hover:underline">
                   Cookie Policy
                 </Link>{" "}
                 — How we use cookies and tracking technologies
@@ -174,7 +174,7 @@ export default function DisclaimerPage() {
             </ul>
           </div>
         </div>
-      </main>
+      </div>
     </>
   );
 }

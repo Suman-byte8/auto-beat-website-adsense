@@ -1,9 +1,10 @@
 import { Helmet } from "../components/Helmet";
 import JsonLd from "../components/JsonLd";
 import siteConfig from "../config/siteConfig";
-import { AdGroup } from "../components/AdUnit";
-import { listingAdLayout } from "../config/adsConfig";
 import { generateOrganizationSchema } from "../services/seoService";
+
+
+
 
 export default function AboutPage() {
   const organizationSchema = generateOrganizationSchema();
@@ -18,25 +19,15 @@ export default function AboutPage() {
 
       <JsonLd schemas={[organizationSchema]} />
 
-      {/* Ad: Top Banner */}
-      <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">
-        <AdGroup adIds={[listingAdLayout[0], listingAdLayout[1]]} />
-      </div>
-
-      <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold tracking-tight text-gray-900">
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <h1 className="text-4xl font-bold tracking-tight text-ink-900">
           About {siteConfig.name}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-gray-600">
+        <p className="mt-4 text-lg leading-relaxed text-ink-600">
           Your trusted source for automotive news, in-depth reviews, expert
           buying guides, and comprehensive motorsport coverage since{" "}
           {siteConfig.founded}.
         </p>
-
-        {/* Ad: Rectangle after intro */}
-        <div className="my-8">
-          <AdGroup adIds={[listingAdLayout[2]]} />
-        </div>
 
         <div className="prose prose-lg mt-8 max-w-none">
           <h2>Our Mission</h2>
@@ -80,11 +71,6 @@ export default function AboutPage() {
             </li>
           </ul>
 
-          {/* Ad: Mid-content */}
-          <div className="my-8">
-            <AdGroup adIds={[listingAdLayout[4], listingAdLayout[5], listingAdLayout[6]]} />
-          </div>
-
           <h2>Our Values</h2>
           <p>
             <strong>Independence:</strong> Our editorial content is produced
@@ -110,11 +96,7 @@ export default function AboutPage() {
           </p>
         </div>
 
-        {/* Ad: Footer */}
-        <div className="mt-12">
-          <AdGroup adIds={[listingAdLayout[7]]} />
-        </div>
-      </main>
+      </div>
     </>
   );
 }

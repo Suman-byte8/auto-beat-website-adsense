@@ -11,11 +11,11 @@ export default function CookiePolicyPage() {
         keywords="cookie policy, cookies, tracking technologies, Google AdSense cookies, Google Analytics"
         noindex={false}
       />
-      <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-bold text-gray-900">Cookie Policy</h1>
-        <p className="mt-2 text-sm text-gray-500">Last updated: June 1, 2026</p>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <h1 className="text-4xl font-bold text-ink-900">Cookie Policy</h1>
+        <p className="mt-2 text-sm text-ink-500">Last updated: June 1, 2026</p>
 
-        <div className="prose prose-lg mt-8 max-w-none text-gray-700">
+        <div className="prose prose-lg mt-8 max-w-none text-ink-700">
 
           <p>
             This Cookie Policy explains how <strong>{siteConfig.name}</strong> (autobeat.in), operated
@@ -24,7 +24,7 @@ export default function CookiePolicyPage() {
             cookies as described in this policy.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">1. What Are Cookies?</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">1. What Are Cookies?</h2>
           <p>
             Cookies are small text files that are placed on your computer or mobile device by a
             website server when you visit a website. They are widely used to make websites work more
@@ -36,12 +36,12 @@ export default function CookiePolicyPage() {
             simply data files that help websites remember information about your visit.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">2. Types of Cookies We Use</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">2. Types of Cookies We Use</h2>
           <p>
             {siteConfig.name} uses the following types of cookies:
           </p>
 
-          <h3 className="mt-6 text-xl font-semibold text-gray-900">2.1 Essential Cookies</h3>
+          <h3 className="mt-6 text-xl font-semibold text-ink-900">2.1 Essential Cookies</h3>
           <p>
             These cookies are strictly necessary for our website to function properly. They enable
             core features such as page navigation, security, and accessibility. Without these cookies,
@@ -49,14 +49,14 @@ export default function CookiePolicyPage() {
             personally identifiable information and cannot be disabled.
           </p>
           <table className="mt-4 w-full text-sm">
-            <thead className="bg-gray-50">
+            <thead className="bg-ink-50">
               <tr>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Cookie Name</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Purpose</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Duration</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Cookie Name</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Purpose</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Duration</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-100">
+            <tbody className="divide-y divide-ink-100">
               <tr>
                 <td className="px-4 py-3 font-mono text-xs">_session</td>
                 <td className="px-4 py-3">Maintains user session state</td>
@@ -65,7 +65,7 @@ export default function CookiePolicyPage() {
             </tbody>
           </table>
 
-          <h3 className="mt-6 text-xl font-semibold text-gray-900">2.2 Analytics Cookies</h3>
+          <h3 className="mt-6 text-xl font-semibold text-ink-900">2.2 Analytics Cookies</h3>
           <p>
             We use <strong>Google Analytics (GA4)</strong> to collect anonymous statistical information
             about how visitors use our website. This helps us understand which pages are most popular,
@@ -79,21 +79,21 @@ export default function CookiePolicyPage() {
               href="https://tools.google.com/dlpage/gaoptout"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:underline"
+              className="text-brand-600 hover:underline"
             >
               Google Analytics Opt-out Browser Add-on
             </a>.
           </p>
           <table className="mt-4 w-full text-sm">
-            <thead className="bg-gray-50">
+            <thead className="bg-ink-50">
               <tr>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Cookie Name</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Provider</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Purpose</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Duration</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Cookie Name</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Provider</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Purpose</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Duration</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-100">
+            <tbody className="divide-y divide-ink-100">
               <tr>
                 <td className="px-4 py-3 font-mono text-xs">_ga</td>
                 <td className="px-4 py-3">Google Analytics</td>
@@ -109,7 +109,7 @@ export default function CookiePolicyPage() {
             </tbody>
           </table>
 
-          <h3 className="mt-6 text-xl font-semibold text-gray-900">2.3 Advertising Cookies (Google AdSense)</h3>
+          <h3 className="mt-6 text-xl font-semibold text-ink-900">2.3 Advertising Cookies (Google AdSense)</h3>
           <p>
             We use <strong>Google AdSense</strong> to display advertisements on our website. Google
             AdSense uses cookies to serve ads that are relevant to your interests based on your
@@ -122,15 +122,15 @@ export default function CookiePolicyPage() {
             is subject to Google's Privacy Policy.
           </p>
           <table className="mt-4 w-full text-sm">
-            <thead className="bg-gray-50">
+            <thead className="bg-ink-50">
               <tr>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Cookie Name</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Provider</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Purpose</th>
-                <th className="px-4 py-2 text-left font-semibold text-gray-700">Duration</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Cookie Name</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Provider</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Purpose</th>
+                <th className="px-4 py-2 text-left font-semibold text-ink-700">Duration</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-100">
+            <tbody className="divide-y divide-ink-100">
               <tr>
                 <td className="px-4 py-3 font-mono text-xs">IDE</td>
                 <td className="px-4 py-3">Google (DoubleClick)</td>
@@ -157,7 +157,7 @@ export default function CookiePolicyPage() {
               href="https://www.google.com/settings/ads"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:underline"
+              className="text-brand-600 hover:underline"
             >
               Google Ads Settings
             </a>{" "}
@@ -166,14 +166,14 @@ export default function CookiePolicyPage() {
               href="https://optout.aboutads.info/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-600 hover:underline"
+              className="text-brand-600 hover:underline"
             >
               aboutads.info
             </a>
             . You will still see advertisements, but they will not be personalized.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">3. Third-Party Cookies</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">3. Third-Party Cookies</h2>
           <p>
             In addition to our own cookies, third-party services we use may also set cookies on
             your device. These include:
@@ -185,7 +185,7 @@ export default function CookiePolicyPage() {
                 href="https://policies.google.com/privacy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-brand-600 hover:underline"
               >
                 Google's Privacy Policy
               </a>
@@ -198,7 +198,7 @@ export default function CookiePolicyPage() {
             </li>
           </ul>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">4. How to Control Cookies</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">4. How to Control Cookies</h2>
           <p>
             You have the right to decide whether to accept or reject cookies (except for essential
             cookies). You can exercise cookie preferences in the following ways:
@@ -213,7 +213,7 @@ export default function CookiePolicyPage() {
                     href="https://support.google.com/chrome/answer/95647"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 hover:underline"
+                    className="text-brand-600 hover:underline"
                   >
                     Google Chrome
                   </a>
@@ -223,7 +223,7 @@ export default function CookiePolicyPage() {
                     href="https://support.mozilla.org/en-US/kb/enable-and-disable-cookies-website-preferences"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 hover:underline"
+                    className="text-brand-600 hover:underline"
                   >
                     Mozilla Firefox
                   </a>
@@ -233,7 +233,7 @@ export default function CookiePolicyPage() {
                     href="https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 hover:underline"
+                    className="text-brand-600 hover:underline"
                   >
                     Microsoft Edge
                   </a>
@@ -243,7 +243,7 @@ export default function CookiePolicyPage() {
                     href="https://support.apple.com/en-in/guide/safari/sfri11471/mac"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 hover:underline"
+                    className="text-brand-600 hover:underline"
                   >
                     Apple Safari
                   </a>
@@ -256,7 +256,7 @@ export default function CookiePolicyPage() {
                 href="https://www.google.com/settings/ads"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-brand-600 hover:underline"
               >
                 Google Ads Settings
               </a>
@@ -268,7 +268,7 @@ export default function CookiePolicyPage() {
                 href="https://optout.aboutads.info/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-brand-600 hover:underline"
               >
                 DAA's opt-out tool
               </a>{" "}
@@ -277,7 +277,7 @@ export default function CookiePolicyPage() {
                 href="https://www.youronlinechoices.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
+                className="text-brand-600 hover:underline"
               >
                 European Interactive Digital Advertising Alliance opt-out
               </a>
@@ -289,14 +289,14 @@ export default function CookiePolicyPage() {
             Some features may not work as intended if cookies are disabled.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">5. Updates to This Policy</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">5. Updates to This Policy</h2>
           <p>
             We may update this Cookie Policy from time to time to reflect changes in technology,
             legislation, or our practices. We will update the "Last updated" date at the top of this
             page when we make changes. We encourage you to review this policy periodically.
           </p>
 
-          <h2 className="mt-8 text-2xl font-bold text-gray-900">6. Contact Us</h2>
+          <h2 className="mt-8 text-2xl font-bold text-ink-900">6. Contact Us</h2>
           <p>
             If you have questions about our use of cookies, please contact us:
           </p>
@@ -304,30 +304,30 @@ export default function CookiePolicyPage() {
             <li><strong>Website:</strong> {siteConfig.name} (autobeat.in)</li>
             <li>
               <strong>Email:</strong>{" "}
-              <a href={`mailto:${siteConfig.contact.email}`} className="text-blue-600 hover:underline">
+              <a href={`mailto:${siteConfig.contact.email}`} className="text-brand-600 hover:underline">
                 {siteConfig.contact.email}
               </a>
             </li>
             <li><strong>Address:</strong> {siteConfig.contact.address}</li>
           </ul>
 
-          <div className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">
-            <h3 className="text-lg font-bold text-gray-900">Related Policies</h3>
+          <div className="mt-10 rounded-xl border border-ink-200 bg-ink-50 p-6">
+            <h3 className="text-lg font-bold text-ink-900">Related Policies</h3>
             <ul className="mt-3 space-y-2 text-sm">
               <li>
-                <Link to="/privacy-policy" className="text-blue-600 hover:underline">
+                <Link to="/privacy-policy" className="text-brand-600 hover:underline">
                   Privacy Policy
                 </Link>{" "}
                 — How we collect and use your personal data
               </li>
               <li>
-                <Link to="/terms-of-service" className="text-blue-600 hover:underline">
+                <Link to="/terms-of-service" className="text-brand-600 hover:underline">
                   Terms of Service
                 </Link>{" "}
                 — Rules for using our website
               </li>
               <li>
-                <Link to="/disclaimer" className="text-blue-600 hover:underline">
+                <Link to="/disclaimer" className="text-brand-600 hover:underline">
                   Disclaimer
                 </Link>{" "}
                 — Editorial independence and accuracy policy
@@ -335,7 +335,7 @@ export default function CookiePolicyPage() {
             </ul>
           </div>
         </div>
-      </main>
+      </div>
     </>
   );
 }

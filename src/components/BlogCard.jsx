@@ -1,107 +1,175 @@
 import { Link } from "react-router-dom";
 import LazyImage from "./LazyImage";
-import { categoryNames } from "../config/blogData";
+import { getCategory, toneOf } from "../config/taxonomy";
 import { calculateReadingTime, formatReadingTime } from "../utils/readingTime";
+import { formatDate } from "../utils/format";
 
-export default function BlogCard({ post, variant = "default" }) {
-  const formattedDate = new Date(post.date).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
+const zoom = "transition-transform duration-500 ease-out group-hover:scale-[1.04]";
 
+export function CategoryLabel({ category, onDark = false, link = false, className = "" }) {
+  const cat = getCategory(category);
+  const tone = toneOf(category);
+  const label = cat?.label || category;
+  const content = (
+    <>
+      <span className={`h-1.5 w-1.5 rounded-full ${tone.dot}`} />
+      {label}
+    </>
+  );
+  const cls = `inline-flex items-center gap-1.5 text-[0.7rem] font-bold uppercase tracking-[0.12em] ${
+    onDark ? "text-white/80" : tone.text
+  } ${className}`;
+  return link && cat ? (
+    <Link to={cat.path} className={`${cls} hover:underline`}>{content}</Link>
+  ) : (
+    <span className={cls}>{content}</span>
+  );
+}
+
+function Meta({ post, onDark = false, withAuthor = false, className = "" }) {
   const readingTime = formatReadingTime(calculateReadingTime(post.content));
+  return (
+    <div className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs ${onDark ? "text-white/70" : "text-ink-500"} ${className}`}>
+      {withAuthor && (
+        <>
+          <span className={`font-semibold ${onDark ? "text-white" : "text-ink-800"}`}>{post.author.name}</span>
+          <span aria-hidden>·</span>
+        </>
+      )}
+      <time dateTime={post.date}>{formatDate(post.date)}</time>
+      <span aria-hidden>·</span>
+      <span>{readingTime}</span>
+    </div>
+  );
+}
 
-  const categoryLabel =
-    categoryNames[post.category] ||
-    post.category;
+/**
+ * Post card.
+ *   hero        large image with the headline over it (lead story)
+ *   overlay     smaller image-with-headline tile
+ *   default     image on top, text below
+ *   horizontal  image left, text right
+ *   compact     small thumbnail + headline (sidebars)
+ *   numbered    text-only ranked item
+ * `onDark` switches text colours for dark sections.
+ */
+export default function BlogCard({ post, variant = "default", onDark = false, index, eager = false, showExcerpt = true, headingLevel = "h3" }) {
+  const href = `/post/${post.slug}`;
+  const Heading = headingLevel;
 
-  if (variant === "featured") {
+  if (variant === "hero" || variant === "overlay") {
+    const hero = variant === "hero";
     return (
-      <article className="group relative overflow-hidden rounded-2xl bg-white shadow-lg transition-all duration-300 hover:shadow-xl">
-        <Link to={`/post/${post.slug}`} className="block">
-          <div className="relative aspect-[16/9] overflow-hidden">
-            <LazyImage
-              src={post.featuredImage}
-              alt={post.featuredImageAlt}
-              className="h-full w-full"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-            <div className="absolute bottom-0 left-0 right-0 p-6">
-              <span className="mb-3 inline-block rounded-full bg-blue-600 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
-                {categoryLabel}
-              </span>
-              <h2 className="text-xl font-bold leading-tight text-white md:text-2xl lg:text-3xl">
-                {post.title}
-              </h2>
-            </div>
+      <article className="group relative isolate overflow-hidden rounded-2xl bg-ink-900 shadow-xl shadow-ink-950/10">
+        <Link to={href} className="block">
+          <LazyImage
+            src={post.featuredImage}
+            alt={post.featuredImageAlt}
+            eager={eager}
+            className={hero ? "aspect-[5/4] sm:aspect-[16/10] lg:aspect-[16/9.5]" : "aspect-[16/11]"}
+            imgClassName={zoom}
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/55 to-ink-950/0" />
+          <div className={`absolute inset-x-0 bottom-0 ${hero ? "p-6 sm:p-8 lg:p-10" : "p-5"}`}>
+            <CategoryLabel category={post.category} onDark />
+            <Heading
+              className={`mt-3 font-display font-extrabold leading-[1.1] text-white text-balance ${
+                hero ? "text-2xl sm:text-3xl lg:text-[2.6rem]" : "text-lg sm:text-xl"
+              }`}
+            >
+              {post.title}
+            </Heading>
+            {hero && post.excerpt && (
+              <p className="mt-3 hidden max-w-2xl text-base leading-relaxed text-white/80 sm:line-clamp-2">
+                {post.excerpt}
+              </p>
+            )}
+            <Meta post={post} onDark withAuthor={hero} className="mt-4" />
           </div>
         </Link>
+      </article>
+    );
+  }
+
+  if (variant === "horizontal") {
+    return (
+      <article className="group grid grid-cols-[7rem_minmax(0,1fr)] items-start gap-4 sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-6">
+        <Link to={href} className="block overflow-hidden rounded-xl" tabIndex={-1} aria-hidden>
+          <LazyImage src={post.featuredImage} alt={post.featuredImageAlt}className="aspect-[4/3] w-full" imgClassName={zoom} />
+        </Link>
+        <div className="min-w-0">
+          <CategoryLabel category={post.category} onDark={onDark} />
+          <Heading className={`mt-1.5 font-display text-base font-bold leading-snug sm:text-lg ${onDark ? "text-white" : "text-ink-950"}`}>
+            <Link to={href} className={`line-clamp-3 transition-colors ${onDark ? "hover:text-brand-300" : "hover:text-brand-700"}`}>
+              {post.title}
+            </Link>
+          </Heading>
+          {showExcerpt && post.excerpt && (
+            <p className={`mt-1.5 hidden text-sm leading-relaxed sm:line-clamp-2 ${onDark ? "text-white/70" : "text-ink-600"}`}>
+              {post.excerpt}
+            </p>
+          )}
+          <Meta post={post} onDark={onDark} className="mt-2" />
+        </div>
       </article>
     );
   }
 
   if (variant === "compact") {
     return (
-      <article className="group flex gap-4 rounded-lg bg-white p-3 shadow-sm transition-all duration-300 hover:shadow-md">
-        <Link to={`/post/${post.slug}`} className="block w-24 flex-shrink-0">
-          <LazyImage
-            src={post.featuredImage}
-            alt={post.featuredImageAlt}
-            className="h-20 w-24 rounded-lg"
-          />
+      <article className="group flex items-start gap-3.5">
+        <Link to={href} className="block shrink-0 overflow-hidden rounded-lg" tabIndex={-1} aria-hidden>
+          <LazyImage src={post.featuredImage} alt={post.featuredImageAlt}className="h-16 w-20" imgClassName={zoom} />
         </Link>
-        <div className="min-w-0 flex-1">
-          <span className="mb-1 inline-block text-xs font-medium uppercase tracking-wider text-blue-600">
-            {categoryLabel}
-          </span>
-          <Link to={`/post/${post.slug}`}>
-            <h3 className="text-sm font-bold leading-snug text-gray-900 transition-colors group-hover:text-blue-600 line-clamp-2">
+        <div className="min-w-0">
+          <CategoryLabel category={post.category} onDark={onDark} />
+          <Heading className={`mt-1 font-display text-sm font-bold leading-snug ${onDark ? "text-white" : "text-ink-950"}`}>
+            <Link to={href} className={`line-clamp-2 transition-colors ${onDark ? "hover:text-brand-300" : "hover:text-brand-700"}`}>
               {post.title}
-            </h3>
-          </Link>
-          <p className="mt-1 text-xs text-gray-500">
-            {formattedDate}
-          </p>
+            </Link>
+          </Heading>
         </div>
       </article>
     );
   }
 
-  // default variant
+  if (variant === "numbered") {
+    return (
+      <article className="group flex items-start gap-4">
+        <span className="font-display text-3xl font-extrabold leading-none text-ink-200 transition-colors group-hover:text-brand-500">
+          {String(index ?? 1).padStart(2, "0")}
+        </span>
+        <div className="min-w-0 pt-0.5">
+          <CategoryLabel category={post.category} />
+          <Heading className="mt-1 font-display text-[0.95rem] font-bold leading-snug text-ink-950">
+            <Link to={href} className="line-clamp-3 transition-colors hover:text-brand-700">
+              {post.title}
+            </Link>
+          </Heading>
+        </div>
+      </article>
+    );
+  }
+
+  // default
   return (
-    <article className="group overflow-hidden rounded-xl bg-white shadow-md transition-all duration-300 hover:shadow-lg">
-      <Link to={`/post/${post.slug}`} className="block">
-        <div className="relative overflow-hidden">
-          <LazyImage
-            src={post.featuredImage}
-            alt={post.featuredImageAlt}
-            className="aspect-[16/10] w-full"
-          />
-          <span className="absolute left-3 top-3 rounded-full bg-blue-600 px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-white">
-            {categoryLabel}
-          </span>
-        </div>
+    <article className="group flex flex-col">
+      <Link to={href} className="block overflow-hidden rounded-xl" tabIndex={-1} aria-hidden>
+        <LazyImage src={post.featuredImage} alt={post.featuredImageAlt}eager={eager} className="aspect-[16/10] w-full" imgClassName={zoom} />
       </Link>
-      <div className="p-5">
-        <Link to={`/post/${post.slug}`}>
-          <h2 className="text-lg font-bold leading-tight text-gray-900 transition-colors group-hover:text-blue-600 line-clamp-2">
+      <div className="mt-4 flex flex-1 flex-col">
+        <CategoryLabel category={post.category} onDark={onDark} />
+        <Heading className={`mt-2 font-display text-lg font-bold leading-snug ${onDark ? "text-white" : "text-ink-950"}`}>
+          <Link to={href} className={`line-clamp-3 transition-colors ${onDark ? "hover:text-brand-300" : "hover:text-brand-700"}`}>
             {post.title}
-          </h2>
-        </Link>
-        <p className="mt-2 text-sm leading-relaxed text-gray-600 line-clamp-3">
-          {post.excerpt}
-        </p>
-        <div className="mt-4 flex items-center justify-between border-t border-gray-100 pt-3">
-          <span className="text-xs font-medium text-gray-500">
-            {post.author.name}
-          </span>
-          <div className="flex items-center gap-2">
-            <span className="text-xs text-gray-400">{readingTime}</span>
-            <span className="text-gray-300">·</span>
-            <span className="text-xs text-gray-400">{formattedDate}</span>
-          </div>
-        </div>
+          </Link>
+        </Heading>
+        {showExcerpt && post.excerpt && (
+          <p className={`mt-2 line-clamp-2 text-sm leading-relaxed ${onDark ? "text-white/70" : "text-ink-600"}`}>
+            {post.excerpt}
+          </p>
+        )}
+        <Meta post={post} onDark={onDark} className="mt-3" />
       </div>
     </article>
   );

@@ -41,9 +41,7 @@ export function Helmet({
 
   return (
     <ReactHelmet>
-      {/* Basic Meta Tags */}
-      <meta charSet="utf-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      {/* Basic Meta Tags (charset, viewport and preconnects live in index.html) */}
       <title>{fullTitle}</title>
       <meta name="description" content={metaDescription} />
       {keywords && <meta name="keywords" content={keywords} />}
@@ -93,13 +91,9 @@ export function Helmet({
       <link rel="alternate" hrefLang="en-IN" href={canonical} />
 
       {/* Mobile Meta */}
-      <meta name="theme-color" content="#2563eb" />
+      <meta name="theme-color" content="#ffffff" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-
-      {/* Preconnect to external domains (performance) */}
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
     </ReactHelmet>
   );
 }
