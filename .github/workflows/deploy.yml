@@ -44,6 +44,48 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
 
+      # The deploy below wipes its target folder first, and this hosting account
+      # holds other websites too. So find autobeat.in's own folder and prove it
+      # is the live site (its ads.txt carries this site's AdSense publisher ID)
+      # before anything is uploaded or deleted. On any doubt: stop.
+      - name: Find the autobeat.in folder on the FTP server
+        id: ftpdir
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          SITE_DOMAIN: autobeat.in
+        run: |
+          set -uo pipefail
+          host="${FTP_SERVER#ftp://}"; host="${host#ftps://}"; host="${host%%/*}"; host="${host%%:*}"
+          ftp() { curl -sS --ssl-reqd --insecure --max-time 90 --user "$FTP_USERNAME:$FTP_PASSWORD" "$@"; }
+          list() { ftp --list-only "ftp://$host/$1" | tr -d '\r'; }
+          pub=$(grep -o 'pub-[0-9]*' public/ads.txt | head -1)
+
+          if ! root=$(list ""); then
+            echo "::error::Could not log in to FTP server '$host'. Check FTP_SERVER (e.g. ftp.autobeat.in), FTP_USERNAME and FTP_PASSWORD."
+            exit 1
+          fi
+          echo "FTP login folder contains:"; echo "$root" | head -30
+
+          if echo "$root" | grep -qx domains && list "domains/" | grep -qx "$SITE_DOMAIN"; then
+            dir="domains/$SITE_DOMAIN/public_html/"   # account-wide FTP user
+          elif echo "$root" | grep -qx public_html && ! echo "$root" | grep -qx domains; then
+            dir="public_html/"                        # FTP user that opens in the site's own folder
+          else
+            dir="./"                                  # FTP user that opens inside public_html
+          fi
+
+          files=$(list "$dir") || { echo "::error::Folder '$dir' not found on the FTP server."; exit 1; }
+          if echo "$files" | grep -qx wp-config.php; then
+            echo "::error::'$dir' is a WordPress site, not autobeat.in. Nothing was uploaded."; exit 1
+          fi
+          if ! ftp "ftp://$host/${dir#./}ads.txt" | grep -q "$pub"; then
+            echo "::error::'$dir' has no ads.txt with $pub, so it is not the live autobeat.in folder. Nothing was uploaded."; exit 1
+          fi
+          echo "Deploying to '$dir' (ads.txt matches $pub)."
+          echo "dir=$dir" >> "$GITHUB_OUTPUT"
+
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -54,5 +96,5 @@ jobs:
           security: loose
           port: 21
           local-dir: ./dist/
-          server-dir: /home/u254707459/domains/slategrey-tarsier-393209.hostingersite.com/public_html/
+          server-dir: ${{ steps.ftpdir.outputs.dir }}
           dangerous-clean-slate: true
