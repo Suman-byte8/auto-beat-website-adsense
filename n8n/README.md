@@ -1,5 +1,11 @@
 # n8n: AutoBeat daily posts
 
+> **Not in use.** This workflow calls the Claude API, which is billed
+> separately from a Claude subscription. The site now uses
+> [docs/daily-posts.md](../docs/daily-posts.md) instead, which runs on a
+> Claude Pro/Max plan through GitHub Actions. Keep this only if you add API
+> credit later.
+
 [`autobeat-daily-posts.json`](autobeat-daily-posts.json) is an n8n workflow
 that publishes the day's articles every morning at 06:00 India time. It uses
 Claude only: **Claude Haiku 5.5** plans the stories and fact-checks them, and

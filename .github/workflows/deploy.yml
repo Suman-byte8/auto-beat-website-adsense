@@ -4,13 +4,14 @@ on:
   push:
     branches:
       - main
-  # Manual "Run workflow" button in the Actions tab
+  # Manual "Run workflow" button in the Actions tab; the "Daily posts"
+  # workflow also starts this after it saves new posts
   workflow_dispatch:
-  # n8n calls POST /repos/<owner>/<repo>/dispatches {"event_type":"publish-posts"}
-  # after a successful ingest_posts run, so new posts go live straight away
+  # Lets an outside tool (e.g. n8n) trigger a rebuild:
+  # POST /repos/<owner>/<repo>/dispatches {"event_type":"publish-posts"}
   repository_dispatch:
     types: [publish-posts]
-  # Daily backup rebuild at 07:30 IST in case the n8n trigger did not fire
+  # Daily backup rebuild at 07:30 IST in case the trigger did not fire
   # (also publishes posts whose published_at was set in the future)
   schedule:
     - cron: "0 2 * * *"

@@ -8,7 +8,8 @@
     "predev": "node scripts/fetch-posts.mjs",
     "dev": "vite",
     "build": "node scripts/fetch-posts.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-server && node scripts/prerender.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "daily-posts": "node scripts/daily-posts.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

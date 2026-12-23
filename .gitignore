@@ -25,3 +25,4 @@ dist-server
 
 # Posts downloaded from Supabase at build time by scripts/fetch-posts.mjs
 src/content/supabase/
+report.json
