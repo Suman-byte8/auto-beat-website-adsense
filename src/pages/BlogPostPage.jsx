@@ -36,6 +36,14 @@ function Avatar({ author }) {
   );
 }
 
+function hostOf(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+}
+
 export default function BlogPostPage() {
   const { slug } = useParams();
   const post = getPostBySlug(slug || "");
@@ -45,8 +53,10 @@ export default function BlogPostPage() {
   if (!post) return <NotFoundPage />;
 
   const formattedDate = formatDate(post.date, "long");
-  const hasLastUpdated = post.dateModified && post.dateModified !== post.date;
-  const formattedLastUpdated = hasLastUpdated ? formatDate(post.dateModified, "long") : null;
+  // Only show "Updated" when it falls on a later day than publication.
+  const modifiedLabel = post.dateModified ? formatDate(post.dateModified, "long") : "";
+  const hasLastUpdated = Boolean(modifiedLabel) && modifiedLabel !== formattedDate;
+  const formattedLastUpdated = hasLastUpdated ? modifiedLabel : null;
   const readingTime = formatReadingTime(calculateReadingTime(post.content));
   const imageCredit = imageCredits[post.slug];
 
@@ -190,6 +200,29 @@ export default function BlogPostPage() {
                 );
               })}
             </div>
+
+            {/* Sources the article was reported from (automated posts) */}
+            {post.sources.length > 0 && (
+              <section aria-labelledby="sources-heading" className="mt-12 max-w-[46rem] rounded-xl bg-ink-50 p-5 ring-1 ring-ink-100">
+                <h2 id="sources-heading" className="text-xs font-bold uppercase tracking-wider text-ink-500">
+                  Sources
+                </h2>
+                <ul className="mt-3 space-y-1.5 text-sm">
+                  {post.sources.map((src) => (
+                    <li key={src} className="truncate">
+                      <a
+                        href={src}
+                        target="_blank"
+                        rel="noopener noreferrer nofollow"
+                        className="text-ink-700 underline decoration-ink-200 underline-offset-2 hover:text-brand-700"
+                      >
+                        {hostOf(src)}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             {/* Tags + share */}
             <div className="mt-12 flex flex-col gap-6 border-t border-ink-100 pt-8 sm:flex-row sm:items-start sm:justify-between">

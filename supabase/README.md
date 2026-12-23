@@ -100,6 +100,33 @@ Content-Type: application/json
 update public.categories set daily_quota = 3 where id in ('insurance', 'regional');
 ```
 
+## 5. How posts reach the website
+
+The site stays fully prerendered (AdSense needs real HTML), so it never calls
+Supabase from the browser. Instead `npm run build` first runs
+[`scripts/fetch-posts.mjs`](../scripts/fetch-posts.mjs), which downloads every
+published post with the **publishable** key into
+`src/content/supabase/posts.json` (git-ignored); the rest of the build renders
+them like any other post. Articles show their `source_urls` in a "Sources" box.
+
+- **Locally:** copy `.env.example` to `.env.local` and fill in the URL and
+  publishable key. Without it, the build just skips Supabase.
+- **GitHub Actions:** add repository secrets `SUPABASE_URL` and
+  `SUPABASE_PUBLISHABLE_KEY` (Settings → Secrets and variables → Actions). In
+  CI a missing secret or a failed download stops the build, so a deploy never
+  goes out without the automated posts.
+- **When the site rebuilds:** on every push to `main`, from the "Run workflow"
+  button, daily at 07:30 IST as a backup, and when n8n sends a
+  `repository_dispatch` event after a successful `ingest_posts` run:
+
+  ```http
+  POST https://api.github.com/repos/<owner>/<repo>/dispatches
+  Authorization: Bearer <GitHub token with Contents: read and write on this repo>
+  Accept: application/vnd.github+json
+
+  { "event_type": "publish-posts" }
+  ```
+
 ## Tests
 
 [`tests/schema.test.mjs`](tests/schema.test.mjs) runs the migration in an

@@ -1,13 +1,14 @@
 // ─── Content layer ─────────────────────────────────────────────────────────
 // Every page reads posts through the functions exported here, never by
-// importing post files directly. Posts come from two places:
+// importing post files directly. Posts come from three places:
 //
-//   1. JS modules under config/blogs/ (the hand-written archive)
-//   2. One JSON file per post under content/posts/ (the format automation,
-//      e.g. an n8n workflow committing to GitHub, should write; see the
+//   1. Supabase: published posts the n8n workflow wrote, downloaded at build
+//      time by scripts/fetch-posts.mjs (see supabase/README.md)
+//   2. One JSON file per post under content/posts/ (same shape; see the
 //      README in that folder for the schema)
+//   3. JS modules under config/blogs/ (the hand-written archive)
 //
-// Both are normalised to the same shape and sorted newest first, once.
+// All are normalised to the same shape and sorted newest first, once.
 import { categories, categoryById, sectionById } from "./taxonomy";
 import siteConfig from "./siteConfig";
 import {
@@ -67,9 +68,19 @@ const modulePosts = [
 
 // One JSON file per post. Resolved at build time by Vite, in both the browser
 // bundle and the prerender (SSR) bundle; an empty folder simply adds nothing.
-const jsonPosts = Object.values(
+const filePosts = Object.values(
   import.meta.glob("../content/posts/*.json", { eager: true, import: "default" })
 );
+
+// Published posts from Supabase, downloaded before the build by
+// scripts/fetch-posts.mjs into content/supabase/posts.json (git-ignored).
+// When the file is absent the glob is empty, so builds without Supabase work.
+const supabasePosts = Object.values(
+  import.meta.glob("../content/supabase/*.json", { eager: true, import: "default" })
+).flat();
+
+// Supabase first: the newest source wins when slugs collide.
+const jsonPosts = [...supabasePosts, ...filePosts];
 
 // JSON posts name their author by key instead of embedding the whole object.
 export const authorsByKey = {
@@ -101,6 +112,7 @@ function normalizePost(raw, { archive }) {
     excerpt: raw.excerpt || "",
     content: raw.content || "",
     tags: Array.isArray(raw.tags) ? raw.tags : [],
+    sources: Array.isArray(raw.sources) ? raw.sources : [],
     author: resolveAuthor(raw.author),
     featuredImage: ownImage ? raw.featuredImage : siteConfig.defaultPostImage,
     featuredImageAlt: ownImage ? raw.featuredImageAlt || raw.title : raw.title,
