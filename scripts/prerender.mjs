@@ -15,7 +15,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const distDir = path.join(root, "dist");
 const SITE_URL = "https://autobeat.in";
 
-const { render, getRoutes, blogPosts, categoryPaths, categoryParents, sectionPaths } = await import(
+const { render, getRoutes, blogPosts, categoryPaths, categoryParents, sectionPaths, contentBySlug } = await import(
   pathToFileURL(path.join(root, "dist-server", "entry-server.js")).href
 );
 
@@ -29,12 +29,26 @@ function outputFile(route) {
   return path.join(distDir, `${route.replace(/^\//, "")}.html`);
 }
 
+// JSON inside <script> must not be able to close the tag or open a comment.
+const safeJson = (value) =>
+  JSON.stringify(value).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
+
 async function renderPage(route) {
   const { html, helmet } = await render(route);
   const head = helmet
     ? [helmet.title, helmet.meta, helmet.link, helmet.script].map((h) => h.toString()).join("\n    ")
     : "";
-  return template.replace("<!--app-head-->", head).replace("<!--app-html-->", html);
+  // A post page carries its own article text so the browser can hydrate it
+  // without the text being in the JavaScript bundle (src/utils/postContent.js).
+  const slug = route.startsWith("/post/") ? route.slice("/post/".length) : null;
+  const embed =
+    slug && typeof contentBySlug[slug] === "string"
+      ? `<script id="post-content" type="application/json">${safeJson({ slug, html: contentBySlug[slug] })}</script>`
+      : "";
+  return template
+    .replace("<!--app-head-->", () => head)
+    .replace("<!--app-html-->", () => html)
+    .replace("</body>", () => `${embed}</body>`);
 }
 
 const routes = getRoutes();
@@ -45,6 +59,16 @@ for (const route of routes) {
 }
 await fs.writeFile(path.join(distDir, "404.html"), await renderPage("/__not-found__"));
 console.log(`Prerendered ${routes.length} routes + 404.html`);
+
+// Article text for in-app navigation between posts: /post-content/<slug>.json
+const contentDir = path.join(distDir, "post-content");
+await fs.mkdir(contentDir, { recursive: true });
+for (const post of blogPosts) {
+  const html = contentBySlug[post.slug];
+  if (typeof html === "string") {
+    await fs.writeFile(path.join(contentDir, `${post.slug}.json`), JSON.stringify({ slug: post.slug, html }));
+  }
+}
 
 // ─── Sitemap ────────────────────────────────────────────────────────────────
 const lastmodOf = (post) => post.dateModified || post.date;

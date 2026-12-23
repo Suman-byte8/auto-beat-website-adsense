@@ -7,6 +7,15 @@ import { StaticRouter } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import App from "./App";
 import blogPosts, { categoryPaths, categoryParents, sectionPaths } from "./config/blogData";
+import { registerPostContent } from "./utils/postContent";
+
+// Article text lives outside the browser bundle (see utils/postContent.js);
+// the prerender needs all of it. A glob, so a build without Supabase works.
+const contentBySlug = Object.assign(
+  {},
+  ...Object.values(import.meta.glob("./content/supabase/content.json", { eager: true, import: "default" }))
+);
+registerPostContent(contentBySlug);
 
 const staticPages = [
   "/",
@@ -31,7 +40,7 @@ export function getRoutes() {
   ];
 }
 
-export { blogPosts, categoryPaths, categoryParents, sectionPaths };
+export { blogPosts, categoryPaths, categoryParents, sectionPaths, contentBySlug };
 
 export async function render(url) {
   const helmetContext = {};

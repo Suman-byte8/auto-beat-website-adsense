@@ -6,7 +6,8 @@ import { AdGroup } from "../components/AdUnit";
 import { articleAdLayout } from "../config/adsConfig";
 import { getPostBySlug, getRecentPosts } from "../config/blogData";
 import { getCategory, getSection } from "../config/taxonomy";
-import { calculateReadingTime, formatReadingTime } from "../utils/readingTime";
+import { formatReadingTime } from "../utils/readingTime";
+import { usePostContent } from "../utils/postContent";
 import { formatDate } from "../utils/format";
 import { prepareArticle } from "../utils/article";
 import {
@@ -48,7 +49,9 @@ export default function BlogPostPage() {
   const { slug } = useParams();
   const post = getPostBySlug(slug || "");
   const articleRef = useRef(null);
-  const prepared = useMemo(() => prepareArticle(post?.content || ""), [post]);
+  // Article text is not in the bundle: see utils/postContent.js
+  const { html: articleHtml, status: contentStatus } = usePostContent(post ? post.slug : "");
+  const prepared = useMemo(() => prepareArticle(articleHtml), [articleHtml]);
 
   if (!post) return <NotFoundPage />;
 
@@ -57,7 +60,7 @@ export default function BlogPostPage() {
   const modifiedLabel = post.dateModified ? formatDate(post.dateModified, "long") : "";
   const hasLastUpdated = Boolean(modifiedLabel) && modifiedLabel !== formattedDate;
   const formattedLastUpdated = hasLastUpdated ? modifiedLabel : null;
-  const readingTime = formatReadingTime(calculateReadingTime(post.content));
+  const readingTime = formatReadingTime(post.readingMinutes);
   const imageCredit = imageCredits[post.slug];
 
   const category = getCategory(post.category);
@@ -181,6 +184,21 @@ export default function BlogPostPage() {
           <div className="min-w-0 lg:col-span-8">
             <TableOfContents headings={prepared.headings} collapsible className="mb-10 lg:hidden" />
 
+            {contentStatus === "loading" && (
+              <div className="max-w-[46rem] animate-pulse space-y-4" aria-busy="true" aria-label="Loading article">
+                {[100, 96, 92, 98, 70].map((w, i) => (
+                  <div key={i} className="h-4 rounded bg-ink-100" style={{ width: `${w}%` }} />
+                ))}
+              </div>
+            )}
+            {contentStatus === "error" && (
+              <p className="max-w-[46rem] rounded-xl bg-ink-50 p-5 text-ink-700 ring-1 ring-ink-100">
+                This article could not be loaded.{" "}
+                <a href={`/post/${post.slug}`} className="font-semibold text-brand-700 underline">Reload the page</a>
+              </p>
+            )}
+
+            {contentStatus === "ready" && (
             <div className="prose article-body max-w-[46rem]">
               {chunks.map((chunk, i) => {
                 if (chunk.type === "ad") {
@@ -200,6 +218,7 @@ export default function BlogPostPage() {
                 );
               })}
             </div>
+            )}
 
             {/* Sources the article was reported from (automated posts) */}
             {post.sources.length > 0 && (

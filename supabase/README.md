@@ -106,8 +106,11 @@ The site stays fully prerendered (AdSense needs real HTML), so it never calls
 Supabase from the browser. Instead `npm run build` first runs
 [`scripts/fetch-posts.mjs`](../scripts/fetch-posts.mjs), which downloads every
 published post with the **publishable** key into
-`src/content/supabase/posts.json` (git-ignored); the rest of the build renders
-them like any other post. Articles show their `source_urls` in a "Sources" box.
+`src/content/supabase/` (git-ignored). The post list goes into the browser
+bundle, but each article's text is only embedded in its own prerendered page,
+plus `/post-content/<slug>.json` for in-app navigation. That way the site
+stays fast however many posts pile up. Articles show their `source_urls` in a
+"Sources" box. The n8n side is described in [n8n/README.md](../n8n/README.md).
 
 - **Locally:** copy `.env.example` to `.env.local` and fill in the URL and
   publishable key. Without it, the build just skips Supabase.
