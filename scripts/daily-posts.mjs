@@ -36,8 +36,9 @@ const bool = (v, d) => (v === undefined || v === "" ? d : /^(1|true|yes|on)$/i.t
 const num = (v, d) => (v === undefined || v === "" || !Number.isFinite(Number(v)) ? d : Number(v));
 
 const CONFIG = {
-  supabaseUrl: (env.SUPABASE_URL || "").replace(/\/+$/, ""),
-  supabaseSecretKey: env.SUPABASE_SECRET_KEY || "",
+  supabaseUrl: (env.SUPABASE_URL || "").trim().replace(/\/+$/, ""),
+  // Pasted secrets often carry a stray space, newline or quotes.
+  supabaseSecretKey: (env.SUPABASE_SECRET_KEY || "").trim().replace(/^["']|["']$/g, ""),
   claudeBin: env.CLAUDE_BIN || "claude",
   writerModel: env.WRITER_MODEL || "opus", // writes the articles
   writerFallback: env.WRITER_FALLBACK_MODEL || "sonnet", // used when the writer model is busy
@@ -225,7 +226,16 @@ async function supabaseRpc(fn, body) {
     signal: AbortSignal.timeout(120e3),
   });
   const text = await res.text();
-  if (!res.ok) throw new Error(`Supabase ${fn} failed: HTTP ${res.status} ${text.slice(0, 300)}`);
+  if (!res.ok) {
+    const key = CONFIG.supabaseSecretKey;
+    let hint = "";
+    if (res.status === 401 || res.status === 403) {
+      if (key.startsWith("sb_publishable_")) hint = " SUPABASE_SECRET_KEY holds the publishable key; it needs the Secret key (sb_secret_...).";
+      else if (key.includes("•") || key.includes("*")) hint = " SUPABASE_SECRET_KEY looks like the masked key shown on screen; use the copy button to copy the full key.";
+      else hint = ` SUPABASE_SECRET_KEY was not accepted (it starts "${key.slice(0, 10)}" and is ${key.length} characters long). Copy the Secret key again from Supabase -> Project Settings -> API Keys.`;
+    }
+    throw new Error(`Supabase ${fn} failed: HTTP ${res.status} ${text.slice(0, 300)}${hint}`);
+  }
   return text ? JSON.parse(text) : null;
 }
 
