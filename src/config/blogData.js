@@ -1,14 +1,19 @@
 // ─── Content layer ─────────────────────────────────────────────────────────
 // Every page reads posts through the functions exported here, never by
-// importing post files directly. Posts come from three places:
+// importing post files directly.
 //
-//   1. Supabase: published posts the n8n workflow wrote, downloaded at build
-//      time by scripts/fetch-posts.mjs (see supabase/README.md)
-//   2. One JSON file per post under content/posts/ (same shape; see the
-//      README in that folder for the schema)
-//   3. JS modules under config/blogs/ (the hand-written archive)
+// Posts come from Supabase: scripts/fetch-posts.mjs downloads the published
+// ones before each build (see supabase/README.md) into two git-ignored files:
 //
-// All are normalised to the same shape and sorted newest first, once.
+//   content/supabase/posts.json    every post WITHOUT its article text
+//                                  (bundled here, so the browser download
+//                                  stays small however many posts there are)
+//   content/supabase/content.json  slug -> article HTML; only the prerender
+//                                  reads it (src/entry-server.jsx). Browsers
+//                                  get one article at a time, see
+//                                  utils/postContent.js.
+//
+// Posts are normalised once and sorted newest first.
 import { categories, categoryById, sectionById } from "./taxonomy";
 import siteConfig from "./siteConfig";
 import {
@@ -19,70 +24,12 @@ import {
   AUTHOR_SNEHA,
 } from "./author";
 
-// ─── Cars ──────────────────────────────────────────────────────────────────
-import carNewsPosts    from "./blogs/cars/news.js";       // Cars > News
-import carsReviewsPosts from "./blogs/cars/reviews.js";   // Cars > Reviews  (cars-only)
-import carsPricesPosts from "./blogs/cars/prices.js";     // Cars > Prices
-import carsComparePosts from "./blogs/cars/compare.js";   // Cars > Compare  (cars-only)
-
-// ─── Bikes ─────────────────────────────────────────────────────────────────
-import bikesNewsPosts   from "./blogs/bikes/news.js";     // Bikes > News    (legacy + news/bike-news merged in blogData)
-import bikeNewsPosts    from "./blogs/news/bike-news.js"; // Bikes > News    (recent bike news)
-import bikesReviewsPosts from "./blogs/bikes/reviews.js"; // Bikes > Reviews
-import bikesPricesPosts from "./blogs/bikes/prices.js";   // Bikes > Prices
-import bikesComparePosts from "./blogs/bikes/compare.js"; // Bikes > Compare (bikes-only, merges comparisons.js)
-
-// ─── EV ────────────────────────────────────────────────────────────────────
-import evCarsPosts  from "./blogs/ev/cars.js";            // EV > EV Cars
-import evBikesPosts from "./blogs/ev/bikes.js";           // EV > EV Bikes
-
-// ─── Standalone nav items ──────────────────────────────────────────────────
-import buyingGuidePosts from "./blogs/guides/buying-guides.js"; // Buying Guide
-import insurancePosts   from "./blogs/insurance/index.js";      // Insurance
-import accessoriesPosts from "./blogs/guides/accessories.js";   // Accessories
-import regionalPosts    from "./blogs/regional/index.js";       // Regional
-import motorsportPosts  from "./blogs/motorsport/index.js";     // Motorsport (under Cars)
-
-// ─── Monthly updates (posts span several categories; each sets its own `category`) ─
-import october2026Posts from "./blogs/latest/october-2026.js";
-
-const modulePosts = [
-  ...carNewsPosts,
-  ...carsReviewsPosts,
-  ...carsPricesPosts,
-  ...carsComparePosts,
-  ...bikeNewsPosts,
-  ...bikesNewsPosts,
-  ...bikesReviewsPosts,
-  ...bikesPricesPosts,
-  ...bikesComparePosts,
-  ...evCarsPosts,
-  ...evBikesPosts,
-  ...buyingGuidePosts,
-  ...insurancePosts,
-  ...accessoriesPosts,
-  ...regionalPosts,
-  ...motorsportPosts,
-  ...october2026Posts,
-];
-
-// One JSON file per post. Resolved at build time by Vite, in both the browser
-// bundle and the prerender (SSR) bundle; an empty folder simply adds nothing.
-const filePosts = Object.values(
-  import.meta.glob("../content/posts/*.json", { eager: true, import: "default" })
-);
-
-// Published posts from Supabase, downloaded before the build by
-// scripts/fetch-posts.mjs into content/supabase/posts.json (git-ignored).
-// When the file is absent the glob is empty, so builds without Supabase work.
-const supabasePosts = Object.values(
-  import.meta.glob("../content/supabase/*.json", { eager: true, import: "default" })
+// A glob so a build without Supabase (no posts.json yet) still works.
+const rawPosts = Object.values(
+  import.meta.glob("../content/supabase/posts.json", { eager: true, import: "default" })
 ).flat();
 
-// Supabase first: the newest source wins when slugs collide.
-const jsonPosts = [...supabasePosts, ...filePosts];
-
-// JSON posts name their author by key instead of embedding the whole object.
+// Posts name their author by key instead of embedding the whole object.
 export const authorsByKey = {
   editorial: DEFAULT_AUTHOR,
   arjun: AUTHOR_ARJUN,
@@ -102,33 +49,25 @@ function timeOf(date) {
   return Number.isNaN(t) ? 0 : t;
 }
 
-// Archive posts no longer ship their own photos: they all show the common
-// placeholder. JSON posts may set `featuredImage`; without one they get it too.
-function normalizePost(raw, { archive }) {
-  const ownImage = !archive && raw.featuredImage;
+// Posts without their own `featuredImage` show the common AutoBeat image.
+function normalizePost(raw) {
   return {
     ...raw,
     id: raw.id || raw.slug,
     excerpt: raw.excerpt || "",
-    content: raw.content || "",
+    readingMinutes: raw.readingMinutes || 1,
     tags: Array.isArray(raw.tags) ? raw.tags : [],
     sources: Array.isArray(raw.sources) ? raw.sources : [],
     author: resolveAuthor(raw.author),
-    featuredImage: ownImage ? raw.featuredImage : siteConfig.defaultPostImage,
-    featuredImageAlt: ownImage ? raw.featuredImageAlt || raw.title : raw.title,
+    featuredImage: raw.featuredImage || siteConfig.defaultPostImage,
+    featuredImageAlt: (raw.featuredImage && raw.featuredImageAlt) || raw.title,
   };
 }
 
 function buildIndex() {
   const seen = new Set();
   const posts = [];
-  // JSON posts come first so an automated update can supersede an archive post
-  // that has the same slug.
-  const sources = [
-    ...jsonPosts.map((raw) => ({ raw, archive: false })),
-    ...modulePosts.map((raw) => ({ raw, archive: true })),
-  ];
-  for (const { raw, archive } of sources) {
+  for (const raw of rawPosts) {
     if (!raw || !raw.slug || !raw.title) continue;
     if (seen.has(raw.slug)) continue;
     if (!categoryById[raw.category]) {
@@ -136,7 +75,7 @@ function buildIndex() {
       continue;
     }
     seen.add(raw.slug);
-    posts.push(normalizePost(raw, { archive }));
+    posts.push(normalizePost(raw));
   }
   return posts.sort((a, b) => timeOf(b.date) - timeOf(a.date));
 }

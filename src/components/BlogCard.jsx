@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import LazyImage from "./LazyImage";
 import { getCategory, toneOf } from "../config/taxonomy";
-import { calculateReadingTime, formatReadingTime } from "../utils/readingTime";
+import { formatReadingTime } from "../utils/readingTime";
 import { formatDate } from "../utils/format";
 
 const zoom = "transition-transform duration-500 ease-out group-hover:scale-[1.04]";
@@ -27,7 +27,7 @@ export function CategoryLabel({ category, onDark = false, link = false, classNam
 }
 
 function Meta({ post, onDark = false, withAuthor = false, className = "" }) {
-  const readingTime = formatReadingTime(calculateReadingTime(post.content));
+  const readingTime = formatReadingTime(post.readingMinutes);
   return (
     <div className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs ${onDark ? "text-white/70" : "text-ink-500"} ${className}`}>
       {withAuthor && (

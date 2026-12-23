@@ -1,8 +1,11 @@
 // Build step 0 (see "build" in package.json).
-// Downloads every published post from Supabase and writes them to
-// src/content/supabase/posts.json, which src/config/blogData.js bundles like
-// any other post source. Pages are still prerendered from that file, so
-// AdSense and search engines get full HTML; nothing calls Supabase at runtime.
+// Downloads every published post from Supabase into two git-ignored files:
+//   src/content/supabase/posts.json    posts without their article text;
+//                                      src/config/blogData.js bundles it
+//   src/content/supabase/content.json  slug -> article HTML; only the
+//                                      prerender reads it (entry-server.jsx)
+// Every page is still prerendered in full, so AdSense and search engines get
+// complete HTML; nothing calls Supabase at runtime.
 //
 // Needs two environment variables (in CI: GitHub Actions secrets; locally:
 // .env.local, see .env.example):
@@ -16,10 +19,12 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { calculateReadingTime } from "../src/utils/readingTime.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = path.join(root, "src", "content", "supabase");
 const outFile = path.join(outDir, "posts.json");
+const contentFile = path.join(outDir, "content.json");
 const isCI = Boolean(process.env.CI);
 const PAGE = 1000; // PostgREST's default max rows per request
 
@@ -35,8 +40,14 @@ const url = process.env.SUPABASE_URL?.replace(/\/+$/, "");
 const key = process.env.SUPABASE_PUBLISHABLE_KEY;
 
 async function write(posts) {
+  const content = {};
+  const meta = posts.map(({ content: html, ...post }) => {
+    content[post.slug] = html;
+    return post;
+  });
   await fs.mkdir(outDir, { recursive: true });
-  await fs.writeFile(outFile, JSON.stringify(posts) + "\n");
+  await fs.writeFile(outFile, JSON.stringify(meta) + "\n");
+  await fs.writeFile(contentFile, JSON.stringify(content) + "\n");
 }
 
 function fail(message) {
@@ -60,6 +71,7 @@ if (!url || !key) {
     fail(err.message);
     try {
       await fs.access(outFile);
+      await fs.access(contentFile);
     } catch {
       await write([]);
     }
@@ -91,7 +103,6 @@ async function fetchAll() {
   return rows.map(toPost);
 }
 
-// Same shape as the JSON post files described in src/content/posts/README.md.
 function toPost(row) {
   return {
     slug: row.slug,
@@ -107,5 +118,6 @@ function toPost(row) {
     ...(row.featured_image_alt && { featuredImageAlt: row.featured_image_alt }),
     featured: Boolean(row.featured),
     sources: (row.source_urls || []).filter((u) => /^https?:\/\//i.test(u)),
+    readingMinutes: calculateReadingTime(row.content),
   };
 }

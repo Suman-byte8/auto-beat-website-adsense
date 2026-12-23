@@ -1,11 +1,12 @@
 # Supabase: AutoBeat content database
 
-n8n writes articles straight into Supabase (Postgres). The website build reads
+The daily posts job ([docs/daily-posts.md](../docs/daily-posts.md)) writes articles
+straight into Supabase (Postgres). The website build reads
 them and prerenders every page, so readers, Google and AdSense always get full
 HTML and the database is never queried from the reader's browser.
 
 ```
-n8n (daily) ──1 request──▶ rpc/ingest_posts ──▶ posts table
+Daily posts (GitHub Actions) ──1 request──▶ rpc/ingest_posts ──▶ posts table
      └──────────────────▶ trigger deploy ──▶ GitHub Actions build reads posts ──▶ Hostinger
 ```
 
@@ -37,7 +38,7 @@ Supabase → Project Settings → API Keys.
 
 | Key | Used by | Where to keep it |
 | --- | --- | --- |
-| Secret key (`sb_secret_…`, or legacy `service_role`) | n8n | n8n credential only. Never in the repo or the website. |
+| Secret key (`sb_secret_…`, or legacy `service_role`) | Daily posts job | GitHub secret `SUPABASE_SECRET_KEY` only. Never in the repo or the website. |
 | Publishable key (`sb_publishable_…`, or legacy `anon`) | Website build | GitHub Actions secret. |
 | Project URL `https://<ref>.supabase.co` | Both | |
 
@@ -106,8 +107,11 @@ The site stays fully prerendered (AdSense needs real HTML), so it never calls
 Supabase from the browser. Instead `npm run build` first runs
 [`scripts/fetch-posts.mjs`](../scripts/fetch-posts.mjs), which downloads every
 published post with the **publishable** key into
-`src/content/supabase/posts.json` (git-ignored); the rest of the build renders
-them like any other post. Articles show their `source_urls` in a "Sources" box.
+`src/content/supabase/` (git-ignored). The post list goes into the browser
+bundle, but each article's text is only embedded in its own prerendered page,
+plus `/post-content/<slug>.json` for in-app navigation. That way the site
+stays fast however many posts pile up. Articles show their `source_urls` in a
+"Sources" box. The writing side is described in [docs/daily-posts.md](../docs/daily-posts.md).
 
 - **Locally:** copy `.env.example` to `.env.local` and fill in the URL and
   publishable key. Without it, the build just skips Supabase.
@@ -116,8 +120,9 @@ them like any other post. Articles show their `source_urls` in a "Sources" box.
   CI a missing secret or a failed download stops the build, so a deploy never
   goes out without the automated posts.
 - **When the site rebuilds:** on every push to `main`, from the "Run workflow"
-  button, daily at 07:30 IST as a backup, and when n8n sends a
-  `repository_dispatch` event after a successful `ingest_posts` run:
+  button, daily at 07:30 IST as a backup, when the "Daily posts" workflow has
+  saved new posts, and when an outside tool such as n8n sends a
+  `repository_dispatch` event:
 
   ```http
   POST https://api.github.com/repos/<owner>/<repo>/dispatches
