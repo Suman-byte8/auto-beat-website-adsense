@@ -79,10 +79,24 @@ if (!url || !key) {
 }
 
 async function fetchAll() {
-  const columns = [
+  // Declared here, not at module level: the module's main code runs above
+  const BASE_COLUMNS = [
     "slug", "title", "excerpt", "content", "category_id", "author_key", "tags",
     "featured_image", "featured_image_alt", "featured", "published_at", "updated_at", "source_urls",
-  ].join(",");
+  ];
+  try {
+    return await fetchRows([...BASE_COLUMNS, "featured_image_credit"]);
+  } catch (err) {
+    // Database without the photo-credit migration yet: build without credits
+    // (posts then keep the common image; see toImage).
+    if (!/featured_image_credit/.test(err.message)) throw err;
+    console.warn("[fetch-posts] featured_image_credit column missing; run supabase/migrations/20261223000000_featured_image_credit.sql");
+    return fetchRows(BASE_COLUMNS);
+  }
+}
+
+async function fetchRows(columnList) {
+  const columns = columnList.join(",");
   const rows = [];
   for (let offset = 0; ; offset += PAGE) {
     // RLS already limits the publishable key to published, non-scheduled
@@ -103,6 +117,35 @@ async function fetchAll() {
   return rows.map(toPost);
 }
 
+// Function declarations (hoisted): the module's main code runs above them
+function httpsUrl(u) {
+  return typeof u === "string" && /^https:\/\/[^\s"<>]+$/.test(u) ? u : "";
+}
+function plainText(v, max) {
+  return typeof v === "string" ? v.replace(/[<>]/g, "").replace(/\s+/g, " ").trim().slice(0, max) : "";
+}
+
+// A third-party photo is only used when its credit is complete; otherwise the
+// post falls back to the common image rather than showing an uncredited photo.
+function toImage(row) {
+  const image = row.featured_image || "";
+  if (!image) return {};
+  if (image.startsWith("/")) {
+    return { featuredImage: image, ...(row.featured_image_alt && { featuredImageAlt: row.featured_image_alt }) };
+  }
+  const c = row.featured_image_credit;
+  const credit = c && typeof c === "object" && {
+    file: plainText(c.file, 200),
+    page: httpsUrl(c.page),
+    author: plainText(c.author, 120),
+    license: plainText(c.license, 40),
+    licenseUrl: httpsUrl(c.licenseUrl),
+    ...(plainText(c.caption, 160) && { caption: plainText(c.caption, 160) }),
+  };
+  if (!httpsUrl(image) || !credit || !credit.page || !credit.author || !credit.license) return {};
+  return { featuredImage: image, featuredImageAlt: row.featured_image_alt || "", imageCredit: credit };
+}
+
 function toPost(row) {
   return {
     slug: row.slug,
@@ -114,8 +157,7 @@ function toPost(row) {
     tags: row.tags || [],
     date: row.published_at,
     dateModified: row.updated_at,
-    ...(row.featured_image && { featuredImage: row.featured_image }),
-    ...(row.featured_image_alt && { featuredImageAlt: row.featured_image_alt }),
+    ...toImage(row),
     featured: Boolean(row.featured),
     sources: (row.source_urls || []).filter((u) => /^https?:\/\//i.test(u)),
     readingMinutes: calculateReadingTime(row.content),

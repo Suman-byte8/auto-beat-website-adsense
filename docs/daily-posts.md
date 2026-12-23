@@ -30,6 +30,24 @@ what failed the fact-check and why. The full report, with every article's
 text, can be downloaded as the run's `daily-posts-report` artifact for 14
 days.
 
+## Photos
+
+Each article gets the lead photo of the Wikipedia article about its vehicle,
+for example "Toyota Innova" for an Innova Hycross story. Only freely licensed
+photos are used. The author and licence are saved with the post and shown
+under the photo and on the Image Credits page, because licences such as
+CC BY-SA require that credit. When Wikipedia lookups fail, the job tries a
+Wikimedia Commons file search, which Wikimedia sometimes refuses when it is
+busy. Brand-new models, teasers and most motorsport stories often have no
+free photo yet. Those posts keep the common AutoBeat image, and later runs
+try again for 7 days.
+
+Photos need the `featured_image_credit` column. Run
+[`supabase/migrations/20261223000000_featured_image_credit.sql`](../supabase/migrations/20261223000000_featured_image_credit.sql)
+once in Supabase → **SQL Editor**. Until then, posts are saved without
+photos. To add photos to recent posts without writing new ones, run the
+workflow with **Only add photos** ticked.
+
 ## Setup (once)
 
 ### 1. Get a Claude Code token on your PC

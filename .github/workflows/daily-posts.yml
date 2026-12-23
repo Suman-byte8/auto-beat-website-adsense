@@ -28,6 +28,10 @@ on:
         description: "Cap on stories this run (0 = no cap; 2 for a quick test)"
         type: string
         default: "0"
+      photos_only:
+        description: "Only add photos to recent posts that have none (write no new posts)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -62,6 +66,7 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          PHOTOS_ONLY: ${{ inputs.photos_only && 'true' || 'false' }}
           # Optional repository variables (Settings -> Secrets and variables ->
           # Actions -> Variables) change these without editing this file.
           MAX_PER_CATEGORY: ${{ inputs.max_per_category || vars.MAX_PER_CATEGORY || '6' }}
@@ -81,7 +86,7 @@ jobs:
           retention-days: 14
 
       - name: Rebuild website
-        if: ${{ steps.posts.outputs.inserted != '' && steps.posts.outputs.inserted != '0' }}
+        if: ${{ always() && steps.posts.outputs.rebuild == 'true' }}
         run: gh workflow run deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}

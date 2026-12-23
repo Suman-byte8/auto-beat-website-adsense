@@ -217,6 +217,131 @@ function claude({ model, fallback, effort, system, prompt, schema }) {
   });
 }
 
+// ─── featured photos (Wikipedia / Wikimedia Commons) ───────────────────────
+// Each post gets the lead photo of the Wikipedia article about its vehicle,
+// team or person. Wikipedia only returns freely licensed lead photos when asked
+// (pilicense=free); the licence and author come from the file's own page and
+// are stored with the image, because CC BY / CC BY-SA require a credit. The
+// image is linked from upload.wikimedia.org, which Wikimedia permits.
+const WIKI_HEADERS = { "User-Agent": "AutoBeatBot/1.0 (https://autobeat.in)" };
+const FREE_LICENSE = /^(CC0|CC BY(-SA)?( \d(\.\d)?)?|Public domain|PD\b)/i;
+const SKIP_FILE = /logo|map\b|diagram|chart|icon|flag|badge|emblem|poster|brochure|interior|dashboard|cockpit|engine|steering|\.svg|\.gif|\.tiff?$/i;
+const stripHtml = (s = "") => String(s).replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const keyWords = (q) =>
+  String(q)
+    .toLowerCase()
+    .replace(/α/g, " alpha ")
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w.length >= 2 || /\d/.test(w));
+
+async function wikiApi(host, params) {
+  const qs = new URLSearchParams({ format: "json", formatversion: "2", ...params });
+  const res = await fetch(`https://${host}/w/api.php?${qs}`, { headers: WIKI_HEADERS, signal: AbortSignal.timeout(20e3) });
+  if (!res.ok) throw new Error(`${host} HTTP ${res.status}`);
+  return res.json();
+}
+
+async function fileInfo(file) {
+  for (const host of ["commons.wikimedia.org", "en.wikipedia.org"]) {
+    const page = (await wikiApi(host, {
+      action: "query", titles: file, prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: "1280",
+      iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist",
+    })).query?.pages?.[0];
+    if (page?.imageinfo?.[0]) return page.imageinfo[0];
+  }
+  return null;
+}
+
+/** Checks one file's licence, shape and URLs; returns the photo fields or null. */
+function toPhoto(file, ii, alt) {
+  const meta = ii.extmetadata || {};
+  const license = stripHtml(meta.LicenseShortName?.value);
+  const ratio = ii.width / ii.height;
+  if (!FREE_LICENSE.test(license)) return null;
+  if (!/^image\/(jpeg|png|webp)$/.test(ii.mime) || ii.width < 900 || ratio < 1.2 || ratio > 2.4) return null;
+  // Thumbnail (1280 px) without Wikimedia's tracking parameters
+  const src = String(ii.thumburl || ii.url || "").replace(/\?.*$/, "");
+  if (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(src) || !/^https:\/\//.test(ii.descriptionurl || "")) return null;
+  return {
+    featured_image: src,
+    featured_image_alt: alt,
+    featured_image_credit: {
+      file,
+      page: ii.descriptionurl,
+      author: stripHtml(meta.Artist?.value).slice(0, 120) || "Unknown author",
+      license,
+      licenseUrl: /^https?:\/\//.test(meta.LicenseUrl?.value || "") ? meta.LicenseUrl.value.replace(/^http:/, "https:") : "",
+    },
+  };
+}
+
+// The file name must name the subject: make and model, or first and last name.
+// Make-only articles lead with a head office or logo, and "Hyundai Motor India"
+// leading with a Santro photo must not illustrate a Venue story.
+const namesSubject = (file, title) => {
+  const need = keyWords(title);
+  const have = new Set(keyWords(file));
+  return need.length >= 2 && need.slice(0, 2).every((w) => have.has(w));
+};
+
+/** Lead photo of the Wikipedia article with this exact title. */
+async function wikipediaPhoto(q, used) {
+  const page = (await wikiApi("en.wikipedia.org", {
+    action: "query", titles: q, redirects: "1", prop: "pageimages", piprop: "name", pilicense: "free",
+  })).query?.pages?.[0];
+  if (!page || page.missing || !page.pageimage) return null;
+  // A redirect must stay on the same make/team, not drift elsewhere
+  if (!keyWords(page.title).includes(keyWords(q)[0])) return null;
+  const file = "File:" + page.pageimage.replace(/_/g, " ");
+  if (used.has(file) || SKIP_FILE.test(file) || !namesSubject(file, page.title)) return null;
+  const ii = await fileInfo(file);
+  return ii ? toPhoto(file, ii, page.title) : null;
+}
+
+/** Commons file search; Wikimedia often refuses it when busy, so it is optional. */
+const commonsSearch = { available: true };
+async function commonsPhoto(q, used) {
+  if (!commonsSearch.available || keyWords(q).length < 2) return null;
+  const data = await wikiApi("commons.wikimedia.org", {
+    action: "query", generator: "search", gsrsearch: `${q} filetype:bitmap`, gsrnamespace: "6", gsrlimit: "15",
+    prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: "1280",
+    iiextmetadatafilter: "LicenseShortName|LicenseUrl|Artist",
+  });
+  if (data.error) {
+    if (/too-busy|ratelimit/i.test(data.error.code || "")) commonsSearch.available = false;
+    return null;
+  }
+  const need = keyWords(q);
+  for (const p of (data.query?.pages || []).sort((a, b) => a.index - b.index)) {
+    if (used.has(p.title) || SKIP_FILE.test(p.title) || !p.imageinfo?.[0]) continue;
+    const have = new Set(keyWords(p.title));
+    if (!need.every((w) => have.has(w))) continue; // every word of the model name is in the file name
+    const photo = toPhoto(p.title, p.imageinfo[0], q);
+    if (photo) return photo;
+  }
+  return null;
+}
+
+/** First usable free photo for a list of Wikipedia article titles (most specific first). */
+async function findPhoto(queries, used) {
+  const titles = (queries || []).map((q) => String(q || "").trim()).filter((q) => q && q.length <= 80).slice(0, 4);
+  for (const find of [wikipediaPhoto, commonsPhoto]) {
+    for (const q of titles) {
+      try {
+        const photo = await find(q, used);
+        if (photo) {
+          used.add(photo.featured_image_credit.file);
+          return photo;
+        }
+      } catch {
+        /* try the next title */
+      }
+    }
+  }
+  log(`  no free photo for: ${titles.join(" | ") || "(no titles)"}`);
+  return null;
+}
+
 // ─── 1. what was covered recently ───────────────────────────────────────────
 async function supabaseRpc(fn, body) {
   const res = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/${fn}`, {
@@ -401,7 +526,7 @@ async function readSources(stories) {
 const ARTICLE_SCHEMA = {
   type: "object",
   additionalProperties: false,
-  required: ["publish", "skip_reason", "title", "excerpt", "content_html", "tags"],
+  required: ["publish", "skip_reason", "title", "excerpt", "content_html", "tags", "image_queries"],
   properties: {
     publish: { type: "boolean", description: "false when the sources do not support a solid, accurate article" },
     skip_reason: { type: "string", description: "why publish is false; empty otherwise" },
@@ -409,8 +534,16 @@ const ARTICLE_SCHEMA = {
     excerpt: { type: "string", description: "one or two sentences, 140-200 characters, no clickbait" },
     content_html: { type: "string", description: "the article body as HTML" },
     tags: { type: "array", items: { type: "string" }, description: "3-8 short tags: brands, models, topics" },
+    image_queries: {
+      type: "array",
+      items: { type: "string" },
+      description: "1-4 English Wikipedia article titles whose lead photo would suit the article, most specific first",
+    },
   },
 };
+
+const IMAGE_QUERY_RULE =
+  "Photo: give English Wikipedia article titles (exact article names, not search phrases) for the main vehicle, most specific first, then the model family, e.g. \"Toyota Innova Hycross\", \"Toyota Innova\" (not the make alone). For motorsport use the team's current car first, then the team (\"McLaren MCL39\", \"McLaren\"); for policy or industry news, the main vehicle or company involved.";
 
 const WRITER_SYSTEM = [
   'You write for AutoBeat (autobeat.in), an Indian automotive news site. Readers are Indian car and bike buyers and enthusiasts. The byline is "AutoBeat Editorial Team".',
@@ -436,6 +569,7 @@ const WRITER_SYSTEM = [
   '- Plain, confident British/Indian English. No hype words (game-changer, revolutionary), no "In conclusion", no questions to the reader, no emojis.',
   "- title: specific and factual, 50-95 characters, no clickbait, no year unless it matters.",
   "- excerpt: 140-200 characters summarising the key facts.",
+  "- image_queries: " + IMAGE_QUERY_RULE,
 ].join("\n");
 
 const VERDICT_SCHEMA = {
@@ -535,6 +669,7 @@ async function writeStory(story, textByUrl) {
   const verdict = await claude({ model: CONFIG.checkModel, effort: CONFIG.checkEffort, system: CHECKER_SYSTEM, prompt: payload, schema: VERDICT_SCHEMA });
   if (verdict?.verdict !== "pass") return { failedCheck: true, article, problems: (verdict?.problems || []).slice(0, 5) };
 
+  const photo = photos.enabled ? await findPhoto(a.image_queries, photos.used) : null;
   return {
     post: {
       title: article.title,
@@ -544,8 +679,86 @@ async function writeStory(story, textByUrl) {
       tags: article.tags,
       source_urls: sources.map((s) => s.url),
       author: "editorial",
+      ...photo,
     },
   };
+}
+
+// ─── 6. photos for recent posts that have none ─────────────────────────────
+const photos = { enabled: false, used: new Set() };
+
+async function supabaseRest(path, init = {}) {
+  const res = await fetch(`${CONFIG.supabaseUrl}/rest/v1/${path}`, {
+    ...init,
+    headers: { apikey: CONFIG.supabaseSecretKey, "Content-Type": "application/json", ...(init.headers || {}) },
+    signal: AbortSignal.timeout(60e3),
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`Supabase ${init.method || "GET"} ${path.split("?")[0]}: HTTP ${res.status} ${text.slice(0, 200)}`);
+  return text ? JSON.parse(text) : null;
+}
+
+/** Photos need the featured_image_credit column (migration 20261223000000); without it no photo is used. */
+async function checkPhotoSupport() {
+  if (!CONFIG.supabaseUrl || !CONFIG.supabaseSecretKey) return CONFIG.dryRun; // dry run without a key: still show the choice
+  try {
+    await supabaseRest("posts?select=featured_image_credit&limit=1");
+    return true;
+  } catch (e) {
+    log("Photos are off: the featured_image_credit column is missing. Run supabase/migrations/20261223000000_featured_image_credit.sql in Supabase.");
+    return false;
+  }
+}
+
+const PHOTO_PLAN_SCHEMA = {
+  type: "object",
+  additionalProperties: false,
+  required: ["items"],
+  properties: {
+    items: {
+      type: "array",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["slug", "image_queries"],
+        properties: { slug: { type: "string" }, image_queries: { type: "array", items: { type: "string" } } },
+      },
+    },
+  },
+};
+
+async function backfillPhotos() {
+  if (!photos.enabled || !CONFIG.supabaseSecretKey) return 0;
+  const since = new Date(Date.now() - 7 * 864e5).toISOString();
+  const rows = await supabaseRest(
+    `posts?select=slug,title,tags&featured_image=is.null&status=eq.published&published_at=gte.${since}&order=published_at.desc&limit=40`,
+  );
+  if (!rows?.length) return 0;
+  log(`Finding photos for ${rows.length} earlier posts without one.`);
+  const plan = await claude({
+    model: CONFIG.checkModel,
+    effort: "low",
+    system: "For each news article, suggest photos for it. " + IMAGE_QUERY_RULE + " Return every slug you were given.",
+    prompt: JSON.stringify(rows.map((r) => ({ slug: r.slug, title: r.title, tags: r.tags }))),
+    schema: PHOTO_PLAN_SCHEMA,
+  });
+  const bySlug = new Map((plan?.items || []).map((i) => [i.slug, i.image_queries]));
+  let added = 0;
+  for (const row of rows) {
+    const photo = await findPhoto(bySlug.get(row.slug), photos.used);
+    if (!photo) continue;
+    if (!CONFIG.dryRun) {
+      await supabaseRest(`posts?slug=eq.${encodeURIComponent(row.slug)}&featured_image=is.null`, {
+        method: "PATCH",
+        headers: { Prefer: "return=minimal" },
+        body: JSON.stringify(photo),
+      });
+    }
+    added++;
+    report.photosAdded.push({ slug: row.slug, file: photo.featured_image_credit.file });
+    log(`  photo for ${row.slug}: ${photo.featured_image_credit.file}`);
+  }
+  return added;
 }
 
 // ─── run ────────────────────────────────────────────────────────────────────
@@ -564,6 +777,7 @@ const report = {
   dropped: [],
   stoppedEarly: null,
   error: null,
+  photosAdded: [],
   posts: [],
 };
 
@@ -571,7 +785,8 @@ function finish(exitCode) {
   report.minutes = Math.round((Date.now() - t0) / 6e4);
   if (CONFIG.reportFile) writeFileSync(CONFIG.reportFile, JSON.stringify(report, null, 2));
   const inserted = report.saved?.inserted ?? 0;
-  if (env.GITHUB_OUTPUT) appendFileSync(env.GITHUB_OUTPUT, `inserted=${inserted}\n`);
+  const rebuild = !CONFIG.dryRun && (inserted > 0 || report.photosAdded.length > 0);
+  if (env.GITHUB_OUTPUT) appendFileSync(env.GITHUB_OUTPUT, `inserted=${inserted}\nrebuild=${rebuild}\n`);
   if (env.GITHUB_STEP_SUMMARY) appendFileSync(env.GITHUB_STEP_SUMMARY, summaryMarkdown());
   try {
     rmSync(workDir, { recursive: true, force: true });
@@ -587,7 +802,9 @@ function summaryMarkdown() {
   if (report.error) lines.push(`**Stopped:** ${report.error}`, "");
   if (report.stoppedEarly) lines.push(`**Stopped early:** ${report.stoppedEarly}`, "");
   lines.push(`Headlines: ${report.candidates} · stories planned: ${report.planned} · approved: ${report.approved} · saved: ${report.saved?.inserted ?? 0}`, "");
-  if (report.posts.length) lines.push("### Approved", ...report.posts.map((p) => `- **${p.category}**: ${p.title}`), "");
+  if (report.posts.length)
+    lines.push("### Approved", ...report.posts.map((p) => `- **${p.category}**: ${p.title}${p.featured_image ? "" : " _(common image: no free photo found)_"}`), "");
+  if (report.photosAdded.length) lines.push("### Photos added to earlier posts", ...report.photosAdded.map((p) => `- ${p.slug}: ${p.file}`), "");
   if (report.failedFactCheck.length)
     lines.push("### Failed fact-check", ...report.failedFactCheck.map((f) => `- ${f.title}: ${(f.problems[0]?.issue || "").slice(0, 160)}`), "");
   if (report.dropped.length) lines.push("### Not written", ...report.dropped.map((d) => `- ${d.story}: ${d.reason}`), "");
@@ -598,6 +815,14 @@ try {
   log(`Run ${RUN_ID}: writer=${CONFIG.writerModel}, checker=${CONFIG.checkModel}, max ${CONFIG.maxPostsPerCategory}/category${CONFIG.dryRun ? ", DRY RUN" : ""}`);
   if (!CONFIG.dryRun && (!CONFIG.supabaseUrl || !CONFIG.supabaseSecretKey)) throw new Error("SUPABASE_URL and SUPABASE_SECRET_KEY are needed to save posts (or set DRY_RUN=true).");
 
+  photos.enabled = await checkPhotoSupport();
+  if (bool(env.PHOTOS_ONLY, false)) {
+    // Only add photos to recent posts that have none; write nothing new.
+    if (!photos.enabled) throw new Error("Photos are off: run the featured_image_credit migration in Supabase first.");
+    const added = await backfillPhotos();
+    log(`Photos added to ${added} posts.`);
+    finish(0);
+  }
   const covered = await coveredRecently();
   const { candidates, feedStatus } = await gatherCandidates(covered);
   report.feeds = feedStatus;
@@ -644,6 +869,14 @@ try {
   if (posts.length && !CONFIG.dryRun) {
     report.saved = await supabaseRpc("ingest_posts", { posts, run_id: RUN_ID });
     log("Supabase:", JSON.stringify(report.saved).slice(0, 500));
+  }
+  log(`${posts.filter((p) => p.featured_image).length}/${posts.length} new posts have a photo.`);
+  if (!stop) {
+    try {
+      await backfillPhotos();
+    } catch (e) {
+      log("Photos for earlier posts skipped:", e.message.slice(0, 200));
+    }
   }
   if (!posts.length) {
     report.error = stop || "No article passed today.";

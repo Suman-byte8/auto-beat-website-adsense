@@ -5,7 +5,7 @@ import imageCredits from "../config/imageCredits.json";
 
 export default function ImageCreditsPage() {
   const credited = blogPosts
-    .filter((post) => imageCredits[post.slug])
+    .filter((post) => (post.imageCredit || imageCredits[post.slug]))
     .sort((a, b) => a.title.localeCompare(b.title));
 
   return (
@@ -41,7 +41,7 @@ export default function ImageCreditsPage() {
 
         <ul className="mt-10 divide-y divide-ink-200">
           {credited.map((post) => {
-            const credit = imageCredits[post.slug];
+            const credit = (post.imageCredit || imageCredits[post.slug]);
             return (
               <li key={post.slug} className="py-4 text-sm">
                 <Link to={`/post/${post.slug}`} className="font-semibold text-ink-900 hover:text-brand-600">

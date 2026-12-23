@@ -61,7 +61,7 @@ export default function BlogPostPage() {
   const hasLastUpdated = Boolean(modifiedLabel) && modifiedLabel !== formattedDate;
   const formattedLastUpdated = hasLastUpdated ? modifiedLabel : null;
   const readingTime = formatReadingTime(post.readingMinutes);
-  const imageCredit = imageCredits[post.slug];
+  const imageCredit = post.imageCredit || imageCredits[post.slug];
 
   const category = getCategory(post.category);
   const section = getSection(category?.section);
